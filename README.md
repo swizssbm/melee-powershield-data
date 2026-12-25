@@ -32,7 +32,7 @@ See also the [powershield simulator](https://swizssbm.github.io/melee-powershiel
 
 The **simulation** set gives all 25 characters, six stances and every height the same weight. The stances are standing, crouching, dashing toward and away, and running toward and away. Falco's lasers cover all 47 short hop heights. Other projectiles were moved to every distance where they would hit somebody who does nothing. Pills, turnips and missiles don't fly one fixed path, so up to 16 different flights of each were copied from replays.
 
-The **real replays** set only uses moments that came up in matches: one player's Slippi folder, some online matches, and tournament sets. Each moment was played again with every technique and all 25 characters.
+The **real replays** set only uses moments that came up in matches: Swiz's Slippi folder, Cody Schwab's Slippi replays, and tournament sets. Each moment was played again with every technique and all 25 characters.
 
 - Nobody can see what a player meant to do, so each press counts by how likely it was a powershield attempt, from 0 to 100%. Together they add up to about 12,719 attempts.
 - The likelihood comes from how early the press was and what came before it, such as when that Falco usually fires after jumping and whether there were 16 frames to react.
@@ -41,7 +41,7 @@ The **real replays** set only uses moments that came up in matches: one player's
 
 ## How accurate is it?
 
-The simulator gave the same answer as the real match in 99.0% of 10,380 Falco laser presses and 98.8% of 4,048 presses against other projectiles. Most of those lasers come from one player's folder. In everyone else's replays it is 97.0% of 2,056. The misses are mostly presses at the very edge of a window.
+The simulator gave the same answer as the real match in 99.0% of 10,380 Falco laser presses and 98.8% of 4,048 presses against other projectiles. Most of those lasers come from Swiz's Slippi folder. In everyone else's replays it is 97.0% of 2,056. The misses are mostly presses at the very edge of a window.
 
 Not covered: Sheik's needles, Mewtwo's Shadow Ball, Pikachu's Thunder, thrown items such as Mr. Saturn, beam swords and Bob-ombs, and Yoshi as the defender. Ice Climbers are simulated as Popo alone. Projectiles other than lasers have few tournament attempts, so check the number of attempts next to each result.
 
@@ -63,7 +63,7 @@ Not covered: Sheik's needles, Mewtwo's Shadow Ball, Pikachu's Thunder, thrown it
 | `chart_scripts/` | `python chart_scripts/draw_charts.py` redraws every chart and the PDF (needs `numpy`, `pandas` and `matplotlib`) |
 | `sweep/` | the scripts that did the simulating and counting |
 
-There are no game files or replays here. Player names are left out, apart from three well-known players on their main characters, and ratings are rounded down to the cutoffs the page uses.
+There are no game files or replays here. Player names are left out, apart from the two people the replay groups are named after and three well-known players on their main characters. Ratings are rounded down to the cutoffs the page uses.
 
 ### Columns in `real_situations.csv`
 

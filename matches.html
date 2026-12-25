@@ -6,7 +6,7 @@
 <meta name="description" content="An interactive page of Super Smash Bros. Melee powershield attempts found in real Slippi replays: how many frames would have worked for a normal powershield, a Z-Powershield (ZPS) and analog (ADT) presses, how often attempts worked, and how many failures ZPS would have saved. Filter by projectile, character, player Elo, major bracket stage, shield health and what the defender was doing. White with a gold panel.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap">
-<link rel="stylesheet" href="page.css?v=4754f423">
+<link rel="stylesheet" href="page.css?v=b507b9d2">
 </head>
 <body>
 <nav class="wrap" aria-label="Pages"><a href="index.html">Simulation</a><a href="matches.html" aria-current="page">Real replays</a></nav>
@@ -73,13 +73,13 @@
   <ul id="how"></ul>
 </div></section>
 <div id="tip"></div>
-<script src="shared.js?v=5b5ebd7a"></script>
+<script src="shared.js?v=e5634864"></script>
 <script src="match-data.js?v=318e84b8"></script>
 <script>
 const ELO=[[0,'Any'],[1800,'1800+'],[2000,'2000+'],[2200,'2200+'],[2500,'2500+'],[2700,'2700+'],[-2500,'Known, under 2500']];
 (async()=>{ let step='opening the data'; try{
   const D=window.DATA,V=await unpack(D.V),q={}; for(const k in D.sit) q[k]=await unpack(D.sit[k],['de','ae','stage','file'].includes(k)?Uint16Array:Uint8Array); const N=D.n,NC=25,NT=5,VF=Float32Array.from(V,c=>LUT[c]); step='building the page';
-  const SRC=["One player's Slippi folder",'Online matches','Tournament sets'],HB=[['59.9-60','Full (60)'],['50-59.9','50 to 59'],['40-50','40 to 49'],['25-40','25 to 39'],['0-25','Under 25']],chars=D.chars.map((c,i)=>[i,CN(c)]);
+  const SRC=["Swiz's Slippi folder",'Cody Schwab Slippi Replays','Tournament sets'],HB=[['59.9-60','Full (60)'],['50-59.9','50 to 59'],['40-50','40 to 49'],['25-40','25 to 39'],['0-25','Under 25']],chars=D.chars.map((c,i)=>[i,CN(c)]);
   $('filters').innerHTML=sel('kind','Projectile',[['all','Every projectile'],['slow','Everything except lasers'],...D.kinds.map((k,i)=>[i,k])],0)+sel('def','Defending character',[['avg','Average of all 25'],['own','As it really was'],...chars],'avg')+sel('ae','Attacker Elo',ELO,0)+sel('de','Defender Elo',ELO,0)+sel('stage','Bracket',[[0,'Any match'],[999,'Any part of a major'],...[128,64,32,16,8,4].map(n=>[n,`Top ${n} of a major`])],0)+sel('player','Defending player',[[0,'Anyone'],[1,'Cody Schwab (Fox)'],[2,'Zain (Marth)'],[3,'Hungrybox (Puff)']],0)+sel('doing','Defender was',[['all','Doing anything'],...Object.keys(GROUPS).map(k=>[k,k])],'all')+sel('hp','Shield health',[['0-60','Any'],...HB],'0-60')+sel('src','Replays from',[['all','Everywhere'],...SRC.map((n,i)=>[i,n])],'all')+sel('count','Presses counted',[['likely','By likelihood'],['old','All equally']],'likely')+`<label class="check" for="even"><input type="checkbox" id="even" checked>Balance characters, so Sheik and Zelda don't decide it</label>`;
   const S=()=>({kind:$('kind').value,def:$('def').value,ae:+$('ae').value,de:+$('de').value,stage:+$('stage').value,player:+$('player').value,doing:$('doing').value,hp:$('hp').value,src:$('src').value,count:$('count').value,even:$('even').checked});
   const eloOk=(v,t)=>t===0||(t>0?v>=t:v>0&&v<-t),stOk=(v,t)=>t===0||(v>0&&v<=t);
