@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Powershield windows against every projectile</title>
+<meta name="description" content="An interactive page of Super Smash Bros. Melee powershield windows from a simulator: how many frames work for a normal powershield, a Z-Powershield (ZPS) and analog (ADT) presses against every common projectile, with every situation counted the same. Choose projectile, character, stance and shield health. Its second page has the same numbers for real replays. White with a gold panel.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap">
+<link rel="stylesheet" href="page.css?v=4754f423">
+</head>
+<body>
+<nav class="wrap" aria-label="Pages"><a href="index.html" aria-current="page">Simulation</a><a href="matches.html">Real replays</a></nav>
+<div class="first"><div class="wrap">
+  <div class="lead">
+    <h1>How big is every powershield window?</h1>
+    <b class="big" id="ratio">…</b>
+    <p id="say">Loading the numbers…</p>
+    <p>Simulation only. Every situation counts the same, however rare it is in a real match.</p>
+  </div>
+  <div class="live">
+    <h2>Average working frames</h2>
+    <p class="note">How many different frames you could press on and still reflect the projectile.</p>
+    <div class="bars" id="bars"></div>
+    <p class="note" id="based" style="margin-top:14px"></p>
+  </div>
+</div></div>
+
+<section><div class="wrap">
+  <h2>Choose the situation</h2>
+  <p>These choices carry through the whole page.</p>
+  <div class="filters" id="filters"></div>
+  <button id="reset" type="button">Clear all choices</button>
+</div></section>
+
+<section class="tint"><div class="wrap">
+  <h2>Every projectile</h2>
+  <p>Sorted by how far ZPS is ahead. The number on the right is ZPS frames divided by normal frames.</p>
+  <div class="key" data-key="4"></div><div class="rows" id="byKind"></div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Every defending character</h2>
+  <p id="charSay"></p>
+  <div class="key" data-key="4"></div><div class="rows" id="byChar"></div>
+</div></section>
+
+<section class="tint"><div class="wrap"><div class="two">
+  <div><h2>Shield health</h2><p id="healthSay"></p><svg class="line" id="health" role="img" aria-label="Working frames by shield health"></svg></div>
+  <div><h2>Where on your body it would hit</h2><p id="heightSay"></p><svg class="line" id="height" role="img" aria-label="Working frames by hit height"></svg><p class="note" style="margin-top:10px">For scale, Marth stands about 19 units tall and a Falco short hop laser flies 4 to 21 units up.</p></div>
+</div></div></section>
+
+<section><div class="wrap">
+  <h2>Every ADT value against Falco's lasers</h2>
+  <p>ADT values run from 43 (lightest) to 140 (fully pressed). Uses the character and stance chosen above.</p>
+  <svg class="line" id="adt" role="img" aria-label="Working frames by ADT value"></svg>
+</div></section>
+
+<section class="tint"><div class="wrap">
+  <h2>What you are doing when Falco's laser comes</h2>
+  <p>Every stance on its own, using the character and shield health chosen above. Dashes and runs are also shown with the stick not pushed all the way.</p>
+  <div class="key" data-key="4"></div><div class="rows" id="byPost"></div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>How this was counted</h2>
+  <ul id="how"></ul>
+</div></section>
+<div id="tip"></div>
+<script src="shared.js?v=5b5ebd7a"></script>
+<script src="sim-data.js?v=0b9a7830"></script>
+<script>
+(async()=>{ let step='opening the data'; try{
+  const D=window.DATA,[h1,t1,stick,B]=await Promise.all([D.h1,D.t1,D.stick,D.B].map(s=>unpack(s))),NC=25,NP=22,NB=12,HP=[60,50,40,30,20],FAL=D.hk.indexOf("Falco's laser"); step='building the page';
+  const SIX=D.hposts,SN=['Standing','Crouching','Dash toward it','Dash away','Run toward it','Run away'],P22=SIX.map(p=>D.posts.indexOf(p)),T4=[0,1,2,3],all=n=>[...Array(n).keys()];
+  $('filters').innerHTML=sel('kind','Projectile',D.hk.map((k,i)=>[i,k]),FAL)+sel('def','Defending character',[['avg','Average of all 25'],...D.chars.map((c,i)=>[i,CN(c)])],'avg')+sel('post','You are',[['avg','All six, averaged'],...SN.map((n,i)=>[i,n])],'avg')+sel('hp','Shield health',HP.map((h,i)=>[i,i?h:h+' (full)']),0);
+  const S=()=>({k:+$('kind').value,cs:$('def').value==='avg'?all(NC):[+$('def').value],ps:$('post').value==='avg'?all(6):[+$('post').value],h:+$('hp').value});
+  const avg=l=>{ let s=0,n=0; for(const v of l) if(Number.isFinite(v)){ s+=v; n++ } return n?s/n:NaN };
+  const falco=(c,p,t,hp)=>LUT[h1[((c*NP+p)*4+t)*60+hp-1]],cell=(k,p,c,h,t,b)=>LUT[B[((((k*6+p)*NC+c)*5+h)*4+t)*NB+b]];
+  // one projectile, character and stance: Falco's lasers over their 47 heights, everything else over every height it can hit at
+  const one=(k,c,p,h,t)=>k===FAL?falco(c,P22[p],t,HP[h]):avg(all(NB).map(b=>cell(k,p,c,h,t,b)));
+  const mean=(k,cs,ps,h)=>T4.map(t=>avg(cs.map(c=>avg(ps.map(p=>one(k,c,p,h,t))))));
+  function draw(){ const s=S(),name=D.hk[s.k],r=mean(s.k,s.cs,s.ps,s.h),who=s.cs.length>1?'the average of all 25 characters':CN(D.chars[s.cs[0]]),doing=s.ps.length>1?'averaged over standing, crouching, dashing and running':SN[s.ps[0]].toLowerCase(),line=`${who[0].toUpperCase()+who.slice(1)}, ${doing}, at ${HP[s.h]} shield health.`;
+    $('ratio').textContent=fx(r[1]/r[0]); $('say').textContent=`Against ${name}, ZPS works on ${r[1].toFixed(2)} frames on average and a normal powershield on ${r[0].toFixed(2)}. That is ${Math.abs(r[1]-r[0]).toFixed(2)} ${r[1]<r[0]?'fewer':'more'} frames to press on.`; const mx=Math.max(...r)*1.22; $('bars').innerHTML=T4.map(i=>`<div class="bar"><span>${TN[i]}</span><div class="track"><i style="width:${r[i]/mx*100}%;background:${COL[i]}"></i><em style="left:${r[i]/mx*100}%">${r[i].toFixed(2)}</em></div></div>`).join(''); $('based').textContent=line;
+    dotRows($('byKind'),D.hk.map((n,k)=>({name:n,v:mean(k,s.cs,s.ps,s.h)})).filter(x=>x.v.every(Number.isFinite)).sort((a,b)=>b.v[1]/b.v[0]-a.v[1]/a.v[0]));
+    $('charSay').textContent=`Against ${name}, ${doing}, at ${HP[s.h]} shield health.`; dotRows($('byChar'),D.chars.map((c,i)=>({name:CN(c),v:mean(s.k,[i],s.ps,s.h)})).filter(x=>x.v.every(Number.isFinite)).sort((a,b)=>b.v[1]-a.v[1]));
+    const ser=f=>T4.map(t=>({n:TN[t],c:COL[t],v:f(t)})),hs=s.k===FAL?all(60).map(i=>i+1):[20,30,40,50,60]; $('healthSay').textContent=`${name}, ${doing}. A full shield is 60.`;
+    lineChart('health',{x:hs,ticks:s.k===FAL?[1,10,20,30,40,50,60]:hs,xlabel:'Shield health',say:x=>`Shield health ${x}`,series:ser(t=>hs.map(h=>avg(s.cs.map(c=>avg(s.ps.map(p=>s.k===FAL?falco(c,P22[p],t,h):one(s.k,c,p,HP.indexOf(h),t)))))))});
+    const bins=all(NB).map(i=>i*2); $('heightSay').textContent=`${name}, ${doing}, at ${HP[s.h]} shield health.`; lineChart('height',{x:bins,ticks:bins,xlabel:'Height it hits at, in game units',say:x=>`Hits ${x} to ${x+2} units up`,series:ser(t=>bins.map((_,b)=>{ const l=s.cs.flatMap(c=>s.ps.map(p=>cell(s.k,p,c,s.h,t,b))).filter(Number.isFinite); return l.length>=s.cs.length*s.ps.length/2?avg(l):NaN }))});
+    const ad=all(98).map(i=>43+i); lineChart('adt',{x:ad,ticks:[43,60,80,100,120,140],xlabel:'ADT value',say:x=>`ADT ${x}`,series:[[3,60],[2,45],[1,30],[0,15]].map(([k,h],i)=>({n:`${h} health`,c:'var(--t2)',dash:['','8 5','3 5','1 7'][i],v:ad.map((_,j)=>avg(s.cs.map(c=>avg(s.ps.map(p=>LUT[t1[((c*NP+P22[p])*98+j)*4+k]])))))}))});
+    const P=l=>l.map(p=>({name:PN[D.posts[p]],v:T4.map(t=>avg(s.cs.map(c=>falco(c,p,t,HP[s.h]))))})),Q=(a,w,l)=>l.map((x,i)=>({name:`${w}, stick at ${x}%`,v:T4.map(t=>avg(s.cs.map(c=>LUT[stick[((c*16+a+i)*5+s.h)*4+t]])))})).reverse(),g=n=>({group:n});
+    dotRows($('byPost'),[g('Standing and crouching'),...P([0,1,2,3,4,5]),g('Walking and turning'),...P([6,7,8,9,10,11,12,13]),g('Landing and ledge'),...P([14,15,20,21]),g('Dashing'),...P([16]),...Q(0,'Dash toward',[80,85,90,95]),...P([17]),...Q(4,'Dash away',[80,85,90,95]),g('Running'),...P([18]),...Q(8,'Run toward',[65,75,85,95]),...P([19]),...Q(12,'Run away',[65,75,85,95])]) }
+  $('how').innerHTML=[NOTES.frame,'Nothing here depends on how often something happens in real matches. Every character, stance, height and distance counts the same. For what players really run into, see <a href="matches.html">the real replays</a>.',"Falco's lasers cover all 47 short hop heights, every frame of standing, crouching, dashing and running, and every distance.",'Other projectiles were moved to every distance where they would hit somebody who does nothing, and every height they hit at counts the same.',"Pills, turnips, missiles and others don't fly one fixed path, so up to 16 different flights of each were copied from replays.",'The six stances are standing and crouching (both facing the projectile), and dashing and running toward it and away from it with the stick pushed all the way.',NOTES.check,NOTES.ics,NOTES.out,NOTES.made].map(x=>`<li>${x}</li>`).join('');
+  const go=()=>{ hide(); draw() }; for(const e of $('filters').querySelectorAll('select')) e.addEventListener('change',go); $('reset').onclick=()=>{ for(const e of $('filters').querySelectorAll('select')) e.selectedIndex=[...e.options].findIndex(o=>o.defaultSelected); go() };
+  draw(); redraw(); window.EX={mean,S,D,one,cell,falco,stick,t1,LUT,kept}
+ }catch(e){ fail(step,e) } })();
+</script>
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Powershield windows in real matches</title>
+<meta name="description" content="An interactive page of Super Smash Bros. Melee powershield attempts found in real Slippi replays: how many frames would have worked for a normal powershield, a Z-Powershield (ZPS) and analog (ADT) presses, how often attempts worked, and how many failures ZPS would have saved. Filter by projectile, character, player Elo, major bracket stage, shield health and what the defender was doing. White with a gold panel.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap">
+<link rel="stylesheet" href="page.css?v=4754f423">
+</head>
+<body>
+<nav class="wrap" aria-label="Pages"><a href="index.html">Simulation</a><a href="matches.html" aria-current="page">Real replays</a></nav>
+<div class="first"><div class="wrap">
+  <div class="lead">
+    <h1>How much bigger is the ZPS window in real matches?</h1>
+    <b class="big" id="ratio">…</b>
+    <p id="say">Loading the numbers…</p>
+    <p id="rough"></p>
+  </div>
+  <div class="live">
+    <h2>Average working frames</h2>
+    <p class="note">How many different frames you could have pressed on and still reflected the projectile.</p>
+    <div class="bars" id="bars"></div>
+    <p class="note" id="based" style="margin-top:14px"></p>
+  </div>
+</div></div>
+
+<section><div class="wrap">
+  <h2>Choose which matches count</h2>
+  <p>These choices carry through the whole page.</p>
+  <div class="filters" id="filters"></div>
+  <button id="reset" type="button">Clear all choices</button>
+</div></section>
+
+<section class="tint"><div class="wrap">
+  <h2>How these attempts went</h2>
+  <p id="wentSay"></p>
+  <table class="stack"><thead><tr><th>Replays from</th><th>Replays</th><th>Attempts</th><th>Normal powershields that worked</th><th>Failed ones ZPS would have saved</th></tr></thead><tbody id="went"></tbody></table>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Every projectile</h2>
+  <p>Sorted by how far ZPS is ahead. The number on the right is ZPS frames divided by normal frames.</p>
+  <div class="key" data-key="4"></div><div class="rows" id="byKind"></div>
+</div></section>
+
+<section class="tint"><div class="wrap">
+  <h2>Skill level and known players</h2>
+  <p id="skillSay">Elo comes from Lucky Stats, so only tournament sets and recognised players have one.</p>
+  <div class="key" data-key="4"></div><div class="rows" id="bySkill"></div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Every defending character</h2>
+  <p>Each character is put into the chosen situations, so differences come from the character's body and shield.</p>
+  <div class="key" data-key="4"></div><div class="rows" id="byChar"></div>
+</div></section>
+
+<section class="tint"><div class="wrap">
+  <h2>What the defender was doing</h2>
+  <p>Only the moments that came up in these replays.</p>
+  <div class="key" data-key="4"></div><div class="rows" id="byDoing"></div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>How healthy the shield was</h2>
+  <p>Shield health when the button was pressed. A full shield is 60.</p>
+  <div class="key" data-key="4"></div><div class="rows" id="byHealth"></div>
+</div></section>
+
+<section class="tint"><div class="wrap">
+  <h2>How this was counted</h2>
+  <ul id="how"></ul>
+</div></section>
+<div id="tip"></div>
+<script src="shared.js?v=5b5ebd7a"></script>
+<script src="match-data.js?v=318e84b8"></script>
+<script>
+const ELO=[[0,'Any'],[1800,'1800+'],[2000,'2000+'],[2200,'2200+'],[2500,'2500+'],[2700,'2700+'],[-2500,'Known, under 2500']];
+(async()=>{ let step='opening the data'; try{
+  const D=window.DATA,V=await unpack(D.V),q={}; for(const k in D.sit) q[k]=await unpack(D.sit[k],['de','ae','stage','file'].includes(k)?Uint16Array:Uint8Array); const N=D.n,NC=25,NT=5,VF=Float32Array.from(V,c=>LUT[c]); step='building the page';
+  const SRC=["One player's Slippi folder",'Online matches','Tournament sets'],HB=[['59.9-60','Full (60)'],['50-59.9','50 to 59'],['40-50','40 to 49'],['25-40','25 to 39'],['0-25','Under 25']],chars=D.chars.map((c,i)=>[i,CN(c)]);
+  $('filters').innerHTML=sel('kind','Projectile',[['all','Every projectile'],['slow','Everything except lasers'],...D.kinds.map((k,i)=>[i,k])],0)+sel('def','Defending character',[['avg','Average of all 25'],['own','As it really was'],...chars],'avg')+sel('ae','Attacker Elo',ELO,0)+sel('de','Defender Elo',ELO,0)+sel('stage','Bracket',[[0,'Any match'],[999,'Any part of a major'],...[128,64,32,16,8,4].map(n=>[n,`Top ${n} of a major`])],0)+sel('player','Defending player',[[0,'Anyone'],[1,'Cody Schwab (Fox)'],[2,'Zain (Marth)'],[3,'Hungrybox (Puff)']],0)+sel('doing','Defender was',[['all','Doing anything'],...Object.keys(GROUPS).map(k=>[k,k])],'all')+sel('hp','Shield health',[['0-60','Any'],...HB],'0-60')+sel('src','Replays from',[['all','Everywhere'],...SRC.map((n,i)=>[i,n])],'all')+sel('count','Presses counted',[['likely','By likelihood'],['old','All equally']],'likely')+`<label class="check" for="even"><input type="checkbox" id="even" checked>Balance characters, so Sheik and Zelda don't decide it</label>`;
+  const S=()=>({kind:$('kind').value,def:$('def').value,ae:+$('ae').value,de:+$('de').value,stage:+$('stage').value,player:+$('player').value,doing:$('doing').value,hp:$('hp').value,src:$('src').value,count:$('count').value,even:$('even').checked});
+  const eloOk=(v,t)=>t===0||(t>0?v>=t:v>0&&v<-t),stOk=(v,t)=>t===0||(v>0&&v<=t);
+  function pick(s,skip={}){ const o=[],lz=[D.kinds.indexOf("Falco's laser"),D.kinds.indexOf("Fox's laser")],g=s.doing==='all'?null:new Set(GROUPS[s.doing]),[a,b]=s.hp.split('-').map(Number); for(let i=0;i<N;i++){ if(!skip.kind){ if(s.kind==='slow'){ if(lz.includes(q.kind[i])) continue } else if(s.kind!=='all'&&q.kind[i]!==+s.kind) continue } if(s.src!=='all'&&q.src[i]!==+s.src) continue; if(!skip.skill){ if(!eloOk(q.ae[i],s.ae)||!eloOk(q.de[i],s.de)||!stOk(q.stage[i],s.stage)) continue; if(s.player&&q.player[i]!==s.player) continue } if(g&&!g.has(q.post[i])) continue; const h=q.hp[i]/4; if(h<a||(b<60?h>=b:false)) continue; o.push(i) } return o }
+  // average working frames over the chosen attempts. A character's own habits count, plus as much say for the balanced mix as 100 attempts
+  const how=s=>s.count==='old'?i=>q.old[i]:i=>q.p[i]/200;
+  function mean(all,s,def=s.def){ const P=how(s),ix=all.filter(i=>P(i)>0),n=ix.length; let tot=0; const cnt=new Float64Array(NC); for(const i of ix){ const p=P(i); tot+=p; cnt[q.who[i]]+=p } if(tot<.5) return null; const m=new Float64Array(NT),w=new Float64Array(n); let e=null;
+    if(!s.even||def==='own'){ for(let a=0;a<n;a++) w[a]=P(ix[a])/tot } else { let bigs=[30,10,0].map(k=>[...cnt.keys()].filter(c=>cnt[c]>k-.001&&cnt[c]>0)).find(l=>l.length); const on=new Set(bigs); for(let a=0;a<n;a++) w[a]=on.has(q.who[ix[a]])?P(ix[a])/cnt[q.who[ix[a]]]/on.size:0 }
+    const E=new Float64Array(n*2); const K=100; const cs=def==='avg'?[...Array(NC).keys()]:def==='own'?[-1]:[+def]; for(const c of cs){ const own=c>=0&&s.even?cnt[c]:0,mc=new Float64Array(NT); for(let a=0;a<n;a++){ const i=ix[a],cc=c<0?q.who[i]:c,wt=c<0||!s.even?w[a]:((q.who[i]===c?P(i):0)+K*w[a])/(own+K); if(!wt) continue; const at=(cc*N+i)*NT; for(let t=0;t<NT;t++) mc[t]+=wt*VF[at+t] } for(let a=0;a<n;a++){ const i=ix[a],cc=c<0?q.who[i]:c,wt=c<0||!s.even?w[a]:((q.who[i]===c?P(i):0)+K*w[a])/(own+K),at=(cc*N+i)*NT; E[a*2]+=wt*(VF[at]-mc[0])/cs.length; E[a*2+1]+=wt*(VF[at+1]-mc[1])/cs.length } for(let t=0;t<NT;t++) m[t]+=mc[t]/cs.length }
+    const by=new Map(); for(let a=0;a<n;a++){ const k=q.file[ix[a]],v=by.get(k)||[0,0]; v[0]+=E[a*2]; v[1]+=E[a*2+1]; by.set(k,v) } let sd=0,sr=0; const r=m[1]/m[0]; for(const v of by.values()){ sd+=(v[1]-v[0])**2; sr+=((v[1]-r*v[0])/m[0])**2 } return {v:[...m],n:Math.max(1,Math.round(tot)),files:by.size,se:1.96*Math.sqrt(sd),sr:1.96*Math.sqrt(sr)} }
+  const many=n=>big(n)+(n===1?' attempt':' attempts');
+  function real(){ const s=S(),ix=pick(s),r=mean(ix,s),kn=s.kind==='all'?'every projectile together':s.kind==='slow'?'everything except lasers':D.kinds[+s.kind];
+    if(!r){ $('ratio').textContent='–'; $('say').textContent='No attempts in the replays match these choices yet.'; $('rough').textContent=''; $('bars').innerHTML=''; $('based').textContent='Try fewer choices.' }
+    else { $('ratio').textContent=fx(r.v[1]/r.v[0]); $('say').textContent=`Against ${kn}, ZPS works on ${r.v[1].toFixed(2)} frames on average and a normal powershield on ${r.v[0].toFixed(2)}. That is ${(r.v[1]-r.v[0]).toFixed(2)} more frames to press on.`; $('rough').innerHTML=r.n<50?`<b>Only ${many(r.n)}, so this is a rough number.</b>`:`Give or take ${r.sr<.05?'less than 0.1':r.sr.toFixed(1)}×, from the matches we happen to have.`; const mx=Math.max(...r.v)*1.22; $('bars').innerHTML=TN.map((t,i)=>`<div class="bar"><span>${t}${i===4?'<small>the mix of values used</small>':''}</span><div class="track"><i style="width:${r.v[i]/mx*100}%;background:${COL[i]}"></i><em style="left:${r.v[i]/mx*100}%">${r.v[i].toFixed(2)}</em></div></div>`).join(''); $('based').textContent=`Based on ${s.count==='old'?'':'about '}${many(r.n)} in ${big(r.files)} replays.` }
+    const ak=pick(s,{kind:1}),K=D.kinds.map(()=>[]); for(const i of ak) K[q.kind[i]].push(i); dotRows($('byKind'),K.map((l,k)=>{ const m=mean(l,s); return m&&{name:D.kinds[k],sub:many(m.n)+(m.n<50?', rough':''),...m} }).filter(Boolean).sort((a,b)=>b.v[1]/b.v[0]-a.v[1]/a.v[0]));
+    const base=pick(s,{skill:1}),row=(name,fn,def)=>{ const m=mean(base.filter(fn),s,def); return m?{name,sub:many(m.n)+(m.n<50?', rough':''),...m}:{name,sub:'0 attempts'} },T=[1800,2000,2200,2500,2700]; dotRows($('bySkill'),[{group:'Everyone'},row('All attempts',()=>true),{group:"Defender's Elo"},...T.map(t=>row(t+'+',i=>q.de[i]>=t)),row('Known, under 2500',i=>q.de[i]>0&&q.de[i]<2500),{group:"Attacker's Elo"},...T.map(t=>row(t+'+',i=>q.ae[i]>=t)),{group:'Majors'},...[128,64,32,16,8,4].map(t=>row('Top '+t,i=>q.stage[i]>0&&q.stage[i]<=t)),{group:'Players, as their main character'},...[['Cody Schwab, Fox',1],['Zain, Marth',2],['Hungrybox, Jigglypuff',3]].map(([n,p])=>row(n,i=>q.player[i]===p,'own'))]); $('skillSay').textContent=`Shown for ${kn}. Elo comes from Lucky Stats, so only tournament sets and recognised players have one. Zain and Hungrybox mostly faced Fox's lasers, so choose that projectile above to see them.`;
+    dotRows($('byChar'),r?D.chars.map((c,i)=>({name:CN(c),...mean(ix,s,i)})).sort((a,b)=>b.v[1]-a.v[1]).map(x=>({...x,sub:''})):[]) 
+    const row2=(name,ss)=>{ const m=mean(pick(ss),ss); return m?{name,sub:many(m.n)+(m.n<50?', rough':''),...m}:null }; dotRows($('byDoing'),Object.keys(GROUPS).map(g=>row2(g,{...s,doing:g})).filter(Boolean)); dotRows($('byHealth'),HB.map(([v,n])=>row2(n,{...s,hp:v})).filter(Boolean)); went(s,kn) }
+  // what really happened: how often a normal press worked, and how many of the failures ZPS on the same frame would have saved
+  function tally(ix,s){ const P=how(s),f=new Set(); let n=0,a=0,ok=0,saved=0; for(const i of ix){ const p=P(i); if(!p) continue; n+=p; f.add(q.file[i]); if((q.out[i]&3)!==1) continue; a+=p; if(q.out[i]&4) ok+=p; else if(q.out[i]&8) saved+=p } return {n:Math.round(n),files:f.size,a,ok,saved} }
+  function went(s,kn){ const pc=(x,n)=>n<20?'too few':`<span>${Math.round(x/n*100)}% <small>of ${big(Math.round(n))}</small></span>`,L=(s.src==='all'?[...SRC.map((n,i)=>[n,{...s,src:String(i)}]),['All together',s]]:[[SRC[+s.src],s]]).map(([n,x])=>[n,tally(pick(x),x)]).filter(r=>r[1].n); $('wentSay').textContent=`Attempts against ${kn}. A failed one counts as saved if ZPS on the very same frame would have reflected it.`; $('went').innerHTML=L.map(([n,r])=>`<tr><td>${esc(n)}</td><td data-l="Replays">${big(r.files)}</td><td data-l="Attempts">${big(r.n)}</td><td data-l="Normal powershields that worked">${pc(r.ok,r.a)}</td><td data-l="Failed ones ZPS would have saved">${pc(r.saved,r.a-r.ok)}</td></tr>`).join('') }
+  $('how').innerHTML=[NOTES.frame,'Windows in made-up situations, counted equally, are on <a href="index.html">the simulation page</a>. This page only uses moments from replays.',`Match numbers come from ${big(N)} real shield presses in Slippi replays. Every one was played out again in the simulator with every technique and all 25 characters.`,`Nobody can see what a player meant to do, so each press counts by how likely it was a powershield attempt, from 0 to 100%. Together they add up to about ${big(Math.round(q.p.reduce((a,b)=>a+b,0)/200))} attempts.`,'The likelihood comes from how early the press was and what came before it: when that Falco usually fires after jumping, how the player\'s other presses line up, the technique, what they were doing, and whether they had 16 frames to react. In replays it had not seen, presses rated likely bunched up at contact and presses rated unlikely were spread evenly, as ordinary shields would be.','Presses made after the projectile already hit are left out, because no technique could have saved them.','Boomerang presses are the hardest to tell apart from ordinary shields, so treat those numbers with care.','Balanced means a character with many attempts, like Sheik or Zelda, does not count for more in the average. Each character uses its own attempts plus the shared mix, which counts as much as 100 attempts.',NOTES.check,NOTES.ics,NOTES.out,'“Top 16 of a major” means both players were sure of at least 16th place when the set was played, worked out from the bracket round. Majors follow Liquipedia\'s list.','Tournament game data files sourced from Lucky Stats, <a href="https://luckystats.gg">https://luckystats.gg</a>, along with player ratings and set details. Its tournament data comes from start.gg and parry.gg. Tournament sets use the Elo from that day. Known online players use their rating from December 2026.',NOTES.made].map(x=>`<li>${x}</li>`).join('');
+  const guard=(f)=>()=>{ hide(); f() }; for(const e of $('filters').querySelectorAll('select,input')) e.addEventListener('change',()=>{ if(e.id==='player'){ $('def').value=+e.value?'own':'avg' } guard(real)() }); $('reset').onclick=()=>{ for(const e of $('filters').querySelectorAll('select')) e.selectedIndex=[...e.options].findIndex(o=>o.defaultSelected); $('even').checked=true; real() };
+  real(); redraw(); window.EX={pick,mean,tally,S,q,D}
+ }catch(e){ fail(step,e) } })();
+</script>
+</body>
+</html>
