@@ -1,0 +1,2913 @@
+﻿projectile,character,stance,normal,zps,adt49,adt94
+Luigi's fireball,average of 25,average of six,1.074,4.42,0.22,0.306
+Luigi's fireball,average of 25,Standing,1.16,4.688,0.024,0.104
+Luigi's fireball,average of 25,Crouching,0.848,3.986,0.107,0.377
+Luigi's fireball,average of 25,Dash toward it,0.288,1.605,0.203,0.318
+Luigi's fireball,average of 25,Dash away,1.362,4.465,0.032,0.017
+Luigi's fireball,average of 25,Run toward it,0.704,2.113,0.874,0.958
+Luigi's fireball,average of 25,Run away,2.081,9.661,0.081,0.061
+Luigi's fireball,Bowser,average of six,0.454,3.316,0.182,0.106
+Luigi's fireball,Bowser,Standing,0.313,3.645,0.032,0.001
+Luigi's fireball,Bowser,Crouching,0.0,2.35,0.0,0.008
+Luigi's fireball,Bowser,Dash toward it,0.166,1.355,0.154,0.139
+Luigi's fireball,Bowser,Dash away,2.247,5.555,0.009,0.0
+Luigi's fireball,Bowser,Run toward it,0.0,1.388,0.593,0.418
+Luigi's fireball,Bowser,Run away,0.0,5.604,0.301,0.068
+Luigi's fireball,Captain Falcon,average of six,0.656,3.761,0.185,0.291
+Luigi's fireball,Captain Falcon,Standing,1.0,5.347,0.029,0.001
+Luigi's fireball,Captain Falcon,Crouching,1.098,5.41,0.0,0.367
+Luigi's fireball,Captain Falcon,Dash toward it,0.265,1.852,0.116,0.266
+Luigi's fireball,Captain Falcon,Dash away,0.281,3.098,0.0,0.0
+Luigi's fireball,Captain Falcon,Run toward it,0.753,2.15,0.965,1.115
+Luigi's fireball,Captain Falcon,Run away,0.542,4.707,0.0,0.0
+Luigi's fireball,Donkey Kong,average of six,0.003,0.871,0.264,0.208
+Luigi's fireball,Donkey Kong,Standing,0.0,1.102,0.0,0.063
+Luigi's fireball,Donkey Kong,Crouching,0.0,0.414,0.046,0.134
+Luigi's fireball,Donkey Kong,Dash toward it,0.018,0.483,0.026,0.021
+Luigi's fireball,Donkey Kong,Dash away,0.0,0.38,0.0,0.0
+Luigi's fireball,Donkey Kong,Run toward it,0.002,0.805,1.163,0.627
+Luigi's fireball,Donkey Kong,Run away,0.0,2.045,0.351,0.404
+Luigi's fireball,Dr. Mario,average of six,0.45,3.057,0.355,0.498
+Luigi's fireball,Dr. Mario,Standing,1.046,4.318,0.0,0.236
+Luigi's fireball,Dr. Mario,Crouching,0.727,3.804,0.465,0.95
+Luigi's fireball,Dr. Mario,Dash toward it,0.083,1.201,0.47,0.598
+Luigi's fireball,Dr. Mario,Dash away,0.0,0.72,0.0,0.0
+Luigi's fireball,Dr. Mario,Run toward it,0.761,1.699,1.192,1.205
+Luigi's fireball,Dr. Mario,Run away,0.084,6.603,0.0,0.0
+Luigi's fireball,Falco,average of six,0.387,3.593,0.314,0.461
+Luigi's fireball,Falco,Standing,0.874,4.553,0.006,0.115
+Luigi's fireball,Falco,Crouching,0.0,2.853,0.097,0.462
+Luigi's fireball,Falco,Dash toward it,0.198,1.617,0.564,0.766
+Luigi's fireball,Falco,Dash away,0.458,1.657,0.0,0.0
+Luigi's fireball,Falco,Run toward it,0.688,2.017,1.217,1.423
+Luigi's fireball,Falco,Run away,0.101,8.861,0.0,0.0
+Luigi's fireball,Fox,average of six,0.792,3.489,0.289,0.506
+Luigi's fireball,Fox,Standing,1.365,5.146,0.0,0.271
+Luigi's fireball,Fox,Crouching,0.949,4.406,0.018,0.557
+Luigi's fireball,Fox,Dash toward it,0.182,1.391,0.479,0.662
+Luigi's fireball,Fox,Dash away,0.347,1.775,0.0,0.0
+Luigi's fireball,Fox,Run toward it,0.956,2.308,1.24,1.429
+Luigi's fireball,Fox,Run away,0.957,5.905,0.0,0.116
+Luigi's fireball,Ganondorf,average of six,0.735,6.385,0.161,0.188
+Luigi's fireball,Ganondorf,Standing,0.588,5.025,0.018,0.001
+Luigi's fireball,Ganondorf,Crouching,0.987,6.351,0.0,0.167
+Luigi's fireball,Ganondorf,Dash toward it,0.255,2.541,0.015,0.179
+Luigi's fireball,Ganondorf,Dash away,0.052,5.345,0.205,0.023
+Luigi's fireball,Ganondorf,Run toward it,0.532,2.633,0.49,0.752
+Luigi's fireball,Ganondorf,Run away,1.993,16.417,0.241,0.011
+Luigi's fireball,Ice Climbers,average of six,0.46,4.27,0.212,0.346
+Luigi's fireball,Ice Climbers,Standing,1.613,4.928,0.0,0.122
+Luigi's fireball,Ice Climbers,Crouching,0.119,2.963,0.0,0.338
+Luigi's fireball,Ice Climbers,Dash toward it,0.212,2.097,0.264,0.42
+Luigi's fireball,Ice Climbers,Dash away,0.006,4.186,0.0,0.0
+Luigi's fireball,Ice Climbers,Run toward it,0.739,1.987,1.011,1.195
+Luigi's fireball,Ice Climbers,Run away,0.072,9.461,0.0,0.0
+Luigi's fireball,Jigglypuff,average of six,2.361,8.595,0.135,0.212
+Luigi's fireball,Jigglypuff,Standing,0.938,4.026,0.0,0.0
+Luigi's fireball,Jigglypuff,Crouching,0.703,3.868,0.0,0.192
+Luigi's fireball,Jigglypuff,Dash toward it,0.004,1.086,0.182,0.35
+Luigi's fireball,Jigglypuff,Dash away,4.897,21.878,0.0,0.0
+Luigi's fireball,Jigglypuff,Run toward it,0.235,1.568,0.629,0.727
+Luigi's fireball,Jigglypuff,Run away,7.391,19.141,0.0,0.0
+Luigi's fireball,Kirby,average of six,0.855,5.371,0.195,0.29
+Luigi's fireball,Kirby,Standing,1.542,4.928,0.0,0.0
+Luigi's fireball,Kirby,Crouching,1.366,4.822,0.0,0.072
+Luigi's fireball,Kirby,Dash toward it,0.119,1.68,0.259,0.508
+Luigi's fireball,Kirby,Dash away,0.0,3.004,0.0,0.0
+Luigi's fireball,Kirby,Run toward it,1.173,2.463,0.91,1.159
+Luigi's fireball,Kirby,Run away,0.931,15.328,0.0,0.0
+Luigi's fireball,Link,average of six,1.03,6.262,0.197,0.2
+Luigi's fireball,Link,Standing,0.884,4.863,0.001,0.017
+Luigi's fireball,Link,Crouching,1.015,4.928,0.0,0.039
+Luigi's fireball,Link,Dash toward it,0.748,2.897,0.075,0.298
+Luigi's fireball,Link,Dash away,0.575,4.914,0.117,0.0
+Luigi's fireball,Link,Run toward it,0.65,3.198,0.646,0.848
+Luigi's fireball,Link,Run away,2.309,16.772,0.342,0.0
+Luigi's fireball,Luigi,average of six,0.669,4.851,0.312,0.463
+Luigi's fireball,Luigi,Standing,1.086,4.611,0.0,0.061
+Luigi's fireball,Luigi,Crouching,1.056,4.518,0.258,0.81
+Luigi's fireball,Luigi,Dash toward it,0.122,1.511,0.389,0.559
+Luigi's fireball,Luigi,Dash away,0.0,2.811,0.0,0.0
+Luigi's fireball,Luigi,Run toward it,0.851,2.111,1.223,1.347
+Luigi's fireball,Luigi,Run away,0.902,13.544,0.0,0.0
+Luigi's fireball,Mario,average of six,0.463,3.026,0.355,0.498
+Luigi's fireball,Mario,Standing,0.891,3.543,0.001,0.199
+Luigi's fireball,Mario,Crouching,0.813,3.889,0.465,0.95
+Luigi's fireball,Mario,Dash toward it,0.083,1.229,0.47,0.614
+Luigi's fireball,Mario,Dash away,0.0,0.774,0.0,0.0
+Luigi's fireball,Mario,Run toward it,0.804,1.758,1.192,1.223
+Luigi's fireball,Mario,Run away,0.185,6.96,0.0,0.0
+Luigi's fireball,Marth,average of six,0.344,1.896,0.192,0.279
+Luigi's fireball,Marth,Standing,1.538,5.571,0.011,0.08
+Luigi's fireball,Marth,Crouching,0.0,2.157,0.048,0.693
+Luigi's fireball,Marth,Dash toward it,0.0,0.0,0.031,0.0
+Luigi's fireball,Marth,Dash away,0.0,0.608,0.0,0.0
+Luigi's fireball,Marth,Run toward it,0.391,1.482,1.065,0.899
+Luigi's fireball,Marth,Run away,0.139,1.56,0.0,0.0
+Luigi's fireball,Mewtwo,average of six,2.046,5.547,0.116,0.166
+Luigi's fireball,Mewtwo,Standing,1.148,5.158,0.005,0.006
+Luigi's fireball,Mewtwo,Crouching,1.586,4.843,0.0,0.0
+Luigi's fireball,Mewtwo,Dash toward it,0.715,1.982,0.005,0.136
+Luigi's fireball,Mewtwo,Dash away,2.192,4.765,0.016,0.0
+Luigi's fireball,Mewtwo,Run toward it,1.035,2.651,0.67,0.854
+Luigi's fireball,Mewtwo,Run away,5.602,13.88,0.0,0.0
+Luigi's fireball,Mr. Game & Watch,average of six,0.039,1.152,0.104,0.08
+Luigi's fireball,Mr. Game & Watch,Standing,0.02,2.37,0.0,0.216
+Luigi's fireball,Mr. Game & Watch,Crouching,0.197,3.83,0.0,0.0
+Luigi's fireball,Mr. Game & Watch,Dash toward it,0.0,0.0,0.138,0.0
+Luigi's fireball,Mr. Game & Watch,Dash away,0.0,0.0,0.0,0.0
+Luigi's fireball,Mr. Game & Watch,Run toward it,0.014,0.37,0.488,0.266
+Luigi's fireball,Mr. Game & Watch,Run away,0.0,0.342,0.0,0.0
+Luigi's fireball,Ness,average of six,0.974,5.406,0.152,0.234
+Luigi's fireball,Ness,Standing,2.242,5.958,0.0,0.007
+Luigi's fireball,Ness,Crouching,0.779,4.213,0.0,0.05
+Luigi's fireball,Ness,Dash toward it,0.365,1.943,0.101,0.314
+Luigi's fireball,Ness,Dash away,0.032,4.263,0.0,0.0
+Luigi's fireball,Ness,Run toward it,0.804,2.301,0.81,1.032
+Luigi's fireball,Ness,Run away,1.618,13.758,0.0,0.0
+Luigi's fireball,Peach,average of six,1.129,6.9,0.121,0.281
+Luigi's fireball,Peach,Standing,1.774,6.375,0.023,0.0
+Luigi's fireball,Peach,Crouching,2.588,6.021,0.084,0.633
+Luigi's fireball,Peach,Dash toward it,0.378,2.318,0.061,0.268
+Luigi's fireball,Peach,Dash away,0.206,6.917,0.0,0.0
+Luigi's fireball,Peach,Run toward it,0.63,2.447,0.556,0.782
+Luigi's fireball,Peach,Run away,1.196,17.32,0.0,0.0
+Luigi's fireball,Pichu,average of six,0.513,2.998,0.225,0.412
+Luigi's fireball,Pichu,Standing,1.507,4.365,0.0,0.235
+Luigi's fireball,Pichu,Crouching,0.141,3.146,0.127,0.61
+Luigi's fireball,Pichu,Dash toward it,0.381,1.639,0.237,0.437
+Luigi's fireball,Pichu,Dash away,0.033,1.573,0.0,0.0
+Luigi's fireball,Pichu,Run toward it,0.924,1.831,0.986,1.189
+Luigi's fireball,Pichu,Run away,0.093,5.438,0.0,0.0
+Luigi's fireball,Pikachu,average of six,0.241,1.613,0.55,0.616
+Luigi's fireball,Pikachu,Standing,1.091,4.169,0.274,0.563
+Luigi's fireball,Pikachu,Crouching,0.0,1.455,0.901,0.771
+Luigi's fireball,Pikachu,Dash toward it,0.0,0.703,0.677,0.672
+Luigi's fireball,Pikachu,Dash away,0.0,0.001,0.0,0.0
+Luigi's fireball,Pikachu,Run toward it,0.352,1.406,1.448,1.467
+Luigi's fireball,Pikachu,Run away,0.0,1.948,0.0,0.225
+Luigi's fireball,Roy,average of six,0.078,1.499,0.194,0.29
+Luigi's fireball,Roy,Standing,0.048,3.069,0.0,0.131
+Luigi's fireball,Roy,Crouching,0.0,1.984,0.146,0.751
+Luigi's fireball,Roy,Dash toward it,0.0,0.0,0.004,0.0
+Luigi's fireball,Roy,Dash away,0.0,0.0,0.0,0.0
+Luigi's fireball,Roy,Run toward it,0.421,1.701,1.013,0.859
+Luigi's fireball,Roy,Run away,0.0,2.241,0.0,0.0
+Luigi's fireball,Samus,average of six,2.637,6.745,0.167,0.18
+Luigi's fireball,Samus,Standing,2.089,6.205,0.047,0.012
+Luigi's fireball,Samus,Crouching,1.767,5.42,0.0,0.042
+Luigi's fireball,Samus,Dash toward it,1.152,3.459,0.0,0.012
+Luigi's fireball,Samus,Dash away,0.419,5.37,0.057,0.003
+Luigi's fireball,Samus,Run toward it,1.58,3.606,0.497,0.71
+Luigi's fireball,Samus,Run away,8.817,16.409,0.4,0.304
+Luigi's fireball,Sheik,average of six,1.432,5.302,0.092,0.137
+Luigi's fireball,Sheik,Standing,1.79,6.795,0.028,0.0
+Luigi's fireball,Sheik,Crouching,1.679,5.764,0.0,0.0
+Luigi's fireball,Sheik,Dash toward it,0.49,2.22,0.0,0.042
+Luigi's fireball,Sheik,Dash away,0.176,2.453,0.0,0.0
+Luigi's fireball,Sheik,Run toward it,1.24,3.462,0.523,0.778
+Luigi's fireball,Sheik,Run away,3.219,11.117,0.0,0.0
+Luigi's fireball,Young Link,average of six,1.08,3.753,0.242,0.365
+Luigi's fireball,Young Link,Standing,1.102,3.846,0.071,0.263
+Luigi's fireball,Young Link,Crouching,0.787,3.667,0.028,0.329
+Luigi's fireball,Young Link,Dash toward it,0.685,1.799,0.345,0.514
+Luigi's fireball,Young Link,Dash away,0.229,2.161,0.0,0.0
+Luigi's fireball,Young Link,Run toward it,1.162,2.184,1.008,1.083
+Luigi's fireball,Young Link,Run away,2.513,8.86,0.0,0.0
+Luigi's fireball,Zelda,average of six,7.014,10.835,0.192,0.338
+Luigi's fireball,Zelda,Standing,2.518,7.274,0.043,0.008
+Luigi's fireball,Zelda,Crouching,2.838,6.58,0.0,0.492
+Luigi's fireball,Zelda,Dash toward it,0.585,3.122,0.007,0.167
+Luigi's fireball,Zelda,Dash away,21.9,27.416,0.4,0.4
+Luigi's fireball,Zelda,Run toward it,0.89,3.309,0.305,0.565
+Luigi's fireball,Zelda,Run away,13.353,17.311,0.4,0.4
+Dr. Mario's pill,average of 25,average of six,0.888,3.572,0.261,0.374
+Dr. Mario's pill,average of 25,Standing,1.222,4.798,0.147,0.274
+Dr. Mario's pill,average of 25,Crouching,1.048,4.088,0.28,0.491
+Dr. Mario's pill,average of 25,Dash toward it,0.35,1.746,0.19,0.287
+Dr. Mario's pill,average of 25,Dash away,0.975,3.756,0.022,0.08
+Dr. Mario's pill,average of 25,Run toward it,0.623,2.127,0.802,0.871
+Dr. Mario's pill,average of 25,Run away,1.112,4.916,0.121,0.242
+Dr. Mario's pill,Bowser,average of six,0.185,2.106,0.132,0.158
+Dr. Mario's pill,Bowser,Standing,0.14,3.523,0.015,0.106
+Dr. Mario's pill,Bowser,Crouching,0.122,1.472,0.059,0.19
+Dr. Mario's pill,Bowser,Dash toward it,0.094,1.345,0.182,0.187
+Dr. Mario's pill,Bowser,Dash away,0.511,3.064,0.007,0.082
+Dr. Mario's pill,Bowser,Run toward it,0.037,1.164,0.527,0.32
+Dr. Mario's pill,Bowser,Run away,0.206,2.069,0.0,0.062
+Dr. Mario's pill,Captain Falcon,average of six,0.618,3.325,0.248,0.38
+Dr. Mario's pill,Captain Falcon,Standing,0.983,5.406,0.008,0.093
+Dr. Mario's pill,Captain Falcon,Crouching,0.934,4.748,0.405,0.653
+Dr. Mario's pill,Captain Falcon,Dash toward it,0.259,1.733,0.113,0.24
+Dr. Mario's pill,Captain Falcon,Dash away,0.478,2.727,0.0,0.009
+Dr. Mario's pill,Captain Falcon,Run toward it,0.632,2.066,0.901,1.029
+Dr. Mario's pill,Captain Falcon,Run away,0.42,3.27,0.062,0.257
+Dr. Mario's pill,Donkey Kong,average of six,0.375,1.336,0.286,0.192
+Dr. Mario's pill,Donkey Kong,Standing,0.056,1.231,0.069,0.118
+Dr. Mario's pill,Donkey Kong,Crouching,0.308,1.091,0.138,0.168
+Dr. Mario's pill,Donkey Kong,Dash toward it,0.244,0.804,0.065,0.091
+Dr. Mario's pill,Donkey Kong,Dash away,1.069,2.666,0.0,0.035
+Dr. Mario's pill,Donkey Kong,Run toward it,0.057,0.545,1.086,0.519
+Dr. Mario's pill,Donkey Kong,Run away,0.518,1.68,0.36,0.223
+Dr. Mario's pill,Dr. Mario,average of six,0.638,2.861,0.453,0.598
+Dr. Mario's pill,Dr. Mario,Standing,0.913,3.957,0.341,0.448
+Dr. Mario's pill,Dr. Mario,Crouching,0.944,3.773,0.665,1.002
+Dr. Mario's pill,Dr. Mario,Dash toward it,0.098,1.242,0.34,0.448
+Dr. Mario's pill,Dr. Mario,Dash away,0.834,2.546,0.022,0.116
+Dr. Mario's pill,Dr. Mario,Run toward it,0.542,1.891,1.131,1.187
+Dr. Mario's pill,Dr. Mario,Run away,0.5,3.756,0.221,0.386
+Dr. Mario's pill,Falco,average of six,0.555,3.26,0.396,0.589
+Dr. Mario's pill,Falco,Standing,0.996,5.112,0.212,0.369
+Dr. Mario's pill,Falco,Crouching,0.155,3.163,0.213,0.465
+Dr. Mario's pill,Falco,Dash toward it,0.211,1.542,0.441,0.63
+Dr. Mario's pill,Falco,Dash away,0.667,2.624,0.017,0.113
+Dr. Mario's pill,Falco,Run toward it,0.561,2.188,1.193,1.398
+Dr. Mario's pill,Falco,Run away,0.741,4.933,0.302,0.555
+Dr. Mario's pill,Fox,average of six,0.695,3.206,0.428,0.636
+Dr. Mario's pill,Fox,Standing,1.639,5.504,0.29,0.556
+Dr. Mario's pill,Fox,Crouching,0.442,4.007,0.245,0.519
+Dr. Mario's pill,Fox,Dash toward it,0.272,1.605,0.365,0.54
+Dr. Mario's pill,Fox,Dash away,0.414,2.506,0.005,0.05
+Dr. Mario's pill,Fox,Run toward it,0.909,2.147,1.215,1.366
+Dr. Mario's pill,Fox,Run away,0.494,3.47,0.447,0.784
+Dr. Mario's pill,Ganondorf,average of six,0.858,4.793,0.118,0.24
+Dr. Mario's pill,Ganondorf,Standing,0.713,5.583,0.001,0.051
+Dr. Mario's pill,Ganondorf,Crouching,0.912,5.086,0.254,0.54
+Dr. Mario's pill,Ganondorf,Dash toward it,0.315,2.545,0.056,0.185
+Dr. Mario's pill,Ganondorf,Dash away,1.131,4.934,0.0,0.018
+Dr. Mario's pill,Ganondorf,Run toward it,0.535,2.832,0.397,0.634
+Dr. Mario's pill,Ganondorf,Run away,1.542,7.78,0.0,0.012
+Dr. Mario's pill,Ice Climbers,average of six,0.484,3.218,0.311,0.441
+Dr. Mario's pill,Ice Climbers,Standing,1.212,4.538,0.259,0.426
+Dr. Mario's pill,Ice Climbers,Crouching,0.206,3.049,0.318,0.444
+Dr. Mario's pill,Ice Climbers,Dash toward it,0.134,1.701,0.27,0.408
+Dr. Mario's pill,Ice Climbers,Dash away,0.523,3.408,0.021,0.088
+Dr. Mario's pill,Ice Climbers,Run toward it,0.463,2.018,0.917,1.063
+Dr. Mario's pill,Ice Climbers,Run away,0.367,4.597,0.079,0.217
+Dr. Mario's pill,Jigglypuff,average of six,0.419,2.87,0.194,0.266
+Dr. Mario's pill,Jigglypuff,Standing,0.55,3.982,0.126,0.236
+Dr. Mario's pill,Jigglypuff,Crouching,0.77,3.802,0.202,0.375
+Dr. Mario's pill,Jigglypuff,Dash toward it,0.026,1.035,0.174,0.185
+Dr. Mario's pill,Jigglypuff,Dash away,0.662,3.229,0.042,0.116
+Dr. Mario's pill,Jigglypuff,Run toward it,0.144,1.399,0.581,0.59
+Dr. Mario's pill,Jigglypuff,Run away,0.362,3.771,0.04,0.093
+Dr. Mario's pill,Kirby,average of six,1.124,4.188,0.188,0.328
+Dr. Mario's pill,Kirby,Standing,1.555,5.02,0.021,0.126
+Dr. Mario's pill,Kirby,Crouching,1.451,4.566,0.139,0.32
+Dr. Mario's pill,Kirby,Dash toward it,0.489,2.274,0.175,0.349
+Dr. Mario's pill,Kirby,Dash away,0.941,4.891,0.0,0.012
+Dr. Mario's pill,Kirby,Run toward it,1.121,2.771,0.793,1.018
+Dr. Mario's pill,Kirby,Run away,1.19,5.606,0.001,0.142
+Dr. Mario's pill,Link,average of six,0.941,4.902,0.188,0.33
+Dr. Mario's pill,Link,Standing,0.957,5.268,0.082,0.212
+Dr. Mario's pill,Link,Crouching,0.886,4.623,0.257,0.422
+Dr. Mario's pill,Link,Dash toward it,0.669,2.689,0.131,0.296
+Dr. Mario's pill,Link,Dash away,0.849,5.277,0.023,0.11
+Dr. Mario's pill,Link,Run toward it,0.777,2.9,0.625,0.84
+Dr. Mario's pill,Link,Run away,1.505,8.656,0.009,0.101
+Dr. Mario's pill,Luigi,average of six,0.787,3.685,0.391,0.548
+Dr. Mario's pill,Luigi,Standing,1.358,4.696,0.269,0.312
+Dr. Mario's pill,Luigi,Crouching,1.149,4.585,0.479,0.828
+Dr. Mario's pill,Luigi,Dash toward it,0.095,1.473,0.315,0.457
+Dr. Mario's pill,Luigi,Dash away,0.867,3.747,0.0,0.045
+Dr. Mario's pill,Luigi,Run toward it,0.54,2.281,1.143,1.21
+Dr. Mario's pill,Luigi,Run away,0.714,5.33,0.137,0.438
+Dr. Mario's pill,Mario,average of six,0.696,2.95,0.461,0.623
+Dr. Mario's pill,Mario,Standing,0.98,4.092,0.359,0.505
+Dr. Mario's pill,Mario,Crouching,1.024,3.796,0.681,1.029
+Dr. Mario's pill,Mario,Dash toward it,0.108,1.292,0.343,0.458
+Dr. Mario's pill,Mario,Dash away,0.874,2.641,0.022,0.117
+Dr. Mario's pill,Mario,Run toward it,0.591,1.958,1.136,1.224
+Dr. Mario's pill,Mario,Run away,0.603,3.918,0.226,0.405
+Dr. Mario's pill,Marth,average of six,1.055,2.803,0.179,0.237
+Dr. Mario's pill,Marth,Standing,1.631,5.803,0.02,0.163
+Dr. Mario's pill,Marth,Crouching,1.327,3.695,0.041,0.295
+Dr. Mario's pill,Marth,Dash toward it,0.144,0.471,0.052,0.053
+Dr. Mario's pill,Marth,Dash away,1.619,3.079,0.0,0.0
+Dr. Mario's pill,Marth,Run toward it,0.529,1.375,0.919,0.8
+Dr. Mario's pill,Marth,Run away,1.079,2.394,0.043,0.111
+Dr. Mario's pill,Mewtwo,average of six,1.168,4.256,0.201,0.322
+Dr. Mario's pill,Mewtwo,Standing,1.405,5.694,0.105,0.231
+Dr. Mario's pill,Mewtwo,Crouching,1.39,5.084,0.097,0.196
+Dr. Mario's pill,Mewtwo,Dash toward it,0.687,2.235,0.132,0.179
+Dr. Mario's pill,Mewtwo,Dash away,0.803,4.095,0.063,0.185
+Dr. Mario's pill,Mewtwo,Run toward it,0.854,2.774,0.673,0.842
+Dr. Mario's pill,Mewtwo,Run away,1.872,5.656,0.137,0.3
+Dr. Mario's pill,Mr. Game & Watch,average of six,0.287,1.465,0.184,0.167
+Dr. Mario's pill,Mr. Game & Watch,Standing,0.063,2.068,0.176,0.26
+Dr. Mario's pill,Mr. Game & Watch,Crouching,1.059,4.319,0.011,0.231
+Dr. Mario's pill,Mr. Game & Watch,Dash toward it,0.104,0.283,0.163,0.039
+Dr. Mario's pill,Mr. Game & Watch,Dash away,0.413,1.317,0.14,0.193
+Dr. Mario's pill,Mr. Game & Watch,Run toward it,0.024,0.387,0.494,0.206
+Dr. Mario's pill,Mr. Game & Watch,Run away,0.061,0.415,0.119,0.069
+Dr. Mario's pill,Ness,average of six,1.147,4.028,0.214,0.37
+Dr. Mario's pill,Ness,Standing,2.136,5.583,0.204,0.366
+Dr. Mario's pill,Ness,Crouching,1.482,4.786,0.037,0.203
+Dr. Mario's pill,Ness,Dash toward it,0.384,1.968,0.14,0.279
+Dr. Mario's pill,Ness,Dash away,1.156,4.103,0.037,0.121
+Dr. Mario's pill,Ness,Run toward it,0.597,2.247,0.792,0.995
+Dr. Mario's pill,Ness,Run away,1.129,5.478,0.074,0.254
+Dr. Mario's pill,Peach,average of six,1.477,5.336,0.195,0.361
+Dr. Mario's pill,Peach,Standing,2.406,6.699,0.039,0.246
+Dr. Mario's pill,Peach,Crouching,1.711,5.14,0.511,0.78
+Dr. Mario's pill,Peach,Dash toward it,0.69,2.792,0.107,0.273
+Dr. Mario's pill,Peach,Dash away,1.684,6.438,0.014,0.087
+Dr. Mario's pill,Peach,Run toward it,0.673,2.635,0.486,0.687
+Dr. Mario's pill,Peach,Run away,1.695,8.312,0.011,0.094
+Dr. Mario's pill,Pichu,average of six,0.677,2.985,0.386,0.552
+Dr. Mario's pill,Pichu,Standing,1.267,3.565,0.393,0.49
+Dr. Mario's pill,Pichu,Crouching,0.757,3.378,0.482,0.743
+Dr. Mario's pill,Pichu,Dash toward it,0.293,2.031,0.225,0.393
+Dr. Mario's pill,Pichu,Dash away,0.601,3.288,0.022,0.163
+Dr. Mario's pill,Pichu,Run toward it,0.751,2.341,0.947,1.109
+Dr. Mario's pill,Pichu,Run away,0.392,3.311,0.248,0.414
+Dr. Mario's pill,Pikachu,average of six,0.548,2.247,0.463,0.585
+Dr. Mario's pill,Pikachu,Standing,1.031,3.871,0.341,0.599
+Dr. Mario's pill,Pikachu,Crouching,0.61,2.253,0.607,0.676
+Dr. Mario's pill,Pikachu,Dash toward it,0.244,1.239,0.467,0.554
+Dr. Mario's pill,Pikachu,Dash away,0.428,1.688,0.001,0.019
+Dr. Mario's pill,Pikachu,Run toward it,0.524,1.925,1.135,1.168
+Dr. Mario's pill,Pikachu,Run away,0.45,2.503,0.229,0.497
+Dr. Mario's pill,Roy,average of six,0.862,2.551,0.172,0.227
+Dr. Mario's pill,Roy,Standing,0.079,2.877,0.04,0.223
+Dr. Mario's pill,Roy,Crouching,1.309,4.192,0.048,0.293
+Dr. Mario's pill,Roy,Dash toward it,0.265,0.641,0.062,0.072
+Dr. Mario's pill,Roy,Dash away,1.961,3.777,0.0,0.001
+Dr. Mario's pill,Roy,Run toward it,0.35,1.152,0.863,0.701
+Dr. Mario's pill,Roy,Run away,1.207,2.67,0.019,0.073
+Dr. Mario's pill,Samus,average of six,1.825,5.929,0.07,0.164
+Dr. Mario's pill,Samus,Standing,1.908,6.439,0.002,0.086
+Dr. Mario's pill,Samus,Crouching,2.196,6.57,0.003,0.15
+Dr. Mario's pill,Samus,Dash toward it,0.987,2.987,0.015,0.075
+Dr. Mario's pill,Samus,Dash away,1.19,5.708,0.0,0.021
+Dr. Mario's pill,Samus,Run toward it,1.592,3.758,0.402,0.633
+Dr. Mario's pill,Samus,Run away,3.075,10.112,0.0,0.019
+Dr. Mario's pill,Sheik,average of six,1.29,4.645,0.139,0.28
+Dr. Mario's pill,Sheik,Standing,2.295,7.247,0.0,0.04
+Dr. Mario's pill,Sheik,Crouching,2.172,5.738,0.229,0.471
+Dr. Mario's pill,Sheik,Dash toward it,0.557,2.401,0.037,0.149
+Dr. Mario's pill,Sheik,Dash away,0.629,4.217,0.015,0.076
+Dr. Mario's pill,Sheik,Run toward it,0.848,2.636,0.488,0.705
+Dr. Mario's pill,Sheik,Run away,1.239,5.634,0.064,0.238
+Dr. Mario's pill,Young Link,average of six,0.781,3.24,0.389,0.487
+Dr. Mario's pill,Young Link,Standing,1.203,4.457,0.298,0.436
+Dr. Mario's pill,Young Link,Crouching,0.657,3.479,0.497,0.62
+Dr. Mario's pill,Young Link,Dash toward it,0.496,1.824,0.29,0.389
+Dr. Mario's pill,Young Link,Dash away,0.436,2.842,0.103,0.174
+Dr. Mario's pill,Young Link,Run toward it,0.833,2.083,0.939,1.018
+Dr. Mario's pill,Young Link,Run away,1.059,4.754,0.209,0.286
+Dr. Mario's pill,Zelda,average of six,2.71,7.11,0.128,0.273
+Dr. Mario's pill,Zelda,Standing,3.062,7.743,0.014,0.149
+Dr. Mario's pill,Zelda,Crouching,2.22,5.804,0.395,0.671
+Dr. Mario's pill,Zelda,Dash toward it,0.873,3.488,0.085,0.237
+Dr. Mario's pill,Zelda,Dash away,3.632,9.09,0.002,0.054
+Dr. Mario's pill,Zelda,Run toward it,1.085,3.709,0.272,0.503
+Dr. Mario's pill,Zelda,Run away,5.386,12.828,0.0,0.027
+Samus's homing missile,average of 25,average of six,1.03,4.055,0.19,0.289
+Samus's homing missile,average of 25,Standing,1.231,4.995,0.027,0.141
+Samus's homing missile,average of 25,Crouching,1.073,4.677,0.106,0.32
+Samus's homing missile,average of 25,Dash toward it,0.407,2.041,0.166,0.266
+Samus's homing missile,average of 25,Dash away,1.425,4.406,0.0,0.002
+Samus's homing missile,average of 25,Run toward it,0.667,2.317,0.785,0.859
+Samus's homing missile,average of 25,Run away,1.377,5.89,0.056,0.146
+Samus's homing missile,Bowser,average of six,0.442,2.964,0.11,0.087
+Samus's homing missile,Bowser,Standing,0.312,3.724,0.0,0.002
+Samus's homing missile,Bowser,Crouching,0.096,1.804,0.0,0.04
+Samus's homing missile,Bowser,Dash toward it,0.154,2.087,0.159,0.146
+Samus's homing missile,Bowser,Dash away,1.964,6.863,0.0,0.019
+Samus's homing missile,Bowser,Run toward it,0.006,1.089,0.499,0.311
+Samus's homing missile,Bowser,Run away,0.121,2.216,0.0,0.002
+Samus's homing missile,Captain Falcon,average of six,0.624,3.706,0.193,0.321
+Samus's homing missile,Captain Falcon,Standing,1.079,5.765,0.0,0.003
+Samus's homing missile,Captain Falcon,Crouching,0.953,5.684,0.111,0.464
+Samus's homing missile,Captain Falcon,Dash toward it,0.297,1.983,0.104,0.22
+Samus's homing missile,Captain Falcon,Dash away,0.38,2.665,0.0,0.0
+Samus's homing missile,Captain Falcon,Run toward it,0.655,2.222,0.893,1.033
+Samus's homing missile,Captain Falcon,Run away,0.378,3.914,0.051,0.204
+Samus's homing missile,Donkey Kong,average of six,0.281,1.469,0.276,0.189
+Samus's homing missile,Donkey Kong,Standing,0.03,1.847,0.0,0.043
+Samus's homing missile,Donkey Kong,Crouching,0.212,1.426,0.065,0.109
+Samus's homing missile,Donkey Kong,Dash toward it,0.147,0.886,0.022,0.042
+Samus's homing missile,Donkey Kong,Dash away,0.775,2.211,0.0,0.0
+Samus's homing missile,Donkey Kong,Run toward it,0.02,0.665,1.142,0.629
+Samus's homing missile,Donkey Kong,Run away,0.5,1.779,0.429,0.312
+Samus's homing missile,Dr. Mario,average of six,0.655,3.292,0.341,0.517
+Samus's homing missile,Dr. Mario,Standing,0.959,4.298,0.052,0.293
+Samus's homing missile,Dr. Mario,Crouching,0.973,4.613,0.418,0.798
+Samus's homing missile,Dr. Mario,Dash toward it,0.063,1.635,0.358,0.481
+Samus's homing missile,Dr. Mario,Dash away,0.741,2.12,0.0,0.0
+Samus's homing missile,Dr. Mario,Run toward it,0.603,2.08,1.139,1.208
+Samus's homing missile,Dr. Mario,Run away,0.591,5.006,0.076,0.325
+Samus's homing missile,Falco,average of six,0.657,3.525,0.306,0.511
+Samus's homing missile,Falco,Standing,1.067,4.888,0.027,0.25
+Samus's homing missile,Falco,Crouching,0.064,3.333,0.088,0.37
+Samus's homing missile,Falco,Dash toward it,0.315,1.834,0.437,0.624
+Samus's homing missile,Falco,Dash away,0.99,2.713,0.0,0.0
+Samus's homing missile,Falco,Run toward it,0.537,2.253,1.169,1.372
+Samus's homing missile,Falco,Run away,0.967,6.131,0.115,0.453
+Samus's homing missile,Fox,average of six,0.746,3.482,0.317,0.547
+Samus's homing missile,Fox,Standing,1.714,5.698,0.078,0.424
+Samus's homing missile,Fox,Crouching,0.373,4.421,0.045,0.353
+Samus's homing missile,Fox,Dash toward it,0.556,2.23,0.324,0.539
+Samus's homing missile,Fox,Dash away,0.313,1.969,0.0,0.0
+Samus's homing missile,Fox,Run toward it,0.955,2.447,1.196,1.384
+Samus's homing missile,Fox,Run away,0.563,4.128,0.261,0.582
+Samus's homing missile,Ganondorf,average of six,1.158,5.428,0.071,0.182
+Samus's homing missile,Ganondorf,Standing,0.764,5.616,0.0,0.0
+Samus's homing missile,Ganondorf,Crouching,1.006,5.911,0.024,0.34
+Samus's homing missile,Ganondorf,Dash toward it,0.437,3.24,0.019,0.138
+Samus's homing missile,Ganondorf,Dash away,1.948,6.684,0.0,0.0
+Samus's homing missile,Ganondorf,Run toward it,0.573,3.047,0.381,0.614
+Samus's homing missile,Ganondorf,Run away,2.223,8.068,0.0,0.0
+Samus's homing missile,Ice Climbers,average of six,0.512,3.532,0.194,0.342
+Samus's homing missile,Ice Climbers,Standing,1.318,4.924,0.018,0.246
+Samus's homing missile,Ice Climbers,Crouching,0.066,3.275,0.022,0.282
+Samus's homing missile,Ice Climbers,Dash toward it,0.156,1.88,0.242,0.397
+Samus's homing missile,Ice Climbers,Dash away,0.83,3.883,0.0,0.0
+Samus's homing missile,Ice Climbers,Run toward it,0.428,2.212,0.879,1.048
+Samus's homing missile,Ice Climbers,Run away,0.276,5.016,0.001,0.076
+Samus's homing missile,Jigglypuff,average of six,0.735,3.977,0.101,0.15
+Samus's homing missile,Jigglypuff,Standing,0.503,4.646,0.0,0.042
+Samus's homing missile,Jigglypuff,Crouching,0.871,4.855,0.0,0.142
+Samus's homing missile,Jigglypuff,Dash toward it,0.02,1.315,0.124,0.191
+Samus's homing missile,Jigglypuff,Dash away,0.855,4.645,0.0,0.0
+Samus's homing missile,Jigglypuff,Run toward it,0.153,1.482,0.482,0.525
+Samus's homing missile,Jigglypuff,Run away,2.007,6.919,0.0,0.0
+Samus's homing missile,Kirby,average of six,1.259,5.491,0.143,0.222
+Samus's homing missile,Kirby,Standing,1.772,6.1,0.0,0.0
+Samus's homing missile,Kirby,Crouching,1.532,5.557,0.0,0.086
+Samus's homing missile,Kirby,Dash toward it,0.532,2.47,0.129,0.29
+Samus's homing missile,Kirby,Dash away,1.292,6.778,0.0,0.0
+Samus's homing missile,Kirby,Run toward it,1.158,3.076,0.727,0.954
+Samus's homing missile,Kirby,Run away,1.267,8.963,0.0,0.002
+Samus's homing missile,Link,average of six,1.519,5.278,0.121,0.232
+Samus's homing missile,Link,Standing,1.075,5.314,0.0,0.098
+Samus's homing missile,Link,Crouching,0.946,5.171,0.0,0.182
+Samus's homing missile,Link,Dash toward it,0.89,3.242,0.1,0.26
+Samus's homing missile,Link,Dash away,3.005,7.129,0.0,0.0
+Samus's homing missile,Link,Run toward it,0.866,3.14,0.625,0.853
+Samus's homing missile,Link,Run away,2.33,7.674,0.0,0.003
+Samus's homing missile,Luigi,average of six,1.279,4.111,0.312,0.523
+Samus's homing missile,Luigi,Standing,1.396,4.84,0.004,0.201
+Samus's homing missile,Luigi,Crouching,1.36,5.389,0.287,0.713
+Samus's homing missile,Luigi,Dash toward it,0.076,1.622,0.359,0.543
+Samus's homing missile,Luigi,Dash away,2.128,4.31,0.0,0.0
+Samus's homing missile,Luigi,Run toward it,0.945,2.797,1.153,1.257
+Samus's homing missile,Luigi,Run away,1.766,5.709,0.069,0.422
+Samus's homing missile,Mario,average of six,0.719,3.448,0.341,0.529
+Samus's homing missile,Mario,Standing,1.061,4.405,0.062,0.313
+Samus's homing missile,Mario,Crouching,1.045,4.662,0.422,0.807
+Samus's homing missile,Mario,Dash toward it,0.114,1.88,0.346,0.491
+Samus's homing missile,Mario,Dash away,0.758,2.248,0.0,0.0
+Samus's homing missile,Mario,Run toward it,0.664,2.168,1.139,1.231
+Samus's homing missile,Mario,Run away,0.671,5.323,0.077,0.329
+Samus's homing missile,Marth,average of six,0.867,2.659,0.162,0.172
+Samus's homing missile,Marth,Standing,1.514,5.489,0.0,0.054
+Samus's homing missile,Marth,Crouching,0.949,3.482,0.008,0.176
+Samus's homing missile,Marth,Dash toward it,0.419,0.882,0.066,0.078
+Samus's homing missile,Marth,Dash away,0.893,2.302,0.0,0.0
+Samus's homing missile,Marth,Run toward it,0.518,1.449,0.871,0.661
+Samus's homing missile,Marth,Run away,0.907,2.349,0.026,0.063
+Samus's homing missile,Mewtwo,average of six,1.346,4.564,0.124,0.221
+Samus's homing missile,Mewtwo,Standing,1.605,5.522,0.0,0.091
+Samus's homing missile,Mewtwo,Crouching,1.68,5.288,0.0,0.014
+Samus's homing missile,Mewtwo,Dash toward it,0.866,2.447,0.072,0.221
+Samus's homing missile,Mewtwo,Dash away,1.424,4.65,0.0,0.003
+Samus's homing missile,Mewtwo,Run toward it,1.122,2.922,0.672,0.893
+Samus's homing missile,Mewtwo,Run away,1.376,6.557,0.0,0.107
+Samus's homing missile,Mr. Game & Watch,average of six,0.273,1.591,0.114,0.068
+Samus's homing missile,Mr. Game & Watch,Standing,0.018,2.223,0.016,0.171
+Samus's homing missile,Mr. Game & Watch,Crouching,1.214,5.368,0.0,0.0
+Samus's homing missile,Mr. Game & Watch,Dash toward it,0.014,0.132,0.11,0.0
+Samus's homing missile,Mr. Game & Watch,Dash away,0.333,1.059,0.001,0.008
+Samus's homing missile,Mr. Game & Watch,Run toward it,0.051,0.443,0.535,0.221
+Samus's homing missile,Mr. Game & Watch,Run away,0.01,0.321,0.023,0.011
+Samus's homing missile,Ness,average of six,1.533,4.715,0.141,0.233
+Samus's homing missile,Ness,Standing,2.09,5.573,0.0,0.091
+Samus's homing missile,Ness,Crouching,1.483,5.556,0.0,0.049
+Samus's homing missile,Ness,Dash toward it,0.434,2.178,0.088,0.243
+Samus's homing missile,Ness,Dash away,1.812,4.535,0.0,0.0
+Samus's homing missile,Ness,Run toward it,0.647,2.559,0.76,0.992
+Samus's homing missile,Ness,Run away,2.733,7.888,0.0,0.024
+Samus's homing missile,Peach,average of six,2.098,6.189,0.116,0.243
+Samus's homing missile,Peach,Standing,2.106,6.738,0.0,0.01
+Samus's homing missile,Peach,Crouching,1.753,6.017,0.152,0.544
+Samus's homing missile,Peach,Dash toward it,0.762,3.117,0.086,0.237
+Samus's homing missile,Peach,Dash away,4.643,9.253,0.0,0.0
+Samus's homing missile,Peach,Run toward it,0.665,2.726,0.455,0.668
+Samus's homing missile,Peach,Run away,2.658,9.285,0.0,0.0
+Samus's homing missile,Pichu,average of six,0.772,3.78,0.22,0.388
+Samus's homing missile,Pichu,Standing,1.412,4.174,0.093,0.344
+Samus's homing missile,Pichu,Crouching,0.584,3.969,0.177,0.531
+Samus's homing missile,Pichu,Dash toward it,0.32,2.215,0.16,0.292
+Samus's homing missile,Pichu,Dash away,0.697,4.043,0.0,0.0
+Samus's homing missile,Pichu,Run toward it,0.738,2.696,0.883,1.069
+Samus's homing missile,Pichu,Run away,0.882,5.584,0.007,0.092
+Samus's homing missile,Pikachu,average of six,0.635,2.774,0.448,0.558
+Samus's homing missile,Pikachu,Standing,1.09,4.315,0.213,0.463
+Samus's homing missile,Pikachu,Crouching,0.523,2.39,0.593,0.721
+Samus's homing missile,Pikachu,Dash toward it,0.408,1.455,0.418,0.492
+Samus's homing missile,Pikachu,Dash away,0.696,2.43,0.0,0.0
+Samus's homing missile,Pikachu,Run toward it,0.566,2.233,1.252,1.268
+Samus's homing missile,Pikachu,Run away,0.525,3.819,0.211,0.403
+Samus's homing missile,Roy,average of six,0.853,2.656,0.159,0.174
+Samus's homing missile,Roy,Standing,0.193,3.024,0.0,0.077
+Samus's homing missile,Roy,Crouching,1.129,3.999,0.036,0.244
+Samus's homing missile,Roy,Dash toward it,0.101,0.4,0.064,0.046
+Samus's homing missile,Roy,Dash away,1.631,3.237,0.0,0.0
+Samus's homing missile,Roy,Run toward it,0.597,1.601,0.842,0.646
+Samus's homing missile,Roy,Run away,1.467,3.677,0.009,0.032
+Samus's homing missile,Samus,average of six,1.895,6.312,0.055,0.096
+Samus's homing missile,Samus,Standing,1.852,6.593,0.0,0.0
+Samus's homing missile,Samus,Crouching,2.581,7.142,0.0,0.034
+Samus's homing missile,Samus,Dash toward it,0.947,3.139,0.0,0.026
+Samus's homing missile,Samus,Dash away,1.176,5.349,0.0,0.0
+Samus's homing missile,Samus,Run toward it,1.443,3.697,0.328,0.513
+Samus's homing missile,Samus,Run away,3.371,11.95,0.0,0.0
+Samus's homing missile,Sheik,average of six,1.198,4.877,0.07,0.139
+Samus's homing missile,Sheik,Standing,2.098,7.122,0.0,0.0
+Samus's homing missile,Sheik,Crouching,2.366,6.945,0.0,0.089
+Samus's homing missile,Sheik,Dash toward it,0.623,2.516,0.0,0.085
+Samus's homing missile,Sheik,Dash away,0.376,3.535,0.0,0.0
+Samus's homing missile,Sheik,Run toward it,0.834,2.699,0.421,0.65
+Samus's homing missile,Sheik,Run away,0.894,6.449,0.0,0.011
+Samus's homing missile,Young Link,average of six,0.806,3.381,0.267,0.395
+Samus's homing missile,Young Link,Standing,1.126,4.286,0.122,0.32
+Samus's homing missile,Young Link,Crouching,0.68,3.841,0.159,0.44
+Samus's homing missile,Young Link,Dash toward it,0.584,2.354,0.336,0.396
+Samus's homing missile,Young Link,Dash away,0.412,2.249,0.0,0.018
+Samus's homing missile,Young Link,Run toward it,0.8,2.273,0.943,1.01
+Samus's homing missile,Young Link,Run away,1.232,5.281,0.041,0.186
+Samus's homing missile,Zelda,average of six,2.889,8.163,0.054,0.18
+Samus's homing missile,Zelda,Standing,2.619,7.755,0.0,0.0
+Samus's homing missile,Zelda,Crouching,2.375,6.839,0.051,0.461
+Samus's homing missile,Zelda,Dash toward it,0.928,3.892,0.027,0.164
+Samus's homing missile,Zelda,Dash away,5.562,13.281,0.0,0.0
+Samus's homing missile,Zelda,Run toward it,1.135,3.959,0.245,0.454
+Samus's homing missile,Zelda,Run away,4.714,13.251,0.0,0.0
+Samus's super missile,average of 25,average of six,1.32,4.547,0.363,0.434
+Samus's super missile,average of 25,Standing,1.027,3.926,0.27,0.389
+Samus's super missile,average of 25,Crouching,1.233,4.259,0.419,0.613
+Samus's super missile,average of 25,Dash toward it,0.287,1.485,0.393,0.456
+Samus's super missile,average of 25,Dash away,2.485,7.889,0.038,0.068
+Samus's super missile,average of 25,Run toward it,0.613,1.933,0.957,0.99
+Samus's super missile,average of 25,Run away,2.275,7.789,0.101,0.09
+Samus's super missile,Bowser,average of six,0.42,4.047,0.262,0.19
+Samus's super missile,Bowser,Standing,0.115,2.419,0.08,0.175
+Samus's super missile,Bowser,Crouching,0.0,2.082,0.252,0.199
+Samus's super missile,Bowser,Dash toward it,0.092,1.031,0.384,0.178
+Samus's super missile,Bowser,Dash away,1.314,8.998,0.028,0.0
+Samus's super missile,Bowser,Run toward it,0.006,1.477,0.792,0.586
+Samus's super missile,Bowser,Run away,0.993,8.275,0.038,0.0
+Samus's super missile,Captain Falcon,average of six,0.703,3.332,0.355,0.493
+Samus's super missile,Captain Falcon,Standing,1.397,4.681,0.178,0.333
+Samus's super missile,Captain Falcon,Crouching,1.072,5.708,0.476,0.783
+Samus's super missile,Captain Falcon,Dash toward it,0.21,1.361,0.369,0.496
+Samus's super missile,Captain Falcon,Dash away,0.359,2.679,0.001,0.0
+Samus's super missile,Captain Falcon,Run toward it,0.714,1.782,1.085,1.202
+Samus's super missile,Captain Falcon,Run away,0.466,3.779,0.022,0.146
+Samus's super missile,Donkey Kong,average of six,1.073,2.995,0.413,0.126
+Samus's super missile,Donkey Kong,Standing,0.0,0.156,0.297,0.067
+Samus's super missile,Donkey Kong,Crouching,0.003,0.984,0.429,0.088
+Samus's super missile,Donkey Kong,Dash toward it,0.038,0.696,0.204,0.107
+Samus's super missile,Donkey Kong,Dash away,3.791,8.622,0.014,0.032
+Samus's super missile,Donkey Kong,Run toward it,0.028,0.571,1.172,0.442
+Samus's super missile,Donkey Kong,Run away,2.578,6.943,0.359,0.022
+Samus's super missile,Dr. Mario,average of six,0.885,3.763,0.494,0.561
+Samus's super missile,Dr. Mario,Standing,0.543,3.265,0.374,0.473
+Samus's super missile,Dr. Mario,Crouching,0.554,3.201,0.779,1.076
+Samus's super missile,Dr. Mario,Dash toward it,0.023,1.14,0.547,0.537
+Samus's super missile,Dr. Mario,Dash away,1.89,7.589,0.009,0.048
+Samus's super missile,Dr. Mario,Run toward it,0.149,1.379,1.235,1.147
+Samus's super missile,Dr. Mario,Run away,2.149,6.001,0.02,0.082
+Samus's super missile,Falco,average of six,1.244,3.878,0.499,0.677
+Samus's super missile,Falco,Standing,0.843,3.865,0.385,0.602
+Samus's super missile,Falco,Crouching,0.039,2.317,0.373,0.507
+Samus's super missile,Falco,Dash toward it,0.118,1.267,0.752,0.947
+Samus's super missile,Falco,Dash away,3.679,7.229,0.005,0.005
+Samus's super missile,Falco,Run toward it,0.34,1.622,1.361,1.578
+Samus's super missile,Falco,Run away,2.447,6.966,0.116,0.423
+Samus's super missile,Fox,average of six,0.693,3.411,0.505,0.685
+Samus's super missile,Fox,Standing,0.933,4.254,0.435,0.678
+Samus's super missile,Fox,Crouching,0.128,3.062,0.385,0.583
+Samus's super missile,Fox,Dash toward it,0.219,1.24,0.589,0.771
+Samus's super missile,Fox,Dash away,1.116,3.85,0.005,0.0
+Samus's super missile,Fox,Run toward it,0.798,2.198,1.325,1.509
+Samus's super missile,Fox,Run away,0.964,5.861,0.291,0.569
+Samus's super missile,Ganondorf,average of six,1.585,5.825,0.275,0.408
+Samus's super missile,Ganondorf,Standing,1.003,4.417,0.125,0.25
+Samus's super missile,Ganondorf,Crouching,1.246,5.708,0.419,0.743
+Samus's super missile,Ganondorf,Dash toward it,0.29,2.086,0.278,0.445
+Samus's super missile,Ganondorf,Dash away,2.855,10.834,0.031,0.025
+Samus's super missile,Ganondorf,Run toward it,0.513,2.052,0.713,0.966
+Samus's super missile,Ganondorf,Run away,3.602,9.852,0.084,0.021
+Samus's super missile,Ice Climbers,average of six,0.636,4.009,0.375,0.462
+Samus's super missile,Ice Climbers,Standing,0.478,3.728,0.343,0.511
+Samus's super missile,Ice Climbers,Crouching,0.013,2.627,0.362,0.556
+Samus's super missile,Ice Climbers,Dash toward it,0.14,1.332,0.463,0.563
+Samus's super missile,Ice Climbers,Dash away,1.561,7.248,0.023,0.057
+Samus's super missile,Ice Climbers,Run toward it,0.253,1.603,1.022,1.088
+Samus's super missile,Ice Climbers,Run away,1.369,7.519,0.037,0.0
+Samus's super missile,Jigglypuff,average of six,0.477,3.182,0.222,0.236
+Samus's super missile,Jigglypuff,Standing,0.204,3.144,0.238,0.375
+Samus's super missile,Jigglypuff,Crouching,1.34,4.605,0.354,0.5
+Samus's super missile,Jigglypuff,Dash toward it,0.0,0.486,0.234,0.126
+Samus's super missile,Jigglypuff,Dash away,0.837,5.626,0.035,0.09
+Samus's super missile,Jigglypuff,Run toward it,0.006,0.65,0.471,0.316
+Samus's super missile,Jigglypuff,Run away,0.477,4.58,0.003,0.008
+Samus's super missile,Kirby,average of six,1.94,6.276,0.336,0.406
+Samus's super missile,Kirby,Standing,2.049,5.522,0.187,0.293
+Samus's super missile,Kirby,Crouching,2.178,5.617,0.305,0.447
+Samus's super missile,Kirby,Dash toward it,0.905,2.561,0.359,0.506
+Samus's super missile,Kirby,Dash away,2.588,10.055,0.093,0.053
+Samus's super missile,Kirby,Run toward it,1.421,3.154,0.882,1.069
+Samus's super missile,Kirby,Run away,2.499,10.745,0.189,0.066
+Samus's super missile,Link,average of six,1.386,5.536,0.339,0.455
+Samus's super missile,Link,Standing,1.08,4.221,0.289,0.483
+Samus's super missile,Link,Crouching,0.411,4.344,0.29,0.471
+Samus's super missile,Link,Dash toward it,0.349,2.205,0.386,0.565
+Samus's super missile,Link,Dash away,2.147,9.43,0.067,0.078
+Samus's super missile,Link,Run toward it,0.658,2.118,0.887,1.11
+Samus's super missile,Link,Run away,3.669,10.896,0.114,0.024
+Samus's super missile,Luigi,average of six,1.043,4.872,0.46,0.544
+Samus's super missile,Luigi,Standing,0.786,3.6,0.267,0.415
+Samus's super missile,Luigi,Crouching,0.744,4.035,0.584,0.913
+Samus's super missile,Luigi,Dash toward it,0.042,1.384,0.548,0.578
+Samus's super missile,Luigi,Dash away,2.339,9.38,0.009,0.015
+Samus's super missile,Luigi,Run toward it,0.211,1.723,1.291,1.252
+Samus's super missile,Luigi,Run away,2.133,9.111,0.061,0.089
+Samus's super missile,Mario,average of six,1.073,3.527,0.498,0.584
+Samus's super missile,Mario,Standing,0.55,3.199,0.387,0.484
+Samus's super missile,Mario,Crouching,0.617,3.311,0.779,1.076
+Samus's super missile,Mario,Dash toward it,0.038,0.986,0.553,0.617
+Samus's super missile,Mario,Dash away,2.645,5.706,0.011,0.056
+Samus's super missile,Mario,Run toward it,0.172,1.442,1.235,1.19
+Samus's super missile,Mario,Run away,2.417,6.519,0.023,0.082
+Samus's super missile,Marth,average of six,2.562,4.647,0.361,0.409
+Samus's super missile,Marth,Standing,2.111,5.191,0.249,0.402
+Samus's super missile,Marth,Crouching,2.06,4.662,0.395,0.69
+Samus's super missile,Marth,Dash toward it,0.239,0.96,0.428,0.396
+Samus's super missile,Marth,Dash away,7.574,9.654,0.0,0.008
+Samus's super missile,Marth,Run toward it,0.797,1.957,1.062,0.934
+Samus's super missile,Marth,Run away,2.59,5.459,0.03,0.022
+Samus's super missile,Mewtwo,average of six,0.559,4.264,0.273,0.361
+Samus's super missile,Mewtwo,Standing,0.937,4.51,0.211,0.395
+Samus's super missile,Mewtwo,Crouching,0.14,2.888,0.146,0.261
+Samus's super missile,Mewtwo,Dash toward it,0.112,1.27,0.287,0.396
+Samus's super missile,Mewtwo,Dash away,1.45,8.667,0.033,0.063
+Samus's super missile,Mewtwo,Run toward it,0.114,1.532,0.903,1.05
+Samus's super missile,Mewtwo,Run away,0.604,6.715,0.06,0.0
+Samus's super missile,Mr. Game & Watch,average of six,0.569,2.583,0.199,0.166
+Samus's super missile,Mr. Game & Watch,Standing,0.046,2.456,0.351,0.411
+Samus's super missile,Mr. Game & Watch,Crouching,2.457,6.078,0.154,0.299
+Samus's super missile,Mr. Game & Watch,Dash toward it,0.0,0.018,0.186,0.001
+Samus's super missile,Mr. Game & Watch,Dash away,0.739,5.247,0.078,0.232
+Samus's super missile,Mr. Game & Watch,Run toward it,0.0,0.131,0.427,0.049
+Samus's super missile,Mr. Game & Watch,Run away,0.171,1.57,0.0,0.004
+Samus's super missile,Ness,average of six,1.491,5.137,0.286,0.379
+Samus's super missile,Ness,Standing,0.645,4.35,0.239,0.363
+Samus's super missile,Ness,Crouching,2.539,5.238,0.247,0.486
+Samus's super missile,Ness,Dash toward it,0.075,1.482,0.288,0.393
+Samus's super missile,Ness,Dash away,3.66,8.848,0.013,0.053
+Samus's super missile,Ness,Run toward it,0.1,1.787,0.848,0.978
+Samus's super missile,Ness,Run away,1.925,9.12,0.079,0.0
+Samus's super missile,Peach,average of six,1.972,6.292,0.345,0.47
+Samus's super missile,Peach,Standing,2.367,5.605,0.242,0.4
+Samus's super missile,Peach,Crouching,0.595,4.299,0.55,0.827
+Samus's super missile,Peach,Dash toward it,0.447,2.128,0.366,0.531
+Samus's super missile,Peach,Dash away,4.13,12.086,0.055,0.07
+Samus's super missile,Peach,Run toward it,0.722,2.188,0.764,0.975
+Samus's super missile,Peach,Run away,3.573,11.445,0.094,0.019
+Samus's super missile,Pichu,average of six,0.66,5.279,0.368,0.494
+Samus's super missile,Pichu,Standing,0.081,1.991,0.361,0.394
+Samus's super missile,Pichu,Crouching,2.143,5.828,0.362,0.654
+Samus's super missile,Pichu,Dash toward it,0.117,1.862,0.405,0.536
+Samus's super missile,Pichu,Dash away,0.616,9.242,0.017,0.182
+Samus's super missile,Pichu,Run toward it,0.323,2.751,1.037,1.188
+Samus's super missile,Pichu,Run away,0.682,9.997,0.028,0.008
+Samus's super missile,Pikachu,average of six,0.994,2.909,0.576,0.649
+Samus's super missile,Pikachu,Standing,0.41,3.373,0.401,0.482
+Samus's super missile,Pikachu,Crouching,1.631,3.666,0.854,1.003
+Samus's super missile,Pikachu,Dash toward it,0.354,1.242,0.636,0.705
+Samus's super missile,Pikachu,Dash away,0.024,1.849,0.007,0.0
+Samus's super missile,Pikachu,Run toward it,1.575,2.907,1.316,1.395
+Samus's super missile,Pikachu,Run away,1.967,4.42,0.241,0.306
+Samus's super missile,Roy,average of six,2.004,4.265,0.384,0.428
+Samus's super missile,Roy,Standing,0.241,2.717,0.254,0.397
+Samus's super missile,Roy,Crouching,1.226,3.627,0.566,0.854
+Samus's super missile,Roy,Dash toward it,0.212,0.9,0.402,0.341
+Samus's super missile,Roy,Dash away,3.97,7.012,0.003,0.047
+Samus's super missile,Roy,Run toward it,1.072,2.385,0.994,0.903
+Samus's super missile,Roy,Run away,5.305,8.948,0.083,0.027
+Samus's super missile,Samus,average of six,3.111,6.866,0.276,0.392
+Samus's super missile,Samus,Standing,2.538,5.757,0.178,0.318
+Samus's super missile,Samus,Crouching,4.299,7.468,0.349,0.515
+Samus's super missile,Samus,Dash toward it,1.215,2.699,0.149,0.269
+Samus's super missile,Samus,Dash away,4.013,11.477,0.073,0.186
+Samus's super missile,Samus,Run toward it,2.186,3.544,0.68,0.914
+Samus's super missile,Samus,Run away,4.412,10.251,0.23,0.147
+Samus's super missile,Sheik,average of six,2.106,5.942,0.2,0.317
+Samus's super missile,Sheik,Standing,2.594,6.431,0.128,0.2
+Samus's super missile,Sheik,Crouching,3.715,7.312,0.103,0.357
+Samus's super missile,Sheik,Dash toward it,0.591,2.258,0.148,0.294
+Samus's super missile,Sheik,Dash away,1.711,7.307,0.052,0.054
+Samus's super missile,Sheik,Run toward it,1.188,2.586,0.722,0.994
+Samus's super missile,Sheik,Run away,2.837,9.755,0.044,0.001
+Samus's super missile,Young Link,average of six,0.518,3.234,0.431,0.501
+Samus's super missile,Young Link,Standing,0.68,2.857,0.354,0.463
+Samus's super missile,Young Link,Crouching,0.229,2.686,0.465,0.645
+Samus's super missile,Young Link,Dash toward it,0.113,1.423,0.543,0.603
+Samus's super missile,Young Link,Dash away,0.812,4.55,0.07,0.178
+Samus's super missile,Young Link,Run toward it,0.375,1.397,1.146,1.11
+Samus's super missile,Young Link,Run away,0.9,6.488,0.01,0.01
+Samus's super missile,Zelda,average of six,3.297,7.604,0.342,0.468
+Samus's super missile,Zelda,Standing,3.044,6.453,0.203,0.354
+Samus's super missile,Zelda,Crouching,1.457,5.126,0.495,0.798
+Samus's super missile,Zelda,Dash toward it,1.229,3.113,0.314,0.499
+Samus's super missile,Zelda,Dash away,6.308,14.044,0.217,0.167
+Samus's super missile,Zelda,Run toward it,1.608,3.383,0.566,0.817
+Samus's super missile,Zelda,Run away,6.135,13.503,0.26,0.175
+Mario's fireball,average of 25,average of six,1.209,4.105,0.296,0.415
+Mario's fireball,average of 25,Standing,1.063,3.935,0.156,0.325
+Mario's fireball,average of 25,Crouching,0.951,3.544,0.34,0.599
+Mario's fireball,average of 25,Dash toward it,0.396,1.721,0.305,0.402
+Mario's fireball,average of 25,Dash away,2.2,6.519,0.015,0.076
+Mario's fireball,average of 25,Run toward it,0.704,2.053,0.933,0.98
+Mario's fireball,average of 25,Run away,1.938,6.859,0.025,0.107
+Mario's fireball,Bowser,average of six,0.738,3.246,0.176,0.153
+Mario's fireball,Bowser,Standing,0.215,2.926,0.011,0.105
+Mario's fireball,Bowser,Crouching,0.091,1.285,0.091,0.181
+Mario's fireball,Bowser,Dash toward it,0.166,1.759,0.234,0.23
+Mario's fireball,Bowser,Dash away,3.467,8.874,0.0,0.006
+Mario's fireball,Bowser,Run toward it,0.03,1.204,0.718,0.394
+Mario's fireball,Bowser,Run away,0.46,3.426,0.0,0.0
+Mario's fireball,Captain Falcon,average of six,0.728,3.422,0.27,0.397
+Mario's fireball,Captain Falcon,Standing,0.977,4.341,0.014,0.156
+Mario's fireball,Captain Falcon,Crouching,1.025,4.317,0.372,0.71
+Mario's fireball,Captain Falcon,Dash toward it,0.457,2.033,0.227,0.358
+Mario's fireball,Captain Falcon,Dash away,0.71,3.112,0.0,0.0
+Mario's fireball,Captain Falcon,Run toward it,0.712,2.003,1.005,1.123
+Mario's fireball,Captain Falcon,Run away,0.489,4.724,0.0,0.037
+Mario's fireball,Donkey Kong,average of six,0.562,1.913,0.304,0.213
+Mario's fireball,Donkey Kong,Standing,0.012,1.394,0.098,0.137
+Mario's fireball,Donkey Kong,Crouching,0.191,0.974,0.273,0.213
+Mario's fireball,Donkey Kong,Dash toward it,0.162,0.675,0.081,0.085
+Mario's fireball,Donkey Kong,Dash away,1.666,4.311,0.0,0.0
+Mario's fireball,Donkey Kong,Run toward it,0.04,0.582,1.205,0.657
+Mario's fireball,Donkey Kong,Run away,1.302,3.54,0.166,0.183
+Mario's fireball,Dr. Mario,average of six,0.963,3.594,0.473,0.621
+Mario's fireball,Dr. Mario,Standing,0.923,3.596,0.303,0.514
+Mario's fireball,Dr. Mario,Crouching,0.977,3.455,0.774,1.118
+Mario's fireball,Dr. Mario,Dash toward it,0.184,1.331,0.519,0.601
+Mario's fireball,Dr. Mario,Dash away,1.23,4.912,0.0,0.054
+Mario's fireball,Dr. Mario,Run toward it,0.728,2.043,1.213,1.225
+Mario's fireball,Dr. Mario,Run away,1.735,6.229,0.028,0.214
+Mario's fireball,Falco,average of six,0.774,3.977,0.414,0.609
+Mario's fireball,Falco,Standing,0.919,3.996,0.211,0.454
+Mario's fireball,Falco,Crouching,0.086,2.557,0.379,0.694
+Mario's fireball,Falco,Dash toward it,0.171,1.398,0.57,0.733
+Mario's fireball,Falco,Dash away,1.243,4.589,0.0,0.024
+Mario's fireball,Falco,Run toward it,0.811,2.308,1.264,1.454
+Mario's fireball,Falco,Run away,1.415,9.013,0.061,0.297
+Mario's fireball,Fox,average of six,0.75,3.21,0.437,0.627
+Mario's fireball,Fox,Standing,1.324,4.362,0.331,0.558
+Mario's fireball,Fox,Crouching,0.536,3.493,0.341,0.682
+Mario's fireball,Fox,Dash toward it,0.438,1.759,0.549,0.72
+Mario's fireball,Fox,Dash away,0.591,2.753,0.0,0.005
+Mario's fireball,Fox,Run toward it,1.019,2.131,1.286,1.447
+Mario's fireball,Fox,Run away,0.593,4.764,0.116,0.352
+Mario's fireball,Ganondorf,average of six,1.211,5.473,0.162,0.296
+Mario's fireball,Ganondorf,Standing,0.683,4.192,0.002,0.092
+Mario's fireball,Ganondorf,Crouching,1.012,4.775,0.265,0.555
+Mario's fireball,Ganondorf,Dash toward it,0.409,2.722,0.138,0.347
+Mario's fireball,Ganondorf,Dash away,2.353,9.077,0.0,0.005
+Mario's fireball,Ganondorf,Run toward it,0.57,2.836,0.564,0.779
+Mario's fireball,Ganondorf,Run away,2.237,9.238,0.0,0.0
+Mario's fireball,Ice Climbers,average of six,0.903,4.527,0.347,0.5
+Mario's fireball,Ice Climbers,Standing,1.197,4.039,0.268,0.498
+Mario's fireball,Ice Climbers,Crouching,0.102,2.541,0.348,0.644
+Mario's fireball,Ice Climbers,Dash toward it,0.244,1.635,0.43,0.584
+Mario's fireball,Ice Climbers,Dash away,1.841,7.969,0.0,0.075
+Mario's fireball,Ice Climbers,Run toward it,0.575,1.9,1.034,1.153
+Mario's fireball,Ice Climbers,Run away,1.459,9.079,0.0,0.044
+Mario's fireball,Jigglypuff,average of six,1.257,3.909,0.239,0.336
+Mario's fireball,Jigglypuff,Standing,0.666,3.46,0.13,0.314
+Mario's fireball,Jigglypuff,Crouching,0.855,3.465,0.269,0.543
+Mario's fireball,Jigglypuff,Dash toward it,0.062,1.064,0.321,0.319
+Mario's fireball,Jigglypuff,Dash away,2.709,7.285,0.012,0.16
+Mario's fireball,Jigglypuff,Run toward it,0.234,1.324,0.7,0.655
+Mario's fireball,Jigglypuff,Run away,3.018,6.857,0.0,0.023
+Mario's fireball,Kirby,average of six,1.239,4.791,0.247,0.383
+Mario's fireball,Kirby,Standing,1.508,4.402,0.036,0.18
+Mario's fireball,Kirby,Crouching,1.389,4.053,0.191,0.455
+Mario's fireball,Kirby,Dash toward it,0.56,2.158,0.325,0.523
+Mario's fireball,Kirby,Dash away,1.086,7.481,0.0,0.007
+Mario's fireball,Kirby,Run toward it,1.225,2.646,0.928,1.131
+Mario's fireball,Kirby,Run away,1.667,8.003,0.0,0.001
+Mario's fireball,Link,average of six,1.802,5.535,0.23,0.39
+Mario's fireball,Link,Standing,0.93,4.229,0.106,0.323
+Mario's fireball,Link,Crouching,0.918,4.236,0.211,0.436
+Mario's fireball,Link,Dash toward it,0.727,2.557,0.254,0.456
+Mario's fireball,Link,Dash away,4.607,9.869,0.001,0.104
+Mario's fireball,Link,Run toward it,0.909,2.668,0.805,1.014
+Mario's fireball,Link,Run away,2.723,9.652,0.0,0.009
+Mario's fireball,Luigi,average of six,1.273,4.668,0.435,0.584
+Mario's fireball,Luigi,Standing,1.219,4.094,0.192,0.384
+Mario's fireball,Luigi,Crouching,1.166,4.072,0.609,1.002
+Mario's fireball,Luigi,Dash toward it,0.241,1.646,0.54,0.661
+Mario's fireball,Luigi,Dash away,1.463,8.482,0.0,0.006
+Mario's fireball,Luigi,Run toward it,0.744,2.153,1.254,1.326
+Mario's fireball,Luigi,Run away,2.806,7.562,0.014,0.126
+Mario's fireball,Mario,average of six,1.059,3.73,0.485,0.639
+Mario's fireball,Mario,Standing,0.986,3.661,0.316,0.527
+Mario's fireball,Mario,Crouching,1.035,3.496,0.781,1.123
+Mario's fireball,Mario,Dash toward it,0.215,1.404,0.537,0.626
+Mario's fireball,Mario,Dash away,1.25,4.961,0.0,0.05
+Mario's fireball,Mario,Run toward it,0.725,1.864,1.24,1.303
+Mario's fireball,Mario,Run away,2.145,6.994,0.033,0.203
+Mario's fireball,Marth,average of six,1.219,2.927,0.246,0.308
+Mario's fireball,Marth,Standing,1.243,4.123,0.065,0.281
+Mario's fireball,Marth,Crouching,0.771,2.577,0.186,0.57
+Mario's fireball,Marth,Dash toward it,0.204,0.567,0.16,0.121
+Mario's fireball,Marth,Dash away,2.845,5.469,0.0,0.002
+Mario's fireball,Marth,Run toward it,0.368,1.172,1.062,0.865
+Mario's fireball,Marth,Run away,1.883,3.657,0.003,0.011
+Mario's fireball,Mewtwo,average of six,1.076,4.339,0.202,0.378
+Mario's fireball,Mewtwo,Standing,1.337,4.684,0.106,0.261
+Mario's fireball,Mewtwo,Crouching,1.285,4.435,0.071,0.198
+Mario's fireball,Mewtwo,Dash toward it,0.738,2.173,0.195,0.32
+Mario's fireball,Mewtwo,Dash away,1.304,8.022,0.025,0.284
+Mario's fireball,Mewtwo,Run toward it,1.019,2.65,0.803,0.979
+Mario's fireball,Mewtwo,Run away,0.77,4.067,0.012,0.224
+Mario's fireball,Mr. Game & Watch,average of six,0.4,1.918,0.2,0.232
+Mario's fireball,Mr. Game & Watch,Standing,0.046,1.78,0.209,0.395
+Mario's fireball,Mr. Game & Watch,Crouching,0.89,3.771,0.013,0.193
+Mario's fireball,Mr. Game & Watch,Dash toward it,0.031,0.105,0.164,0.011
+Mario's fireball,Mr. Game & Watch,Dash away,0.891,3.591,0.185,0.399
+Mario's fireball,Mr. Game & Watch,Run toward it,0.073,0.443,0.56,0.29
+Mario's fireball,Mr. Game & Watch,Run away,0.471,1.815,0.069,0.105
+Mario's fireball,Ness,average of six,2.359,5.516,0.247,0.423
+Mario's fireball,Ness,Standing,1.686,4.714,0.155,0.345
+Mario's fireball,Ness,Crouching,1.216,4.037,0.109,0.38
+Mario's fireball,Ness,Dash toward it,0.35,1.783,0.244,0.417
+Mario's fireball,Ness,Dash away,5.912,10.687,0.053,0.215
+Mario's fireball,Ness,Run toward it,0.703,2.146,0.921,1.079
+Mario's fireball,Ness,Run away,4.286,9.726,0.002,0.104
+Mario's fireball,Peach,average of six,1.953,5.532,0.242,0.408
+Mario's fireball,Peach,Standing,1.784,5.268,0.049,0.226
+Mario's fireball,Peach,Crouching,1.601,4.586,0.502,0.867
+Mario's fireball,Peach,Dash toward it,0.699,2.551,0.231,0.424
+Mario's fireball,Peach,Dash away,4.097,9.806,0.0,0.064
+Mario's fireball,Peach,Run toward it,0.754,2.419,0.669,0.861
+Mario's fireball,Peach,Run away,2.783,8.561,0.0,0.008
+Mario's fireball,Pichu,average of six,0.769,3.276,0.397,0.571
+Mario's fireball,Pichu,Standing,1.229,3.334,0.37,0.531
+Mario's fireball,Pichu,Crouching,0.59,2.906,0.597,0.906
+Mario's fireball,Pichu,Dash toward it,0.421,1.887,0.333,0.485
+Mario's fireball,Pichu,Dash away,1.031,4.075,0.009,0.11
+Mario's fireball,Pichu,Run toward it,0.824,2.325,1.024,1.174
+Mario's fireball,Pichu,Run away,0.52,5.131,0.049,0.222
+Mario's fireball,Pikachu,average of six,0.541,2.202,0.549,0.601
+Mario's fireball,Pikachu,Standing,0.9,3.259,0.453,0.667
+Mario's fireball,Pikachu,Crouching,0.671,2.203,0.813,0.697
+Mario's fireball,Pikachu,Dash toward it,0.243,1.156,0.65,0.697
+Mario's fireball,Pikachu,Dash away,0.376,1.655,0.0,0.001
+Mario's fireball,Pikachu,Run toward it,0.673,1.934,1.349,1.366
+Mario's fireball,Pikachu,Run away,0.383,3.004,0.025,0.179
+Mario's fireball,Roy,average of six,1.479,3.478,0.263,0.322
+Mario's fireball,Roy,Standing,0.136,2.382,0.112,0.336
+Mario's fireball,Roy,Crouching,0.854,2.924,0.235,0.606
+Mario's fireball,Roy,Dash toward it,0.077,0.415,0.219,0.149
+Mario's fireball,Roy,Dash away,3.386,6.567,0.0,0.003
+Mario's fireball,Roy,Run toward it,0.425,1.314,1.012,0.84
+Mario's fireball,Roy,Run away,3.995,7.265,0.0,0.0
+Mario's fireball,Samus,average of six,1.911,5.647,0.11,0.233
+Mario's fireball,Samus,Standing,1.573,4.882,0.008,0.137
+Mario's fireball,Samus,Crouching,1.945,5.094,0.054,0.342
+Mario's fireball,Samus,Dash toward it,1.034,2.892,0.039,0.129
+Mario's fireball,Samus,Dash away,1.52,6.118,0.0,0.011
+Mario's fireball,Samus,Run toward it,1.443,3.403,0.557,0.751
+Mario's fireball,Samus,Run away,3.95,11.491,0.0,0.024
+Mario's fireball,Sheik,average of six,1.336,4.889,0.144,0.26
+Mario's fireball,Sheik,Standing,1.869,5.735,0.0,0.047
+Mario's fireball,Sheik,Crouching,1.847,4.994,0.178,0.387
+Mario's fireball,Sheik,Dash toward it,0.541,2.202,0.053,0.153
+Mario's fireball,Sheik,Dash away,1.147,5.385,0.0,0.059
+Mario's fireball,Sheik,Run toward it,0.992,2.576,0.632,0.844
+Mario's fireball,Sheik,Run away,1.622,8.445,0.0,0.072
+Mario's fireball,Young Link,average of six,1.095,3.968,0.407,0.546
+Mario's fireball,Young Link,Standing,1.002,3.492,0.337,0.5
+Mario's fireball,Young Link,Crouching,0.736,3.202,0.464,0.685
+Mario's fireball,Young Link,Dash toward it,0.598,1.91,0.442,0.516
+Mario's fireball,Young Link,Dash away,1.233,4.435,0.089,0.24
+Mario's fireball,Young Link,Run toward it,0.882,1.989,1.059,1.105
+Mario's fireball,Young Link,Run away,2.118,8.781,0.054,0.23
+Mario's fireball,Zelda,average of six,2.819,6.942,0.172,0.339
+Mario's fireball,Zelda,Standing,2.207,6.029,0.012,0.152
+Mario's fireball,Zelda,Crouching,1.991,5.138,0.386,0.791
+Mario's fireball,Zelda,Dash toward it,0.916,3.233,0.168,0.386
+Mario's fireball,Zelda,Dash away,7.049,13.5,0.0,0.012
+Mario's fireball,Zelda,Run toward it,1.128,3.297,0.468,0.696
+Mario's fireball,Zelda,Run away,3.626,10.456,0.0,0.0
+Link's bomb,average of 25,average of six,1.255,4.124,0.325,0.427
+Link's bomb,average of 25,Standing,1.048,4.02,0.182,0.355
+Link's bomb,average of 25,Crouching,1.053,3.793,0.321,0.559
+Link's bomb,average of 25,Dash toward it,0.404,1.802,0.301,0.392
+Link's bomb,average of 25,Dash away,2.127,6.309,0.078,0.096
+Link's bomb,average of 25,Run toward it,0.659,2.095,0.9,0.943
+Link's bomb,average of 25,Run away,2.237,6.724,0.167,0.217
+Link's bomb,Bowser,average of six,0.417,3.193,0.186,0.136
+Link's bomb,Bowser,Standing,0.167,3.059,0.018,0.107
+Link's bomb,Bowser,Crouching,0.127,2.098,0.057,0.066
+Link's bomb,Bowser,Dash toward it,0.073,1.454,0.275,0.188
+Link's bomb,Bowser,Dash away,1.626,7.092,0.088,0.066
+Link's bomb,Bowser,Run toward it,0.013,1.189,0.631,0.345
+Link's bomb,Bowser,Run away,0.494,4.267,0.049,0.045
+Link's bomb,Captain Falcon,average of six,0.574,3.142,0.292,0.421
+Link's bomb,Captain Falcon,Standing,0.911,4.9,0.029,0.109
+Link's bomb,Captain Falcon,Crouching,0.903,4.426,0.403,0.759
+Link's bomb,Captain Falcon,Dash toward it,0.227,1.728,0.208,0.322
+Link's bomb,Captain Falcon,Dash away,0.409,2.284,0.0,0.002
+Link's bomb,Captain Falcon,Run toward it,0.666,2.007,0.989,1.121
+Link's bomb,Captain Falcon,Run away,0.331,3.506,0.126,0.213
+Link's bomb,Donkey Kong,average of six,0.685,2.32,0.296,0.157
+Link's bomb,Donkey Kong,Standing,0.056,1.35,0.128,0.157
+Link's bomb,Donkey Kong,Crouching,0.321,1.408,0.23,0.087
+Link's bomb,Donkey Kong,Dash toward it,0.191,0.92,0.046,0.044
+Link's bomb,Donkey Kong,Dash away,1.889,4.889,0.067,0.049
+Link's bomb,Donkey Kong,Run toward it,0.03,0.606,1.043,0.456
+Link's bomb,Donkey Kong,Run away,1.62,4.746,0.261,0.145
+Link's bomb,Dr. Mario,average of six,1.184,3.579,0.532,0.667
+Link's bomb,Dr. Mario,Standing,0.842,3.136,0.359,0.614
+Link's bomb,Dr. Mario,Crouching,0.985,3.402,0.723,1.051
+Link's bomb,Dr. Mario,Dash toward it,0.115,1.328,0.529,0.59
+Link's bomb,Dr. Mario,Dash away,1.777,4.964,0.075,0.1
+Link's bomb,Dr. Mario,Run toward it,0.572,1.878,1.244,1.287
+Link's bomb,Dr. Mario,Run away,2.812,6.768,0.259,0.361
+Link's bomb,Falco,average of six,0.95,3.885,0.479,0.671
+Link's bomb,Falco,Standing,0.827,3.788,0.239,0.526
+Link's bomb,Falco,Crouching,0.16,2.666,0.38,0.666
+Link's bomb,Falco,Dash toward it,0.268,1.625,0.6,0.763
+Link's bomb,Falco,Dash away,1.681,5.732,0.056,0.058
+Link's bomb,Falco,Run toward it,0.613,2.176,1.265,1.479
+Link's bomb,Falco,Run away,2.153,7.321,0.335,0.532
+Link's bomb,Fox,average of six,0.809,3.177,0.481,0.703
+Link's bomb,Fox,Standing,1.372,4.553,0.376,0.72
+Link's bomb,Fox,Crouching,0.552,3.532,0.342,0.654
+Link's bomb,Fox,Dash toward it,0.561,2.008,0.52,0.693
+Link's bomb,Fox,Dash away,0.577,2.359,0.026,0.067
+Link's bomb,Fox,Run toward it,1.063,2.317,1.278,1.456
+Link's bomb,Fox,Run away,0.728,4.295,0.343,0.628
+Link's bomb,Ganondorf,average of six,1.396,5.718,0.203,0.325
+Link's bomb,Ganondorf,Standing,0.68,4.785,0.009,0.068
+Link's bomb,Ganondorf,Crouching,0.858,4.981,0.254,0.623
+Link's bomb,Ganondorf,Dash toward it,0.262,2.446,0.117,0.28
+Link's bomb,Ganondorf,Dash away,3.123,9.45,0.164,0.123
+Link's bomb,Ganondorf,Run toward it,0.537,2.679,0.549,0.756
+Link's bomb,Ganondorf,Run away,2.916,9.97,0.124,0.102
+Link's bomb,Ice Climbers,average of six,0.863,3.867,0.383,0.547
+Link's bomb,Ice Climbers,Standing,1.021,3.647,0.302,0.601
+Link's bomb,Ice Climbers,Crouching,0.194,2.628,0.361,0.662
+Link's bomb,Ice Climbers,Dash toward it,0.165,1.65,0.417,0.571
+Link's bomb,Ice Climbers,Dash away,1.646,6.806,0.084,0.09
+Link's bomb,Ice Climbers,Run toward it,0.485,2.011,0.991,1.137
+Link's bomb,Ice Climbers,Run away,1.668,6.461,0.142,0.223
+Link's bomb,Jigglypuff,average of six,0.64,3.055,0.243,0.312
+Link's bomb,Jigglypuff,Standing,0.555,3.435,0.133,0.349
+Link's bomb,Jigglypuff,Crouching,0.847,3.407,0.224,0.452
+Link's bomb,Jigglypuff,Dash toward it,0.029,1.042,0.348,0.312
+Link's bomb,Jigglypuff,Dash away,1.154,4.653,0.041,0.084
+Link's bomb,Jigglypuff,Run toward it,0.159,1.288,0.672,0.641
+Link's bomb,Jigglypuff,Run away,1.097,4.509,0.04,0.035
+Link's bomb,Kirby,average of six,1.193,4.796,0.246,0.38
+Link's bomb,Kirby,Standing,1.572,4.908,0.069,0.176
+Link's bomb,Kirby,Crouching,1.391,4.258,0.152,0.429
+Link's bomb,Kirby,Dash toward it,0.552,2.24,0.322,0.494
+Link's bomb,Kirby,Dash away,1.157,7.191,0.029,0.02
+Link's bomb,Kirby,Run toward it,1.127,2.709,0.855,1.053
+Link's bomb,Kirby,Run away,1.36,7.47,0.047,0.109
+Link's bomb,Link,average of six,1.683,5.599,0.255,0.414
+Link's bomb,Link,Standing,0.913,4.245,0.11,0.321
+Link's bomb,Link,Crouching,0.873,3.888,0.211,0.524
+Link's bomb,Link,Dash toward it,0.818,2.867,0.255,0.445
+Link's bomb,Link,Dash away,3.088,9.539,0.068,0.066
+Link's bomb,Link,Run toward it,0.886,2.801,0.779,0.997
+Link's bomb,Link,Run away,3.517,10.256,0.108,0.131
+Link's bomb,Luigi,average of six,1.359,4.464,0.48,0.643
+Link's bomb,Luigi,Standing,1.11,3.65,0.219,0.486
+Link's bomb,Luigi,Crouching,1.163,3.955,0.591,0.977
+Link's bomb,Luigi,Dash toward it,0.037,1.405,0.519,0.646
+Link's bomb,Luigi,Dash away,2.028,7.632,0.083,0.078
+Link's bomb,Luigi,Run toward it,0.701,2.287,1.235,1.316
+Link's bomb,Luigi,Run away,3.116,7.857,0.234,0.355
+Link's bomb,Mario,average of six,1.291,3.701,0.534,0.676
+Link's bomb,Mario,Standing,0.898,3.209,0.376,0.63
+Link's bomb,Mario,Crouching,1.062,3.491,0.721,1.053
+Link's bomb,Mario,Dash toward it,0.138,1.377,0.531,0.608
+Link's bomb,Mario,Dash away,1.825,5.049,0.077,0.097
+Link's bomb,Mario,Run toward it,0.624,1.937,1.243,1.308
+Link's bomb,Mario,Run away,3.197,7.145,0.259,0.362
+Link's bomb,Marth,average of six,2.152,4.051,0.238,0.249
+Link's bomb,Marth,Standing,1.388,4.962,0.081,0.196
+Link's bomb,Marth,Crouching,1.492,3.857,0.105,0.278
+Link's bomb,Marth,Dash toward it,1.023,1.667,0.119,0.137
+Link's bomb,Marth,Dash away,3.729,5.794,0.07,0.066
+Link's bomb,Marth,Run toward it,0.595,1.464,0.927,0.678
+Link's bomb,Marth,Run away,4.682,6.564,0.127,0.139
+Link's bomb,Mewtwo,average of six,0.773,3.527,0.227,0.373
+Link's bomb,Mewtwo,Standing,1.118,4.378,0.085,0.288
+Link's bomb,Mewtwo,Crouching,1.106,4.022,0.058,0.269
+Link's bomb,Mewtwo,Dash toward it,0.609,1.971,0.22,0.407
+Link's bomb,Mewtwo,Dash away,0.541,4.945,0.069,0.086
+Link's bomb,Mewtwo,Run toward it,0.883,2.45,0.855,1.027
+Link's bomb,Mewtwo,Run away,0.383,3.397,0.074,0.16
+Link's bomb,Mr. Game & Watch,average of six,0.464,2.097,0.209,0.183
+Link's bomb,Mr. Game & Watch,Standing,0.044,1.956,0.249,0.405
+Link's bomb,Mr. Game & Watch,Crouching,1.028,4.194,0.002,0.091
+Link's bomb,Mr. Game & Watch,Dash toward it,0.06,0.199,0.16,0.006
+Link's bomb,Mr. Game & Watch,Dash away,1.148,3.805,0.137,0.331
+Link's bomb,Mr. Game & Watch,Run toward it,0.023,0.446,0.609,0.233
+Link's bomb,Mr. Game & Watch,Run away,0.481,1.981,0.097,0.03
+Link's bomb,Ness,average of six,1.885,5.001,0.278,0.445
+Link's bomb,Ness,Standing,1.494,4.065,0.171,0.421
+Link's bomb,Ness,Crouching,1.529,4.602,0.105,0.351
+Link's bomb,Ness,Dash toward it,0.356,1.913,0.274,0.458
+Link's bomb,Ness,Dash away,4.244,8.923,0.09,0.119
+Link's bomb,Ness,Run toward it,0.63,2.401,0.911,1.134
+Link's bomb,Ness,Run away,3.054,8.102,0.117,0.188
+Link's bomb,Peach,average of six,2.214,6.196,0.27,0.416
+Link's bomb,Peach,Standing,1.938,5.714,0.071,0.191
+Link's bomb,Peach,Crouching,1.407,4.432,0.485,0.835
+Link's bomb,Peach,Dash toward it,0.735,2.921,0.225,0.426
+Link's bomb,Peach,Dash away,5.177,11.795,0.114,0.109
+Link's bomb,Peach,Run toward it,0.704,2.511,0.614,0.822
+Link's bomb,Peach,Run away,3.326,9.804,0.108,0.112
+Link's bomb,Pichu,average of six,0.75,3.071,0.434,0.599
+Link's bomb,Pichu,Standing,1.075,2.778,0.444,0.662
+Link's bomb,Pichu,Crouching,0.753,3.153,0.527,0.867
+Link's bomb,Pichu,Dash toward it,0.357,1.843,0.374,0.53
+Link's bomb,Pichu,Dash away,0.856,4.018,0.064,0.07
+Link's bomb,Pichu,Run toward it,0.811,2.235,1.027,1.191
+Link's bomb,Pichu,Run away,0.648,4.397,0.168,0.275
+Link's bomb,Pikachu,average of six,0.59,2.434,0.579,0.633
+Link's bomb,Pikachu,Standing,0.963,3.251,0.487,0.718
+Link's bomb,Pikachu,Crouching,0.52,2.169,0.813,0.769
+Link's bomb,Pikachu,Dash toward it,0.342,1.395,0.559,0.588
+Link's bomb,Pikachu,Dash away,0.399,2.186,0.003,0.006
+Link's bomb,Pikachu,Run toward it,0.718,2.211,1.273,1.276
+Link's bomb,Pikachu,Run away,0.6,3.39,0.338,0.444
+Link's bomb,Roy,average of six,2.039,4.371,0.257,0.254
+Link's bomb,Roy,Standing,0.162,2.789,0.09,0.226
+Link's bomb,Roy,Crouching,1.627,4.222,0.161,0.374
+Link's bomb,Roy,Dash toward it,0.267,0.644,0.145,0.1
+Link's bomb,Roy,Dash away,4.495,7.536,0.082,0.068
+Link's bomb,Roy,Run toward it,0.372,1.148,0.912,0.639
+Link's bomb,Roy,Run away,5.309,9.885,0.153,0.116
+Link's bomb,Samus,average of six,2.148,6.015,0.137,0.203
+Link's bomb,Samus,Standing,1.702,5.647,0.023,0.079
+Link's bomb,Samus,Crouching,2.712,6.403,0.093,0.194
+Link's bomb,Samus,Dash toward it,0.936,2.834,0.035,0.107
+Link's bomb,Samus,Dash away,2.21,7.441,0.079,0.115
+Link's bomb,Samus,Run toward it,1.489,3.546,0.459,0.622
+Link's bomb,Samus,Run away,3.839,10.222,0.136,0.1
+Link's bomb,Sheik,average of six,1.613,5.273,0.175,0.288
+Link's bomb,Sheik,Standing,1.84,6.172,0.03,0.051
+Link's bomb,Sheik,Crouching,2.089,5.598,0.095,0.383
+Link's bomb,Sheik,Dash toward it,0.614,2.335,0.066,0.203
+Link's bomb,Sheik,Dash away,1.928,6.635,0.11,0.117
+Link's bomb,Sheik,Run toward it,0.914,2.492,0.637,0.84
+Link's bomb,Sheik,Run away,2.293,8.403,0.11,0.134
+Link's bomb,Young Link,average of six,1.182,3.566,0.484,0.64
+Link's bomb,Young Link,Standing,1.063,3.423,0.398,0.646
+Link's bomb,Young Link,Crouching,0.757,2.809,0.541,0.816
+Link's bomb,Young Link,Dash toward it,0.576,1.855,0.511,0.579
+Link's bomb,Young Link,Dash away,1.649,5.063,0.115,0.28
+Link's bomb,Young Link,Run toward it,0.811,2.029,1.086,1.147
+Link's bomb,Young Link,Run away,2.233,6.214,0.252,0.369
+Link's bomb,Zelda,average of six,2.514,6.995,0.224,0.343
+Link's bomb,Zelda,Standing,2.49,6.692,0.052,0.121
+Link's bomb,Zelda,Crouching,1.863,5.236,0.399,0.754
+Link's bomb,Zelda,Dash toward it,0.786,3.378,0.148,0.313
+Link's bomb,Zelda,Dash away,4.829,11.949,0.166,0.127
+Link's bomb,Zelda,Run toward it,1.047,3.548,0.413,0.621
+Link's bomb,Zelda,Run away,4.068,11.165,0.168,0.123
+Yoshi's egg,average of 25,average of six,1.139,3.694,0.362,0.49
+Yoshi's egg,average of 25,Standing,1.078,3.624,0.256,0.464
+Yoshi's egg,average of 25,Crouching,1.044,3.357,0.425,0.688
+Yoshi's egg,average of 25,Dash toward it,0.43,1.741,0.371,0.459
+Yoshi's egg,average of 25,Dash away,1.751,5.676,0.052,0.122
+Yoshi's egg,average of 25,Run toward it,0.696,1.997,0.972,1.004
+Yoshi's egg,average of 25,Run away,1.833,5.769,0.095,0.202
+Yoshi's egg,Bowser,average of six,0.403,2.833,0.195,0.162
+Yoshi's egg,Bowser,Standing,0.185,2.85,0.025,0.157
+Yoshi's egg,Bowser,Crouching,0.132,1.528,0.087,0.149
+Yoshi's egg,Bowser,Dash toward it,0.123,1.482,0.328,0.219
+Yoshi's egg,Bowser,Dash away,1.146,6.09,0.015,0.027
+Yoshi's egg,Bowser,Run toward it,0.039,1.105,0.713,0.391
+Yoshi's egg,Bowser,Run away,0.791,3.945,0.002,0.03
+Yoshi's egg,Captain Falcon,average of six,0.715,3.224,0.326,0.472
+Yoshi's egg,Captain Falcon,Standing,0.864,4.474,0.026,0.16
+Yoshi's egg,Captain Falcon,Crouching,0.957,3.761,0.58,0.99
+Yoshi's egg,Captain Falcon,Dash toward it,0.245,1.655,0.258,0.374
+Yoshi's egg,Captain Falcon,Dash away,0.898,3.297,0.002,0.021
+Yoshi's egg,Captain Falcon,Run toward it,0.641,1.928,1.037,1.142
+Yoshi's egg,Captain Falcon,Run away,0.683,4.23,0.054,0.145
+Yoshi's egg,Donkey Kong,average of six,0.633,2.174,0.276,0.154
+Yoshi's egg,Donkey Kong,Standing,0.051,1.252,0.144,0.133
+Yoshi's egg,Donkey Kong,Crouching,0.336,1.083,0.292,0.174
+Yoshi's egg,Donkey Kong,Dash toward it,0.308,0.944,0.062,0.077
+Yoshi's egg,Donkey Kong,Dash away,1.622,4.808,0.003,0.01
+Yoshi's egg,Donkey Kong,Run toward it,0.084,0.601,1.023,0.472
+Yoshi's egg,Donkey Kong,Run away,1.396,4.353,0.134,0.058
+Yoshi's egg,Dr. Mario,average of six,1.046,3.118,0.59,0.747
+Yoshi's egg,Dr. Mario,Standing,0.915,2.844,0.532,0.788
+Yoshi's egg,Dr. Mario,Crouching,1.128,3.037,0.867,1.203
+Yoshi's egg,Dr. Mario,Dash toward it,0.168,1.337,0.622,0.65
+Yoshi's egg,Dr. Mario,Dash away,1.24,4.412,0.05,0.096
+Yoshi's egg,Dr. Mario,Run toward it,0.602,1.778,1.309,1.368
+Yoshi's egg,Dr. Mario,Run away,2.222,5.301,0.162,0.377
+Yoshi's egg,Falco,average of six,0.895,3.705,0.508,0.729
+Yoshi's egg,Falco,Standing,0.929,3.458,0.35,0.671
+Yoshi's egg,Falco,Crouching,0.193,2.488,0.473,0.802
+Yoshi's egg,Falco,Dash toward it,0.25,1.543,0.703,0.833
+Yoshi's egg,Falco,Dash away,1.699,6.091,0.027,0.089
+Yoshi's egg,Falco,Run toward it,0.764,2.284,1.323,1.531
+Yoshi's egg,Falco,Run away,1.534,6.367,0.171,0.446
+Yoshi's egg,Fox,average of six,0.889,3.046,0.553,0.792
+Yoshi's egg,Fox,Standing,1.46,3.913,0.528,0.891
+Yoshi's egg,Fox,Crouching,0.657,3.173,0.453,0.821
+Yoshi's egg,Fox,Dash toward it,0.637,2.043,0.591,0.757
+Yoshi's egg,Fox,Dash away,0.702,2.915,0.015,0.039
+Yoshi's egg,Fox,Run toward it,1.161,2.199,1.332,1.497
+Yoshi's egg,Fox,Run away,0.72,4.032,0.398,0.745
+Yoshi's egg,Ganondorf,average of six,1.101,5.34,0.202,0.355
+Yoshi's egg,Ganondorf,Standing,0.649,4.401,0.003,0.08
+Yoshi's egg,Ganondorf,Crouching,0.859,4.083,0.406,0.819
+Yoshi's egg,Ganondorf,Dash toward it,0.232,2.364,0.151,0.33
+Yoshi's egg,Ganondorf,Dash away,2.091,8.927,0.011,0.038
+Yoshi's egg,Ganondorf,Run toward it,0.583,2.615,0.628,0.84
+Yoshi's egg,Ganondorf,Run away,2.191,9.653,0.014,0.021
+Yoshi's egg,Ice Climbers,average of six,0.72,3.167,0.45,0.641
+Yoshi's egg,Ice Climbers,Standing,1.088,3.308,0.488,0.809
+Yoshi's egg,Ice Climbers,Crouching,0.295,2.406,0.484,0.856
+Yoshi's egg,Ice Climbers,Dash toward it,0.163,1.579,0.526,0.672
+Yoshi's egg,Ice Climbers,Dash away,1.119,4.998,0.044,0.119
+Yoshi's egg,Ice Climbers,Run toward it,0.525,1.912,1.088,1.222
+Yoshi's egg,Ice Climbers,Run away,1.129,4.799,0.071,0.167
+Yoshi's egg,Jigglypuff,average of six,0.698,2.788,0.335,0.419
+Yoshi's egg,Jigglypuff,Standing,0.673,3.054,0.269,0.522
+Yoshi's egg,Jigglypuff,Crouching,0.886,3.136,0.382,0.656
+Yoshi's egg,Jigglypuff,Dash toward it,0.046,1.088,0.454,0.358
+Yoshi's egg,Jigglypuff,Dash away,1.289,4.242,0.07,0.19
+Yoshi's egg,Jigglypuff,Run toward it,0.155,1.303,0.783,0.718
+Yoshi's egg,Jigglypuff,Run away,1.138,3.904,0.053,0.068
+Yoshi's egg,Kirby,average of six,1.08,3.922,0.291,0.448
+Yoshi's egg,Kirby,Standing,1.424,4.039,0.097,0.309
+Yoshi's egg,Kirby,Crouching,1.316,3.775,0.246,0.508
+Yoshi's egg,Kirby,Dash toward it,0.583,2.069,0.413,0.608
+Yoshi's egg,Kirby,Dash away,0.816,5.544,0.009,0.046
+Yoshi's egg,Kirby,Run toward it,1.155,2.48,0.948,1.146
+Yoshi's egg,Kirby,Run away,1.188,5.628,0.033,0.068
+Yoshi's egg,Link,average of six,1.522,4.869,0.319,0.517
+Yoshi's egg,Link,Standing,1.011,3.853,0.173,0.481
+Yoshi's egg,Link,Crouching,0.953,3.438,0.388,0.765
+Yoshi's egg,Link,Dash toward it,0.646,2.444,0.356,0.559
+Yoshi's egg,Link,Dash away,2.821,8.246,0.068,0.138
+Yoshi's egg,Link,Run toward it,0.912,2.577,0.878,1.096
+Yoshi's egg,Link,Run away,2.787,8.659,0.052,0.063
+Yoshi's egg,Luigi,average of six,1.179,3.816,0.523,0.69
+Yoshi's egg,Luigi,Standing,1.177,3.321,0.367,0.681
+Yoshi's egg,Luigi,Crouching,1.202,3.544,0.725,1.111
+Yoshi's egg,Luigi,Dash toward it,0.169,1.538,0.596,0.686
+Yoshi's egg,Luigi,Dash away,1.432,6.164,0.029,0.058
+Yoshi's egg,Luigi,Run toward it,0.658,2.116,1.308,1.37
+Yoshi's egg,Luigi,Run away,2.439,6.21,0.115,0.236
+Yoshi's egg,Mario,average of six,1.116,3.2,0.593,0.76
+Yoshi's egg,Mario,Standing,1.01,2.947,0.549,0.81
+Yoshi's egg,Mario,Crouching,1.197,3.093,0.864,1.203
+Yoshi's egg,Mario,Dash toward it,0.21,1.406,0.626,0.671
+Yoshi's egg,Mario,Dash away,1.257,4.48,0.05,0.097
+Yoshi's egg,Mario,Run toward it,0.656,1.823,1.31,1.389
+Yoshi's egg,Mario,Run away,2.365,5.451,0.161,0.388
+Yoshi's egg,Marth,average of six,1.615,3.606,0.211,0.219
+Yoshi's egg,Marth,Standing,1.342,4.5,0.072,0.25
+Yoshi's egg,Marth,Crouching,1.156,3.424,0.09,0.219
+Yoshi's egg,Marth,Dash toward it,0.512,0.959,0.145,0.152
+Yoshi's egg,Marth,Dash away,2.757,5.491,0.0,0.001
+Yoshi's egg,Marth,Run toward it,0.554,1.264,0.953,0.675
+Yoshi's egg,Marth,Run away,3.371,5.996,0.003,0.019
+Yoshi's egg,Mewtwo,average of six,0.775,3.292,0.299,0.486
+Yoshi's egg,Mewtwo,Standing,1.137,3.912,0.179,0.476
+Yoshi's egg,Mewtwo,Crouching,1.194,3.875,0.158,0.402
+Yoshi's egg,Mewtwo,Dash toward it,0.559,1.973,0.345,0.502
+Yoshi's egg,Mewtwo,Dash away,0.586,4.781,0.091,0.27
+Yoshi's egg,Mewtwo,Run toward it,0.804,2.509,0.947,1.053
+Yoshi's egg,Mewtwo,Run away,0.372,2.699,0.076,0.211
+Yoshi's egg,Mr. Game & Watch,average of six,0.538,2.11,0.288,0.282
+Yoshi's egg,Mr. Game & Watch,Standing,0.105,1.878,0.375,0.482
+Yoshi's egg,Mr. Game & Watch,Crouching,1.075,3.809,0.042,0.231
+Yoshi's egg,Mr. Game & Watch,Dash toward it,0.099,0.26,0.195,0.045
+Yoshi's egg,Mr. Game & Watch,Dash away,1.209,4.091,0.277,0.514
+Yoshi's egg,Mr. Game & Watch,Run toward it,0.038,0.515,0.696,0.271
+Yoshi's egg,Mr. Game & Watch,Run away,0.704,2.106,0.141,0.149
+Yoshi's egg,Ness,average of six,1.554,4.024,0.336,0.553
+Yoshi's egg,Ness,Standing,1.481,3.726,0.28,0.588
+Yoshi's egg,Ness,Crouching,1.429,4.067,0.199,0.472
+Yoshi's egg,Ness,Dash toward it,0.285,1.692,0.364,0.551
+Yoshi's egg,Ness,Dash away,3.153,6.783,0.086,0.264
+Yoshi's egg,Ness,Run toward it,0.656,2.005,1.024,1.204
+Yoshi's egg,Ness,Run away,2.323,5.871,0.065,0.237
+Yoshi's egg,Peach,average of six,1.911,5.174,0.311,0.494
+Yoshi's egg,Peach,Standing,2.081,5.107,0.081,0.296
+Yoshi's egg,Peach,Crouching,1.516,3.846,0.635,1.028
+Yoshi's egg,Peach,Dash toward it,0.708,2.524,0.321,0.507
+Yoshi's egg,Peach,Dash away,3.925,9.319,0.054,0.122
+Yoshi's egg,Peach,Run toward it,0.796,2.383,0.752,0.942
+Yoshi's egg,Peach,Run away,2.436,7.867,0.026,0.071
+Yoshi's egg,Pichu,average of six,0.913,2.789,0.525,0.737
+Yoshi's egg,Pichu,Standing,1.1,2.665,0.595,0.789
+Yoshi's egg,Pichu,Crouching,0.831,2.869,0.7,1.0
+Yoshi's egg,Pichu,Dash toward it,0.44,1.736,0.502,0.684
+Yoshi's egg,Pichu,Dash away,1.319,3.709,0.054,0.166
+Yoshi's egg,Pichu,Run toward it,0.974,2.079,1.121,1.295
+Yoshi's egg,Pichu,Run away,0.815,3.676,0.178,0.485
+Yoshi's egg,Pikachu,average of six,0.585,2.251,0.594,0.66
+Yoshi's egg,Pikachu,Standing,1.033,2.981,0.588,0.84
+Yoshi's egg,Pikachu,Crouching,0.698,2.242,0.754,0.694
+Yoshi's egg,Pikachu,Dash toward it,0.35,1.29,0.63,0.633
+Yoshi's egg,Pikachu,Dash away,0.369,2.292,0.044,0.084
+Yoshi's egg,Pikachu,Run toward it,0.653,1.945,1.292,1.275
+Yoshi's egg,Pikachu,Run away,0.41,2.756,0.254,0.434
+Yoshi's egg,Roy,average of six,1.693,3.769,0.225,0.251
+Yoshi's egg,Roy,Standing,0.182,2.549,0.105,0.252
+Yoshi's egg,Roy,Crouching,1.292,3.751,0.199,0.348
+Yoshi's egg,Roy,Dash toward it,0.96,1.536,0.132,0.186
+Yoshi's egg,Roy,Dash away,3.09,6.273,0.002,0.021
+Yoshi's egg,Roy,Run toward it,0.594,1.361,0.912,0.672
+Yoshi's egg,Roy,Run away,4.039,7.143,0.002,0.029
+Yoshi's egg,Samus,average of six,1.856,5.589,0.106,0.196
+Yoshi's egg,Samus,Standing,1.494,5.182,0.012,0.106
+Yoshi's egg,Samus,Crouching,2.195,5.576,0.052,0.218
+Yoshi's egg,Samus,Dash toward it,1.008,2.752,0.041,0.141
+Yoshi's egg,Samus,Dash away,1.46,6.225,0.003,0.039
+Yoshi's egg,Samus,Run toward it,1.443,3.363,0.517,0.673
+Yoshi's egg,Samus,Run away,3.539,10.435,0.012,0.0
+Yoshi's egg,Sheik,average of six,1.38,4.653,0.204,0.363
+Yoshi's egg,Sheik,Standing,1.863,5.435,0.006,0.079
+Yoshi's egg,Sheik,Crouching,1.994,4.914,0.271,0.622
+Yoshi's egg,Sheik,Dash toward it,0.622,2.203,0.106,0.262
+Yoshi's egg,Sheik,Dash away,1.291,6.162,0.039,0.133
+Yoshi's egg,Sheik,Run toward it,0.962,2.413,0.751,0.919
+Yoshi's egg,Sheik,Run away,1.548,6.793,0.05,0.161
+Yoshi's egg,Young Link,average of six,1.131,3.275,0.562,0.728
+Yoshi's egg,Young Link,Standing,1.1,2.967,0.53,0.747
+Yoshi's egg,Young Link,Crouching,0.809,2.591,0.752,0.982
+Yoshi's egg,Young Link,Dash toward it,0.614,1.931,0.626,0.643
+Yoshi's egg,Young Link,Dash away,1.607,4.823,0.155,0.384
+Yoshi's egg,Young Link,Run toward it,0.855,1.996,1.165,1.224
+Yoshi's egg,Young Link,Run away,1.799,5.342,0.143,0.391
+Yoshi's egg,Zelda,average of six,2.519,6.613,0.224,0.392
+Yoshi's egg,Zelda,Standing,2.608,5.994,0.027,0.191
+Yoshi's egg,Zelda,Crouching,1.805,4.409,0.519,0.937
+Yoshi's egg,Zelda,Dash toward it,0.814,3.167,0.189,0.382
+Yoshi's egg,Zelda,Dash away,4.887,11.729,0.09,0.09
+Yoshi's egg,Zelda,Run toward it,1.127,3.375,0.504,0.721
+Yoshi's egg,Zelda,Run away,3.875,11.007,0.018,0.034
+Pikachu's Thunder Jolt,average of 25,average of six,1.182,3.813,0.252,0.365
+Pikachu's Thunder Jolt,average of 25,Standing,1.071,4.123,0.107,0.278
+Pikachu's Thunder Jolt,average of 25,Crouching,0.981,3.804,0.221,0.469
+Pikachu's Thunder Jolt,average of 25,Dash toward it,0.385,1.804,0.262,0.372
+Pikachu's Thunder Jolt,average of 25,Dash away,1.954,5.317,0.002,0.02
+Pikachu's Thunder Jolt,average of 25,Run toward it,0.636,2.043,0.893,0.941
+Pikachu's Thunder Jolt,average of 25,Run away,2.066,5.785,0.026,0.111
+Pikachu's Thunder Jolt,Bowser,average of six,0.285,2.456,0.15,0.121
+Pikachu's Thunder Jolt,Bowser,Standing,0.14,2.991,0.0,0.054
+Pikachu's Thunder Jolt,Bowser,Crouching,0.103,1.471,0.001,0.107
+Pikachu's Thunder Jolt,Bowser,Dash toward it,0.079,1.393,0.252,0.196
+Pikachu's Thunder Jolt,Bowser,Dash away,1.101,5.472,0.0,0.007
+Pikachu's Thunder Jolt,Bowser,Run toward it,0.015,1.063,0.649,0.363
+Pikachu's Thunder Jolt,Bowser,Run away,0.273,2.348,0.0,0.0
+Pikachu's Thunder Jolt,Captain Falcon,average of six,0.547,3.152,0.254,0.376
+Pikachu's Thunder Jolt,Captain Falcon,Standing,0.901,5.011,0.0,0.016
+Pikachu's Thunder Jolt,Captain Falcon,Crouching,0.865,4.351,0.371,0.747
+Pikachu's Thunder Jolt,Captain Falcon,Dash toward it,0.216,1.711,0.169,0.309
+Pikachu's Thunder Jolt,Captain Falcon,Dash away,0.41,2.281,0.0,0.0
+Pikachu's Thunder Jolt,Captain Falcon,Run toward it,0.611,1.987,0.985,1.1
+Pikachu's Thunder Jolt,Captain Falcon,Run away,0.277,3.574,0.0,0.083
+Pikachu's Thunder Jolt,Donkey Kong,average of six,0.596,1.711,0.226,0.117
+Pikachu's Thunder Jolt,Donkey Kong,Standing,0.014,1.301,0.019,0.021
+Pikachu's Thunder Jolt,Donkey Kong,Crouching,0.272,0.975,0.132,0.104
+Pikachu's Thunder Jolt,Donkey Kong,Dash toward it,0.243,0.836,0.037,0.048
+Pikachu's Thunder Jolt,Donkey Kong,Dash away,1.555,3.459,0.0,0.0
+Pikachu's Thunder Jolt,Donkey Kong,Run toward it,0.035,0.569,1.027,0.474
+Pikachu's Thunder Jolt,Donkey Kong,Run away,1.454,3.126,0.142,0.054
+Pikachu's Thunder Jolt,Dr. Mario,average of six,0.865,3.092,0.443,0.607
+Pikachu's Thunder Jolt,Dr. Mario,Standing,0.886,3.39,0.265,0.549
+Pikachu's Thunder Jolt,Dr. Mario,Crouching,0.912,3.61,0.653,1.021
+Pikachu's Thunder Jolt,Dr. Mario,Dash toward it,0.078,1.414,0.492,0.57
+Pikachu's Thunder Jolt,Dr. Mario,Dash away,1.705,4.334,0.0,0.0
+Pikachu's Thunder Jolt,Dr. Mario,Run toward it,0.516,1.801,1.241,1.292
+Pikachu's Thunder Jolt,Dr. Mario,Run away,1.092,4.002,0.007,0.209
+Pikachu's Thunder Jolt,Falco,average of six,0.891,3.458,0.393,0.63
+Pikachu's Thunder Jolt,Falco,Standing,0.864,4.031,0.165,0.47
+Pikachu's Thunder Jolt,Falco,Crouching,0.137,2.727,0.223,0.608
+Pikachu's Thunder Jolt,Falco,Dash toward it,0.236,1.583,0.583,0.757
+Pikachu's Thunder Jolt,Falco,Dash away,1.348,3.939,0.0,0.001
+Pikachu's Thunder Jolt,Falco,Run toward it,0.557,2.01,1.284,1.476
+Pikachu's Thunder Jolt,Falco,Run away,2.205,6.456,0.103,0.468
+Pikachu's Thunder Jolt,Fox,average of six,0.772,3.219,0.422,0.682
+Pikachu's Thunder Jolt,Fox,Standing,1.426,4.571,0.303,0.694
+Pikachu's Thunder Jolt,Fox,Crouching,0.445,3.592,0.181,0.574
+Pikachu's Thunder Jolt,Fox,Dash toward it,0.578,2.105,0.48,0.695
+Pikachu's Thunder Jolt,Fox,Dash away,0.528,2.827,0.0,0.0
+Pikachu's Thunder Jolt,Fox,Run toward it,1.057,2.248,1.278,1.455
+Pikachu's Thunder Jolt,Fox,Run away,0.596,3.975,0.289,0.671
+Pikachu's Thunder Jolt,Ganondorf,average of six,1.633,5.775,0.134,0.267
+Pikachu's Thunder Jolt,Ganondorf,Standing,0.647,5.047,0.0,0.0
+Pikachu's Thunder Jolt,Ganondorf,Crouching,0.822,4.661,0.232,0.616
+Pikachu's Thunder Jolt,Ganondorf,Dash toward it,0.221,2.432,0.052,0.236
+Pikachu's Thunder Jolt,Ganondorf,Dash away,3.796,9.849,0.0,0.0
+Pikachu's Thunder Jolt,Ganondorf,Run toward it,0.505,2.68,0.519,0.748
+Pikachu's Thunder Jolt,Ganondorf,Run away,3.805,9.982,0.0,0.0
+Pikachu's Thunder Jolt,Ice Climbers,average of six,0.686,3.535,0.306,0.462
+Pikachu's Thunder Jolt,Ice Climbers,Standing,1.019,3.804,0.231,0.544
+Pikachu's Thunder Jolt,Ice Climbers,Crouching,0.036,2.538,0.22,0.498
+Pikachu's Thunder Jolt,Ice Climbers,Dash toward it,0.094,1.626,0.38,0.567
+Pikachu's Thunder Jolt,Ice Climbers,Dash away,1.353,5.826,0.0,0.0
+Pikachu's Thunder Jolt,Ice Climbers,Run toward it,0.441,1.965,1.005,1.153
+Pikachu's Thunder Jolt,Ice Climbers,Run away,1.175,5.448,0.0,0.013
+Pikachu's Thunder Jolt,Jigglypuff,average of six,0.554,3.056,0.164,0.234
+Pikachu's Thunder Jolt,Jigglypuff,Standing,0.536,3.531,0.0,0.207
+Pikachu's Thunder Jolt,Jigglypuff,Crouching,0.786,3.706,0.038,0.323
+Pikachu's Thunder Jolt,Jigglypuff,Dash toward it,0.006,1.131,0.277,0.26
+Pikachu's Thunder Jolt,Jigglypuff,Dash away,1.161,4.531,0.0,0.0
+Pikachu's Thunder Jolt,Jigglypuff,Run toward it,0.113,1.337,0.665,0.614
+Pikachu's Thunder Jolt,Jigglypuff,Run away,0.723,4.102,0.0,0.0
+Pikachu's Thunder Jolt,Kirby,average of six,1.125,4.586,0.181,0.295
+Pikachu's Thunder Jolt,Kirby,Standing,1.484,4.736,0.0,0.03
+Pikachu's Thunder Jolt,Kirby,Crouching,1.442,4.5,0.0,0.209
+Pikachu's Thunder Jolt,Kirby,Dash toward it,0.462,2.148,0.242,0.463
+Pikachu's Thunder Jolt,Kirby,Dash away,1.122,6.429,0.0,0.0
+Pikachu's Thunder Jolt,Kirby,Run toward it,1.101,2.648,0.844,1.066
+Pikachu's Thunder Jolt,Kirby,Run away,1.135,7.054,0.0,0.0
+Pikachu's Thunder Jolt,Link,average of six,1.777,5.195,0.187,0.362
+Pikachu's Thunder Jolt,Link,Standing,0.941,4.432,0.013,0.269
+Pikachu's Thunder Jolt,Link,Crouching,0.897,4.023,0.122,0.485
+Pikachu's Thunder Jolt,Link,Dash toward it,0.642,2.636,0.21,0.417
+Pikachu's Thunder Jolt,Link,Dash away,2.781,7.812,0.0,0.0
+Pikachu's Thunder Jolt,Link,Run toward it,0.847,2.731,0.778,1.003
+Pikachu's Thunder Jolt,Link,Run away,4.557,9.538,0.0,0.0
+Pikachu's Thunder Jolt,Luigi,average of six,1.319,4.171,0.392,0.573
+Pikachu's Thunder Jolt,Luigi,Standing,1.199,3.889,0.15,0.456
+Pikachu's Thunder Jolt,Luigi,Crouching,1.095,4.193,0.495,0.921
+Pikachu's Thunder Jolt,Luigi,Dash toward it,0.055,1.569,0.46,0.603
+Pikachu's Thunder Jolt,Luigi,Dash away,2.1,6.199,0.0,0.0
+Pikachu's Thunder Jolt,Luigi,Run toward it,0.646,2.269,1.242,1.314
+Pikachu's Thunder Jolt,Luigi,Run away,2.821,6.907,0.004,0.143
+Pikachu's Thunder Jolt,Mario,average of six,1.004,3.334,0.445,0.613
+Pikachu's Thunder Jolt,Mario,Standing,0.94,3.463,0.283,0.573
+Pikachu's Thunder Jolt,Mario,Crouching,0.973,3.661,0.655,1.022
+Pikachu's Thunder Jolt,Mario,Dash toward it,0.159,1.622,0.486,0.582
+Pikachu's Thunder Jolt,Mario,Dash away,1.724,4.49,0.0,0.0
+Pikachu's Thunder Jolt,Mario,Run toward it,0.566,1.85,1.243,1.314
+Pikachu's Thunder Jolt,Mario,Run away,1.664,4.916,0.007,0.19
+Pikachu's Thunder Jolt,Marth,average of six,1.211,3.009,0.171,0.143
+Pikachu's Thunder Jolt,Marth,Standing,1.4,4.857,0.0,0.036
+Pikachu's Thunder Jolt,Marth,Crouching,1.126,3.486,0.0,0.033
+Pikachu's Thunder Jolt,Marth,Dash toward it,0.467,0.96,0.1,0.114
+Pikachu's Thunder Jolt,Marth,Dash away,2.053,3.996,0.0,0.0
+Pikachu's Thunder Jolt,Marth,Run toward it,0.531,1.293,0.923,0.677
+Pikachu's Thunder Jolt,Marth,Run away,1.688,3.462,0.0,0.0
+Pikachu's Thunder Jolt,Mewtwo,average of six,0.753,3.558,0.183,0.362
+Pikachu's Thunder Jolt,Mewtwo,Standing,1.177,4.39,0.028,0.315
+Pikachu's Thunder Jolt,Mewtwo,Crouching,1.101,4.022,0.0,0.182
+Pikachu's Thunder Jolt,Mewtwo,Dash toward it,0.616,2.092,0.212,0.381
+Pikachu's Thunder Jolt,Mewtwo,Dash away,0.334,4.872,0.0,0.124
+Pikachu's Thunder Jolt,Mewtwo,Run toward it,0.863,2.563,0.86,1.0
+Pikachu's Thunder Jolt,Mewtwo,Run away,0.426,3.409,0.0,0.169
+Pikachu's Thunder Jolt,Mr. Game & Watch,average of six,0.353,1.64,0.152,0.13
+Pikachu's Thunder Jolt,Mr. Game & Watch,Standing,0.041,1.935,0.126,0.311
+Pikachu's Thunder Jolt,Mr. Game & Watch,Crouching,0.996,4.195,0.0,0.022
+Pikachu's Thunder Jolt,Mr. Game & Watch,Dash toward it,0.044,0.179,0.134,0.007
+Pikachu's Thunder Jolt,Mr. Game & Watch,Dash away,0.879,2.582,0.041,0.187
+Pikachu's Thunder Jolt,Mr. Game & Watch,Run toward it,0.015,0.414,0.596,0.21
+Pikachu's Thunder Jolt,Mr. Game & Watch,Run away,0.141,0.537,0.018,0.043
+Pikachu's Thunder Jolt,Ness,average of six,1.977,4.696,0.194,0.352
+Pikachu's Thunder Jolt,Ness,Standing,1.697,4.442,0.043,0.36
+Pikachu's Thunder Jolt,Ness,Crouching,1.455,4.753,0.0,0.119
+Pikachu's Thunder Jolt,Ness,Dash toward it,0.285,1.826,0.194,0.418
+Pikachu's Thunder Jolt,Ness,Dash away,4.039,7.519,0.0,0.076
+Pikachu's Thunder Jolt,Ness,Run toward it,0.591,2.133,0.925,1.113
+Pikachu's Thunder Jolt,Ness,Run away,3.794,7.501,0.0,0.025
+Pikachu's Thunder Jolt,Peach,average of six,2.778,6.141,0.204,0.356
+Pikachu's Thunder Jolt,Peach,Standing,2.1,5.843,0.0,0.108
+Pikachu's Thunder Jolt,Peach,Crouching,1.464,4.5,0.409,0.823
+Pikachu's Thunder Jolt,Peach,Dash toward it,0.605,2.621,0.186,0.376
+Pikachu's Thunder Jolt,Peach,Dash away,6.968,11.699,0.0,0.0
+Pikachu's Thunder Jolt,Peach,Run toward it,0.685,2.488,0.628,0.831
+Pikachu's Thunder Jolt,Peach,Run away,4.848,9.697,0.0,0.0
+Pikachu's Thunder Jolt,Pichu,average of six,0.624,2.751,0.357,0.546
+Pikachu's Thunder Jolt,Pichu,Standing,1.173,3.188,0.382,0.637
+Pikachu's Thunder Jolt,Pichu,Crouching,0.582,3.232,0.389,0.745
+Pikachu's Thunder Jolt,Pichu,Dash toward it,0.33,1.779,0.337,0.524
+Pikachu's Thunder Jolt,Pichu,Dash away,0.472,2.546,0.0,0.001
+Pikachu's Thunder Jolt,Pichu,Run toward it,0.835,2.088,1.027,1.206
+Pikachu's Thunder Jolt,Pichu,Run away,0.353,3.673,0.006,0.164
+Pikachu's Thunder Jolt,Pikachu,average of six,0.588,2.336,0.472,0.571
+Pikachu's Thunder Jolt,Pikachu,Standing,0.972,3.473,0.381,0.668
+Pikachu's Thunder Jolt,Pikachu,Crouching,0.796,2.481,0.589,0.64
+Pikachu's Thunder Jolt,Pikachu,Dash toward it,0.344,1.317,0.531,0.583
+Pikachu's Thunder Jolt,Pikachu,Dash away,0.381,1.879,0.0,0.0
+Pikachu's Thunder Jolt,Pikachu,Run toward it,0.637,2.014,1.264,1.265
+Pikachu's Thunder Jolt,Pikachu,Run away,0.395,2.85,0.067,0.269
+Pikachu's Thunder Jolt,Roy,average of six,1.479,3.343,0.167,0.166
+Pikachu's Thunder Jolt,Roy,Standing,0.131,2.628,0.0,0.077
+Pikachu's Thunder Jolt,Roy,Crouching,1.223,4.029,0.0,0.086
+Pikachu's Thunder Jolt,Roy,Dash toward it,0.951,1.544,0.123,0.17
+Pikachu's Thunder Jolt,Roy,Dash away,2.885,4.967,0.0,0.0
+Pikachu's Thunder Jolt,Roy,Run toward it,0.59,1.448,0.879,0.663
+Pikachu's Thunder Jolt,Roy,Run away,3.093,5.439,0.0,0.0
+Pikachu's Thunder Jolt,Samus,average of six,1.997,5.998,0.07,0.114
+Pikachu's Thunder Jolt,Samus,Standing,1.543,5.744,0.0,0.0
+Pikachu's Thunder Jolt,Samus,Crouching,2.374,6.479,0.0,0.014
+Pikachu's Thunder Jolt,Samus,Dash toward it,0.967,2.884,0.006,0.058
+Pikachu's Thunder Jolt,Samus,Dash away,1.189,5.434,0.0,0.0
+Pikachu's Thunder Jolt,Samus,Run toward it,1.412,3.498,0.414,0.612
+Pikachu's Thunder Jolt,Samus,Run away,4.497,11.948,0.0,0.0
+Pikachu's Thunder Jolt,Sheik,average of six,1.439,4.77,0.116,0.226
+Pikachu's Thunder Jolt,Sheik,Standing,1.889,6.075,0.0,0.0
+Pikachu's Thunder Jolt,Sheik,Crouching,2.037,5.706,0.06,0.318
+Pikachu's Thunder Jolt,Sheik,Dash toward it,0.536,2.258,0.039,0.175
+Pikachu's Thunder Jolt,Sheik,Dash away,1.132,5.043,0.0,0.003
+Pikachu's Thunder Jolt,Sheik,Run toward it,0.869,2.475,0.599,0.811
+Pikachu's Thunder Jolt,Sheik,Run away,2.171,7.065,0.0,0.05
+Pikachu's Thunder Jolt,Young Link,average of six,0.973,3.077,0.39,0.546
+Pikachu's Thunder Jolt,Young Link,Standing,1.001,3.488,0.279,0.518
+Pikachu's Thunder Jolt,Young Link,Crouching,0.71,3.018,0.483,0.777
+Pikachu's Thunder Jolt,Young Link,Dash toward it,0.562,2.075,0.487,0.515
+Pikachu's Thunder Jolt,Young Link,Dash away,0.586,2.36,0.007,0.09
+Pikachu's Thunder Jolt,Young Link,Run toward it,0.786,2.032,1.075,1.146
+Pikachu's Thunder Jolt,Young Link,Run away,2.19,5.488,0.007,0.233
+Pikachu's Thunder Jolt,Zelda,average of six,3.333,7.26,0.121,0.275
+Pikachu's Thunder Jolt,Zelda,Standing,2.662,6.819,0.0,0.036
+Pikachu's Thunder Jolt,Zelda,Crouching,1.878,5.19,0.268,0.727
+Pikachu's Thunder Jolt,Zelda,Dash toward it,0.84,3.349,0.079,0.278
+Pikachu's Thunder Jolt,Zelda,Dash away,7.256,12.584,0.0,0.0
+Pikachu's Thunder Jolt,Zelda,Run toward it,1.071,3.477,0.378,0.61
+Pikachu's Thunder Jolt,Zelda,Run away,6.288,12.142,0.0,0.0
+Young Link's bomb,average of 25,average of six,1.27,4.056,0.362,0.474
+Young Link's bomb,average of 25,Standing,0.999,3.589,0.225,0.425
+Young Link's bomb,average of 25,Crouching,0.988,3.371,0.39,0.654
+Young Link's bomb,average of 25,Dash toward it,0.401,1.709,0.366,0.459
+Young Link's bomb,average of 25,Dash away,2.195,6.66,0.088,0.123
+Young Link's bomb,average of 25,Run toward it,0.691,1.991,0.968,1.0
+Young Link's bomb,average of 25,Run away,2.345,7.013,0.135,0.182
+Young Link's bomb,Bowser,average of six,0.552,3.338,0.211,0.162
+Young Link's bomb,Bowser,Standing,0.17,2.773,0.02,0.141
+Young Link's bomb,Bowser,Crouching,0.126,1.537,0.072,0.134
+Young Link's bomb,Bowser,Dash toward it,0.093,1.531,0.319,0.219
+Young Link's bomb,Bowser,Dash away,2.161,8.671,0.055,0.038
+Young Link's bomb,Bowser,Run toward it,0.03,1.153,0.728,0.387
+Young Link's bomb,Bowser,Run away,0.729,4.364,0.069,0.05
+Young Link's bomb,Captain Falcon,average of six,0.658,3.09,0.325,0.459
+Young Link's bomb,Captain Falcon,Standing,0.869,4.372,0.029,0.14
+Young Link's bomb,Captain Falcon,Crouching,0.901,3.858,0.524,0.907
+Young Link's bomb,Captain Falcon,Dash toward it,0.28,1.727,0.27,0.398
+Young Link's bomb,Captain Falcon,Dash away,0.636,2.535,0.0,0.007
+Young Link's bomb,Captain Falcon,Run toward it,0.747,1.962,1.048,1.172
+Young Link's bomb,Captain Falcon,Run away,0.513,4.085,0.08,0.129
+Young Link's bomb,Donkey Kong,average of six,0.879,2.603,0.309,0.175
+Young Link's bomb,Donkey Kong,Standing,0.048,1.256,0.178,0.181
+Young Link's bomb,Donkey Kong,Crouching,0.308,1.153,0.271,0.155
+Young Link's bomb,Donkey Kong,Dash toward it,0.264,0.916,0.057,0.07
+Young Link's bomb,Donkey Kong,Dash away,2.322,5.641,0.059,0.05
+Young Link's bomb,Donkey Kong,Run toward it,0.065,0.622,1.078,0.503
+Young Link's bomb,Donkey Kong,Run away,2.265,6.027,0.209,0.091
+Young Link's bomb,Dr. Mario,average of six,1.216,3.798,0.571,0.714
+Young Link's bomb,Dr. Mario,Standing,0.861,2.902,0.446,0.716
+Young Link's bomb,Dr. Mario,Crouching,1.017,3.106,0.833,1.157
+Young Link's bomb,Dr. Mario,Dash toward it,0.107,1.207,0.612,0.681
+Young Link's bomb,Dr. Mario,Dash away,1.447,5.796,0.084,0.128
+Young Link's bomb,Dr. Mario,Run toward it,0.622,1.78,1.296,1.347
+Young Link's bomb,Dr. Mario,Run away,3.239,7.999,0.155,0.252
+Young Link's bomb,Falco,average of six,1.002,4.159,0.518,0.718
+Young Link's bomb,Falco,Standing,0.9,3.644,0.328,0.656
+Young Link's bomb,Falco,Crouching,0.209,2.45,0.447,0.815
+Young Link's bomb,Falco,Dash toward it,0.299,1.579,0.703,0.848
+Young Link's bomb,Falco,Dash away,1.838,7.297,0.093,0.09
+Young Link's bomb,Falco,Run toward it,0.678,1.957,1.343,1.524
+Young Link's bomb,Falco,Run away,2.086,8.026,0.196,0.376
+Young Link's bomb,Fox,average of six,0.784,2.987,0.506,0.743
+Young Link's bomb,Fox,Standing,1.326,3.952,0.47,0.831
+Young Link's bomb,Fox,Crouching,0.561,3.157,0.401,0.753
+Young Link's bomb,Fox,Dash toward it,0.576,1.824,0.578,0.776
+Young Link's bomb,Fox,Dash away,0.527,2.312,0.013,0.029
+Young Link's bomb,Fox,Run toward it,1.121,2.186,1.33,1.49
+Young Link's bomb,Fox,Run away,0.593,4.491,0.246,0.579
+Young Link's bomb,Ganondorf,average of six,1.198,5.473,0.218,0.358
+Young Link's bomb,Ganondorf,Standing,0.672,4.302,0.013,0.076
+Young Link's bomb,Ganondorf,Crouching,0.849,4.162,0.34,0.749
+Young Link's bomb,Ganondorf,Dash toward it,0.295,2.43,0.154,0.34
+Young Link's bomb,Ganondorf,Dash away,2.69,9.59,0.111,0.086
+Young Link's bomb,Ganondorf,Run toward it,0.56,2.644,0.613,0.817
+Young Link's bomb,Ganondorf,Run away,2.124,9.708,0.074,0.078
+Young Link's bomb,Ice Climbers,average of six,0.98,3.789,0.45,0.612
+Young Link's bomb,Ice Climbers,Standing,1.006,3.332,0.408,0.715
+Young Link's bomb,Ice Climbers,Crouching,0.197,2.362,0.461,0.772
+Young Link's bomb,Ice Climbers,Dash toward it,0.186,1.592,0.513,0.677
+Young Link's bomb,Ice Climbers,Dash away,1.952,6.804,0.102,0.138
+Young Link's bomb,Ice Climbers,Run toward it,0.529,1.909,1.065,1.195
+Young Link's bomb,Ice Climbers,Run away,2.012,6.738,0.152,0.173
+Young Link's bomb,Jigglypuff,average of six,0.824,3.107,0.303,0.369
+Young Link's bomb,Jigglypuff,Standing,0.606,3.071,0.177,0.437
+Young Link's bomb,Jigglypuff,Crouching,0.878,3.232,0.292,0.571
+Young Link's bomb,Jigglypuff,Dash toward it,0.038,0.985,0.432,0.356
+Young Link's bomb,Jigglypuff,Dash away,1.611,5.074,0.093,0.113
+Young Link's bomb,Jigglypuff,Run toward it,0.194,1.255,0.754,0.69
+Young Link's bomb,Jigglypuff,Run away,1.615,5.024,0.071,0.05
+Young Link's bomb,Kirby,average of six,1.17,4.652,0.297,0.439
+Young Link's bomb,Kirby,Standing,1.416,4.161,0.064,0.233
+Young Link's bomb,Kirby,Crouching,1.367,3.963,0.236,0.52
+Young Link's bomb,Kirby,Dash toward it,0.593,2.141,0.382,0.589
+Young Link's bomb,Kirby,Dash away,1.082,7.483,0.064,0.066
+Young Link's bomb,Kirby,Run toward it,1.165,2.524,0.929,1.128
+Young Link's bomb,Kirby,Run away,1.399,7.641,0.105,0.097
+Young Link's bomb,Link,average of six,1.644,5.248,0.321,0.499
+Young Link's bomb,Link,Standing,0.889,3.775,0.141,0.41
+Young Link's bomb,Link,Crouching,0.871,3.529,0.304,0.678
+Young Link's bomb,Link,Dash toward it,0.765,2.656,0.337,0.544
+Young Link's bomb,Link,Dash away,3.472,9.587,0.153,0.157
+Young Link's bomb,Link,Run toward it,0.933,2.65,0.865,1.082
+Young Link's bomb,Link,Run away,2.936,9.29,0.123,0.122
+Young Link's bomb,Luigi,average of six,1.319,4.312,0.521,0.678
+Young Link's bomb,Luigi,Standing,1.093,3.348,0.303,0.61
+Young Link's bomb,Luigi,Crouching,1.137,3.605,0.687,1.068
+Young Link's bomb,Luigi,Dash toward it,0.057,1.372,0.621,0.734
+Young Link's bomb,Luigi,Dash away,1.747,7.479,0.054,0.058
+Young Link's bomb,Luigi,Run toward it,0.73,2.163,1.301,1.37
+Young Link's bomb,Luigi,Run away,3.15,7.904,0.157,0.226
+Young Link's bomb,Mario,average of six,1.285,3.888,0.567,0.727
+Young Link's bomb,Mario,Standing,0.912,2.967,0.459,0.737
+Young Link's bomb,Mario,Crouching,1.072,3.161,0.836,1.157
+Young Link's bomb,Mario,Dash toward it,0.114,1.284,0.608,0.712
+Young Link's bomb,Mario,Dash away,1.463,5.952,0.053,0.137
+Young Link's bomb,Mario,Run toward it,0.674,1.827,1.298,1.37
+Young Link's bomb,Mario,Run away,3.473,8.136,0.152,0.252
+Young Link's bomb,Marth,average of six,2.019,3.911,0.255,0.262
+Young Link's bomb,Marth,Standing,1.251,4.233,0.095,0.238
+Young Link's bomb,Marth,Crouching,1.175,3.225,0.164,0.339
+Young Link's bomb,Marth,Dash toward it,0.569,1.05,0.162,0.146
+Young Link's bomb,Marth,Dash away,3.535,6.045,0.02,0.015
+Young Link's bomb,Marth,Run toward it,0.529,1.303,0.992,0.73
+Young Link's bomb,Marth,Run away,5.053,7.607,0.095,0.102
+Young Link's bomb,Mewtwo,average of six,0.735,3.206,0.266,0.446
+Young Link's bomb,Mewtwo,Standing,1.092,3.846,0.117,0.406
+Young Link's bomb,Mewtwo,Crouching,1.008,3.539,0.065,0.359
+Young Link's bomb,Mewtwo,Dash toward it,0.616,2.006,0.31,0.493
+Young Link's bomb,Mewtwo,Dash away,0.497,4.858,0.075,0.169
+Young Link's bomb,Mewtwo,Run toward it,0.89,2.446,0.934,1.065
+Young Link's bomb,Mewtwo,Run away,0.307,2.541,0.097,0.183
+Young Link's bomb,Mr. Game & Watch,average of six,0.589,2.483,0.257,0.263
+Young Link's bomb,Mr. Game & Watch,Standing,0.073,1.783,0.338,0.511
+Young Link's bomb,Mr. Game & Watch,Crouching,0.986,3.799,0.029,0.167
+Young Link's bomb,Mr. Game & Watch,Dash toward it,0.073,0.236,0.202,0.016
+Young Link's bomb,Mr. Game & Watch,Dash away,1.553,5.365,0.178,0.501
+Young Link's bomb,Mr. Game & Watch,Run toward it,0.035,0.508,0.671,0.279
+Young Link's bomb,Mr. Game & Watch,Run away,0.817,3.208,0.127,0.103
+Young Link's bomb,Ness,average of six,1.976,4.808,0.334,0.512
+Young Link's bomb,Ness,Standing,1.457,3.762,0.22,0.511
+Young Link's bomb,Ness,Crouching,1.427,4.19,0.148,0.427
+Young Link's bomb,Ness,Dash toward it,0.33,1.743,0.362,0.563
+Young Link's bomb,Ness,Dash away,4.533,9.108,0.118,0.169
+Young Link's bomb,Ness,Run toward it,0.655,1.981,1.016,1.199
+Young Link's bomb,Ness,Run away,3.455,8.066,0.14,0.203
+Young Link's bomb,Peach,average of six,2.089,5.496,0.323,0.487
+Young Link's bomb,Peach,Standing,1.773,5.006,0.079,0.253
+Young Link's bomb,Peach,Crouching,1.411,3.966,0.564,0.962
+Young Link's bomb,Peach,Dash toward it,0.744,2.667,0.297,0.492
+Young Link's bomb,Peach,Dash away,4.619,10.383,0.142,0.161
+Young Link's bomb,Peach,Run toward it,0.77,2.368,0.73,0.926
+Young Link's bomb,Peach,Run away,3.217,8.588,0.127,0.127
+Young Link's bomb,Pichu,average of six,0.9,2.922,0.487,0.676
+Young Link's bomb,Pichu,Standing,1.042,2.648,0.511,0.72
+Young Link's bomb,Pichu,Crouching,0.709,2.963,0.613,0.948
+Young Link's bomb,Pichu,Dash toward it,0.427,1.805,0.473,0.651
+Young Link's bomb,Pichu,Dash away,1.324,3.534,0.071,0.124
+Young Link's bomb,Pichu,Run toward it,0.919,2.079,1.097,1.268
+Young Link's bomb,Pichu,Run away,0.978,4.503,0.158,0.344
+Young Link's bomb,Pikachu,average of six,0.525,2.179,0.591,0.643
+Young Link's bomb,Pikachu,Standing,0.964,2.993,0.565,0.819
+Young Link's bomb,Pikachu,Crouching,0.495,2.014,0.898,0.822
+Young Link's bomb,Pikachu,Dash toward it,0.324,1.351,0.636,0.657
+Young Link's bomb,Pikachu,Dash away,0.349,1.81,0.005,0.017
+Young Link's bomb,Pikachu,Run toward it,0.647,2.0,1.287,1.258
+Young Link's bomb,Pikachu,Run away,0.373,2.904,0.156,0.285
+Young Link's bomb,Roy,average of six,1.908,4.223,0.292,0.29
+Young Link's bomb,Roy,Standing,0.173,2.436,0.115,0.286
+Young Link's bomb,Roy,Crouching,1.263,3.516,0.248,0.448
+Young Link's bomb,Roy,Dash toward it,0.299,0.671,0.161,0.094
+Young Link's bomb,Roy,Dash away,3.797,7.909,0.102,0.085
+Young Link's bomb,Roy,Run toward it,0.385,1.147,0.972,0.69
+Young Link's bomb,Roy,Run away,5.528,9.662,0.153,0.134
+Young Link's bomb,Samus,average of six,1.954,6.011,0.144,0.226
+Young Link's bomb,Samus,Standing,1.527,4.987,0.022,0.104
+Young Link's bomb,Samus,Crouching,2.258,5.488,0.092,0.216
+Young Link's bomb,Samus,Dash toward it,0.926,2.694,0.047,0.149
+Young Link's bomb,Samus,Dash away,2.049,7.671,0.086,0.128
+Young Link's bomb,Samus,Run toward it,1.434,3.358,0.526,0.69
+Young Link's bomb,Samus,Run away,3.532,11.865,0.09,0.068
+Young Link's bomb,Sheik,average of six,1.611,4.983,0.182,0.318
+Young Link's bomb,Sheik,Standing,1.687,5.349,0.025,0.058
+Young Link's bomb,Sheik,Crouching,1.972,5.085,0.122,0.453
+Young Link's bomb,Sheik,Dash toward it,0.622,2.229,0.101,0.276
+Young Link's bomb,Sheik,Dash away,2.016,6.543,0.057,0.106
+Young Link's bomb,Sheik,Run toward it,0.977,2.396,0.709,0.909
+Young Link's bomb,Sheik,Run away,2.391,8.298,0.078,0.103
+Young Link's bomb,Young Link,average of six,1.51,4.106,0.558,0.681
+Young Link's bomb,Young Link,Standing,0.958,2.975,0.45,0.676
+Young Link's bomb,Young Link,Crouching,0.752,2.642,0.654,0.907
+Young Link's bomb,Young Link,Dash toward it,0.55,1.664,0.627,0.626
+Young Link's bomb,Young Link,Dash away,2.831,7.373,0.235,0.366
+Young Link's bomb,Young Link,Run toward it,0.849,1.969,1.145,1.208
+Young Link's bomb,Young Link,Run away,3.121,8.015,0.237,0.301
+Young Link's bomb,Zelda,average of six,2.42,6.619,0.24,0.391
+Young Link's bomb,Zelda,Standing,2.222,5.861,0.045,0.161
+Young Link's bomb,Zelda,Crouching,1.745,4.578,0.443,0.861
+Young Link's bomb,Zelda,Dash toward it,0.871,3.367,0.185,0.371
+Young Link's bomb,Zelda,Dash away,4.814,11.684,0.164,0.139
+Young Link's bomb,Zelda,Run toward it,1.147,3.591,0.478,0.706
+Young Link's bomb,Zelda,Run away,3.721,10.634,0.127,0.11
+Ice Climbers' ice block,average of 25,average of six,1.092,3.449,0.459,0.579
+Ice Climbers' ice block,average of 25,Standing,0.998,3.164,0.371,0.57
+Ice Climbers' ice block,average of 25,Crouching,0.986,3.074,0.532,0.772
+Ice Climbers' ice block,average of 25,Dash toward it,0.493,1.715,0.452,0.539
+Ice Climbers' ice block,average of 25,Dash away,1.734,5.479,0.173,0.254
+Ice Climbers' ice block,average of 25,Run toward it,0.765,1.955,1.021,1.059
+Ice Climbers' ice block,average of 25,Run away,1.576,5.309,0.202,0.282
+Ice Climbers' ice block,Bowser,average of six,0.576,2.837,0.303,0.244
+Ice Climbers' ice block,Bowser,Standing,0.171,2.562,0.141,0.26
+Ice Climbers' ice block,Bowser,Crouching,0.109,1.303,0.284,0.277
+Ice Climbers' ice block,Bowser,Dash toward it,0.207,1.555,0.368,0.291
+Ice Climbers' ice block,Bowser,Dash away,1.745,6.523,0.11,0.099
+Ice Climbers' ice block,Bowser,Run toward it,0.083,1.146,0.83,0.47
+Ice Climbers' ice block,Bowser,Run away,1.14,3.931,0.085,0.065
+Ice Climbers' ice block,Captain Falcon,average of six,0.837,3.288,0.399,0.546
+Ice Climbers' ice block,Captain Falcon,Standing,0.84,3.42,0.15,0.391
+Ice Climbers' ice block,Captain Falcon,Crouching,0.972,3.296,0.67,0.945
+Ice Climbers' ice block,Captain Falcon,Dash toward it,0.374,1.764,0.38,0.511
+Ice Climbers' ice block,Captain Falcon,Dash away,1.007,4.335,0.039,0.049
+Ice Climbers' ice block,Captain Falcon,Run toward it,0.851,2.008,1.072,1.187
+Ice Climbers' ice block,Captain Falcon,Run away,0.981,4.903,0.084,0.194
+Ice Climbers' ice block,Donkey Kong,average of six,0.591,2.125,0.395,0.299
+Ice Climbers' ice block,Donkey Kong,Standing,0.048,1.345,0.263,0.263
+Ice Climbers' ice block,Donkey Kong,Crouching,0.313,1.171,0.435,0.327
+Ice Climbers' ice block,Donkey Kong,Dash toward it,0.315,0.949,0.163,0.173
+Ice Climbers' ice block,Donkey Kong,Dash away,1.491,4.38,0.102,0.129
+Ice Climbers' ice block,Donkey Kong,Run toward it,0.109,0.691,1.19,0.668
+Ice Climbers' ice block,Donkey Kong,Run away,1.272,4.213,0.214,0.233
+Ice Climbers' ice block,Dr. Mario,average of six,0.986,3.1,0.652,0.795
+Ice Climbers' ice block,Dr. Mario,Standing,0.9,2.691,0.599,0.737
+Ice Climbers' ice block,Dr. Mario,Crouching,1.125,2.997,0.862,1.211
+Ice Climbers' ice block,Dr. Mario,Dash toward it,0.361,1.47,0.704,0.772
+Ice Climbers' ice block,Dr. Mario,Dash away,1.437,4.833,0.181,0.3
+Ice Climbers' ice block,Dr. Mario,Run toward it,0.827,1.906,1.29,1.352
+Ice Climbers' ice block,Dr. Mario,Run away,1.269,4.704,0.274,0.4
+Ice Climbers' ice block,Falco,average of six,0.859,3.377,0.616,0.787
+Ice Climbers' ice block,Falco,Standing,0.929,3.198,0.494,0.72
+Ice Climbers' ice block,Falco,Crouching,0.238,2.451,0.615,0.887
+Ice Climbers' ice block,Falco,Dash toward it,0.407,1.704,0.767,0.919
+Ice Climbers' ice block,Falco,Dash away,1.386,5.006,0.158,0.22
+Ice Climbers' ice block,Falco,Run toward it,0.832,1.986,1.325,1.509
+Ice Climbers' ice block,Falco,Run away,1.36,5.918,0.339,0.464
+Ice Climbers' ice block,Fox,average of six,0.895,3.061,0.603,0.795
+Ice Climbers' ice block,Fox,Standing,1.317,3.603,0.556,0.876
+Ice Climbers' ice block,Fox,Crouching,0.707,3.05,0.544,0.894
+Ice Climbers' ice block,Fox,Dash toward it,0.556,1.671,0.671,0.83
+Ice Climbers' ice block,Fox,Dash away,0.844,3.54,0.065,0.12
+Ice Climbers' ice block,Fox,Run toward it,1.156,2.156,1.372,1.442
+Ice Climbers' ice block,Fox,Run away,0.791,4.345,0.408,0.611
+Ice Climbers' ice block,Ganondorf,average of six,1.018,4.314,0.325,0.469
+Ice Climbers' ice block,Ganondorf,Standing,0.673,3.451,0.092,0.303
+Ice Climbers' ice block,Ganondorf,Crouching,0.896,3.605,0.571,0.83
+Ice Climbers' ice block,Ganondorf,Dash toward it,0.368,2.434,0.283,0.487
+Ice Climbers' ice block,Ganondorf,Dash away,1.775,6.813,0.166,0.181
+Ice Climbers' ice block,Ganondorf,Run toward it,0.605,2.396,0.692,0.916
+Ice Climbers' ice block,Ganondorf,Run away,1.794,7.185,0.149,0.094
+Ice Climbers' ice block,Ice Climbers,average of six,0.774,3.071,0.534,0.694
+Ice Climbers' ice block,Ice Climbers,Standing,1.142,3.087,0.553,0.813
+Ice Climbers' ice block,Ice Climbers,Crouching,0.313,2.415,0.563,0.825
+Ice Climbers' ice block,Ice Climbers,Dash toward it,0.332,1.67,0.621,0.757
+Ice Climbers' ice block,Ice Climbers,Dash away,1.191,5.065,0.18,0.318
+Ice Climbers' ice block,Ice Climbers,Run toward it,0.637,1.861,1.126,1.2
+Ice Climbers' ice block,Ice Climbers,Run away,1.027,4.331,0.161,0.249
+Ice Climbers' ice block,Jigglypuff,average of six,1.186,3.418,0.422,0.519
+Ice Climbers' ice block,Jigglypuff,Standing,0.719,2.903,0.337,0.605
+Ice Climbers' ice block,Jigglypuff,Crouching,0.869,3.064,0.461,0.731
+Ice Climbers' ice block,Jigglypuff,Dash toward it,0.091,1.111,0.526,0.426
+Ice Climbers' ice block,Jigglypuff,Dash away,2.574,6.382,0.219,0.341
+Ice Climbers' ice block,Jigglypuff,Run toward it,0.299,1.398,0.891,0.831
+Ice Climbers' ice block,Jigglypuff,Run away,2.563,5.647,0.097,0.18
+Ice Climbers' ice block,Kirby,average of six,1.146,4.116,0.363,0.56
+Ice Climbers' ice block,Kirby,Standing,1.337,3.631,0.204,0.456
+Ice Climbers' ice block,Kirby,Crouching,1.353,3.68,0.33,0.651
+Ice Climbers' ice block,Kirby,Dash toward it,0.72,2.123,0.507,0.708
+Ice Climbers' ice block,Kirby,Dash away,0.883,6.639,0.088,0.174
+Ice Climbers' ice block,Kirby,Run toward it,1.286,2.377,0.99,1.208
+Ice Climbers' ice block,Kirby,Run away,1.297,6.243,0.056,0.164
+Ice Climbers' ice block,Link,average of six,1.399,4.371,0.414,0.614
+Ice Climbers' ice block,Link,Standing,0.892,3.243,0.317,0.623
+Ice Climbers' ice block,Link,Crouching,0.978,3.28,0.498,0.762
+Ice Climbers' ice block,Link,Dash toward it,0.727,2.328,0.429,0.628
+Ice Climbers' ice block,Link,Dash away,2.921,8.154,0.206,0.392
+Ice Climbers' ice block,Link,Run toward it,0.894,2.388,0.895,1.106
+Ice Climbers' ice block,Link,Run away,1.98,6.834,0.137,0.176
+Ice Climbers' ice block,Luigi,average of six,1.147,3.844,0.589,0.73
+Ice Climbers' ice block,Luigi,Standing,1.091,3.086,0.51,0.648
+Ice Climbers' ice block,Luigi,Crouching,1.213,3.492,0.705,1.085
+Ice Climbers' ice block,Luigi,Dash toward it,0.389,1.68,0.688,0.775
+Ice Climbers' ice block,Luigi,Dash away,1.631,6.868,0.125,0.188
+Ice Climbers' ice block,Luigi,Run toward it,0.851,2.226,1.296,1.367
+Ice Climbers' ice block,Luigi,Run away,1.706,5.714,0.21,0.318
+Ice Climbers' ice block,Mario,average of six,1.05,3.151,0.655,0.813
+Ice Climbers' ice block,Mario,Standing,0.953,2.748,0.607,0.767
+Ice Climbers' ice block,Mario,Crouching,1.18,3.027,0.863,1.225
+Ice Climbers' ice block,Mario,Dash toward it,0.429,1.561,0.703,0.784
+Ice Climbers' ice block,Mario,Dash away,1.502,4.842,0.178,0.295
+Ice Climbers' ice block,Mario,Run toward it,0.883,1.972,1.295,1.382
+Ice Climbers' ice block,Mario,Run away,1.351,4.758,0.287,0.426
+Ice Climbers' ice block,Marth,average of six,1.265,2.832,0.381,0.405
+Ice Climbers' ice block,Marth,Standing,1.152,3.419,0.266,0.495
+Ice Climbers' ice block,Marth,Crouching,1.039,2.8,0.443,0.623
+Ice Climbers' ice block,Marth,Dash toward it,0.256,0.582,0.178,0.12
+Ice Climbers' ice block,Marth,Dash away,2.512,4.778,0.16,0.12
+Ice Climbers' ice block,Marth,Run toward it,0.506,1.302,1.11,0.92
+Ice Climbers' ice block,Marth,Run away,2.126,4.11,0.128,0.154
+Ice Climbers' ice block,Mewtwo,average of six,1.288,3.656,0.419,0.522
+Ice Climbers' ice block,Mewtwo,Standing,1.091,3.6,0.343,0.501
+Ice Climbers' ice block,Mewtwo,Crouching,1.045,3.628,0.293,0.395
+Ice Climbers' ice block,Mewtwo,Dash toward it,0.791,2.206,0.39,0.429
+Ice Climbers' ice block,Mewtwo,Dash away,1.731,5.22,0.328,0.499
+Ice Climbers' ice block,Mewtwo,Run toward it,0.915,2.617,0.912,0.995
+Ice Climbers' ice block,Mewtwo,Run away,2.158,4.663,0.248,0.314
+Ice Climbers' ice block,Mr. Game & Watch,average of six,0.449,1.943,0.377,0.346
+Ice Climbers' ice block,Mr. Game & Watch,Standing,0.129,1.669,0.528,0.616
+Ice Climbers' ice block,Mr. Game & Watch,Crouching,0.855,3.4,0.141,0.327
+Ice Climbers' ice block,Mr. Game & Watch,Dash toward it,0.119,0.34,0.295,0.081
+Ice Climbers' ice block,Mr. Game & Watch,Dash away,0.879,3.581,0.362,0.479
+Ice Climbers' ice block,Mr. Game & Watch,Run toward it,0.083,0.617,0.717,0.361
+Ice Climbers' ice block,Mr. Game & Watch,Run away,0.629,2.052,0.217,0.216
+Ice Climbers' ice block,Ness,average of six,1.664,4.149,0.425,0.618
+Ice Climbers' ice block,Ness,Standing,1.677,3.955,0.413,0.625
+Ice Climbers' ice block,Ness,Crouching,1.32,3.645,0.278,0.623
+Ice Climbers' ice block,Ness,Dash toward it,0.548,1.959,0.433,0.596
+Ice Climbers' ice block,Ness,Dash away,2.946,6.973,0.19,0.331
+Ice Climbers' ice block,Ness,Run toward it,0.822,2.065,1.024,1.186
+Ice Climbers' ice block,Ness,Run away,2.67,6.295,0.209,0.346
+Ice Climbers' ice block,Peach,average of six,1.582,4.406,0.422,0.642
+Ice Climbers' ice block,Peach,Standing,1.575,3.967,0.246,0.549
+Ice Climbers' ice block,Peach,Crouching,1.537,3.711,0.647,1.043
+Ice Climbers' ice block,Peach,Dash toward it,0.791,2.402,0.418,0.615
+Ice Climbers' ice block,Peach,Dash away,2.84,7.228,0.245,0.375
+Ice Climbers' ice block,Peach,Run toward it,0.835,2.231,0.803,1.011
+Ice Climbers' ice block,Peach,Run away,1.915,6.897,0.175,0.257
+Ice Climbers' ice block,Pichu,average of six,0.976,3.127,0.567,0.75
+Ice Climbers' ice block,Pichu,Standing,1.308,3.223,0.555,0.678
+Ice Climbers' ice block,Pichu,Crouching,0.795,2.75,0.713,1.009
+Ice Climbers' ice block,Pichu,Dash toward it,0.582,1.914,0.527,0.706
+Ice Climbers' ice block,Pichu,Dash away,1.441,4.346,0.17,0.285
+Ice Climbers' ice block,Pichu,Run toward it,1.015,2.196,1.125,1.31
+Ice Climbers' ice block,Pichu,Run away,0.714,4.336,0.313,0.515
+Ice Climbers' ice block,Pikachu,average of six,0.557,2.058,0.653,0.713
+Ice Climbers' ice block,Pikachu,Standing,1.005,2.783,0.671,0.918
+Ice Climbers' ice block,Pikachu,Crouching,0.586,1.849,1.049,0.917
+Ice Climbers' ice block,Pikachu,Dash toward it,0.388,1.359,0.748,0.786
+Ice Climbers' ice block,Pikachu,Dash away,0.35,1.692,0.033,0.059
+Ice Climbers' ice block,Pikachu,Run toward it,0.698,1.98,1.278,1.241
+Ice Climbers' ice block,Pikachu,Run away,0.317,2.687,0.141,0.356
+Ice Climbers' ice block,Roy,average of six,1.189,2.764,0.417,0.424
+Ice Climbers' ice block,Roy,Standing,0.205,1.992,0.38,0.545
+Ice Climbers' ice block,Roy,Crouching,1.078,2.88,0.48,0.71
+Ice Climbers' ice block,Roy,Dash toward it,0.359,0.699,0.201,0.157
+Ice Climbers' ice block,Roy,Dash away,2.569,4.984,0.197,0.128
+Ice Climbers' ice block,Roy,Run toward it,0.409,1.227,1.078,0.858
+Ice Climbers' ice block,Roy,Run away,2.512,4.803,0.163,0.148
+Ice Climbers' ice block,Samus,average of six,1.563,4.559,0.251,0.414
+Ice Climbers' ice block,Samus,Standing,1.394,3.858,0.146,0.395
+Ice Climbers' ice block,Samus,Crouching,1.668,4.046,0.225,0.583
+Ice Climbers' ice block,Samus,Dash toward it,0.985,2.565,0.136,0.294
+Ice Climbers' ice block,Samus,Dash away,1.654,6.27,0.131,0.202
+Ice Climbers' ice block,Samus,Run toward it,1.434,2.894,0.691,0.878
+Ice Climbers' ice block,Samus,Run away,2.245,7.723,0.177,0.132
+Ice Climbers' ice block,Sheik,average of six,1.325,4.36,0.311,0.461
+Ice Climbers' ice block,Sheik,Standing,1.568,4.392,0.096,0.253
+Ice Climbers' ice block,Sheik,Crouching,1.828,4.511,0.399,0.583
+Ice Climbers' ice block,Sheik,Dash toward it,0.725,2.214,0.171,0.302
+Ice Climbers' ice block,Sheik,Dash away,1.169,5.407,0.17,0.305
+Ice Climbers' ice block,Sheik,Run toward it,1.053,2.334,0.759,0.979
+Ice Climbers' ice block,Sheik,Run away,1.608,7.305,0.273,0.341
+Ice Climbers' ice block,Young Link,average of six,0.995,3.015,0.636,0.786
+Ice Climbers' ice block,Young Link,Standing,0.931,2.64,0.638,0.81
+Ice Climbers' ice block,Young Link,Crouching,0.806,2.589,0.708,0.931
+Ice Climbers' ice block,Young Link,Dash toward it,0.622,1.725,0.626,0.717
+Ice Climbers' ice block,Young Link,Dash away,1.307,4.017,0.346,0.492
+Ice Climbers' ice block,Young Link,Run toward it,0.937,1.931,1.142,1.214
+Ice Climbers' ice block,Young Link,Run away,1.369,5.185,0.357,0.552
+Ice Climbers' ice block,Zelda,average of six,1.983,5.286,0.341,0.531
+Ice Climbers' ice block,Zelda,Standing,1.903,4.624,0.181,0.395
+Ice Climbers' ice block,Zelda,Crouching,1.829,4.201,0.528,0.906
+Ice Climbers' ice block,Zelda,Dash toward it,0.893,2.885,0.374,0.602
+Ice Climbers' ice block,Zelda,Dash away,3.562,9.105,0.181,0.276
+Ice Climbers' ice block,Zelda,Run toward it,1.1,2.962,0.634,0.876
+Ice Climbers' ice block,Zelda,Run away,2.611,7.94,0.148,0.134
+Peach's turnip,average of 25,average of six,1.351,4.241,0.427,0.537
+Peach's turnip,average of 25,Standing,0.968,3.316,0.343,0.538
+Peach's turnip,average of 25,Crouching,0.978,3.04,0.552,0.798
+Peach's turnip,average of 25,Dash toward it,0.404,1.655,0.461,0.53
+Peach's turnip,average of 25,Dash away,2.678,7.87,0.102,0.205
+Peach's turnip,average of 25,Run toward it,0.744,2.019,1.044,1.056
+Peach's turnip,average of 25,Run away,2.332,7.549,0.062,0.096
+Peach's turnip,Bowser,average of six,0.74,4.119,0.273,0.208
+Peach's turnip,Bowser,Standing,0.179,2.595,0.085,0.26
+Peach's turnip,Bowser,Crouching,0.076,1.469,0.164,0.191
+Peach's turnip,Bowser,Dash toward it,0.106,1.511,0.408,0.263
+Peach's turnip,Bowser,Dash away,1.894,8.681,0.09,0.058
+Peach's turnip,Bowser,Run toward it,0.023,1.235,0.822,0.447
+Peach's turnip,Bowser,Run away,2.162,9.22,0.072,0.028
+Peach's turnip,Captain Falcon,average of six,1.059,3.83,0.389,0.503
+Peach's turnip,Captain Falcon,Standing,0.839,3.923,0.101,0.259
+Peach's turnip,Captain Falcon,Crouching,0.902,3.512,0.729,1.031
+Peach's turnip,Captain Falcon,Dash toward it,0.289,1.681,0.364,0.475
+Peach's turnip,Captain Falcon,Dash away,2.396,5.927,0.009,0.019
+Peach's turnip,Captain Falcon,Run toward it,0.78,2.002,1.102,1.214
+Peach's turnip,Captain Falcon,Run away,1.145,5.937,0.028,0.019
+Peach's turnip,Donkey Kong,average of six,1.256,3.902,0.384,0.233
+Peach's turnip,Donkey Kong,Standing,0.004,1.093,0.343,0.29
+Peach's turnip,Donkey Kong,Crouching,0.206,1.089,0.441,0.25
+Peach's turnip,Donkey Kong,Dash toward it,0.239,0.844,0.184,0.141
+Peach's turnip,Donkey Kong,Dash away,4.445,10.425,0.069,0.057
+Peach's turnip,Donkey Kong,Run toward it,0.043,0.641,1.181,0.589
+Peach's turnip,Donkey Kong,Run away,2.603,9.318,0.086,0.073
+Peach's turnip,Dr. Mario,average of six,1.245,3.818,0.618,0.736
+Peach's turnip,Dr. Mario,Standing,0.857,2.662,0.561,0.776
+Peach's turnip,Dr. Mario,Crouching,1.181,2.871,1.021,1.317
+Peach's turnip,Dr. Mario,Dash toward it,0.086,1.199,0.72,0.754
+Peach's turnip,Dr. Mario,Dash away,1.94,7.077,0.036,0.102
+Peach's turnip,Dr. Mario,Run toward it,0.693,1.942,1.334,1.357
+Peach's turnip,Dr. Mario,Run away,2.715,7.157,0.035,0.11
+Peach's turnip,Falco,average of six,1.212,4.659,0.572,0.725
+Peach's turnip,Falco,Standing,0.877,3.387,0.465,0.733
+Peach's turnip,Falco,Crouching,0.228,2.214,0.664,0.961
+Peach's turnip,Falco,Dash toward it,0.303,1.619,0.787,0.906
+Peach's turnip,Falco,Dash away,2.977,10.3,0.092,0.08
+Peach's turnip,Falco,Run toward it,0.835,2.168,1.379,1.542
+Peach's turnip,Falco,Run away,2.051,8.265,0.043,0.129
+Peach's turnip,Fox,average of six,0.891,3.232,0.566,0.761
+Peach's turnip,Fox,Standing,1.222,3.611,0.609,0.919
+Peach's turnip,Fox,Crouching,0.568,2.795,0.581,0.907
+Peach's turnip,Fox,Dash toward it,0.492,1.657,0.685,0.819
+Peach's turnip,Fox,Dash away,1.24,3.769,0.036,0.051
+Peach's turnip,Fox,Run toward it,1.118,2.309,1.361,1.487
+Peach's turnip,Fox,Run away,0.707,5.251,0.123,0.382
+Peach's turnip,Ganondorf,average of six,1.323,5.258,0.3,0.423
+Peach's turnip,Ganondorf,Standing,0.658,3.85,0.073,0.185
+Peach's turnip,Ganondorf,Crouching,0.832,3.838,0.469,0.832
+Peach's turnip,Ganondorf,Dash toward it,0.288,2.288,0.276,0.455
+Peach's turnip,Ganondorf,Dash away,2.835,9.575,0.131,0.105
+Peach's turnip,Ganondorf,Run toward it,0.558,2.559,0.739,0.899
+Peach's turnip,Ganondorf,Run away,2.77,9.44,0.111,0.064
+Peach's turnip,Ice Climbers,average of six,1.015,3.702,0.516,0.661
+Peach's turnip,Ice Climbers,Standing,0.971,3.032,0.549,0.833
+Peach's turnip,Ice Climbers,Crouching,0.237,2.199,0.635,0.917
+Peach's turnip,Ice Climbers,Dash toward it,0.246,1.703,0.594,0.718
+Peach's turnip,Ice Climbers,Dash away,1.898,6.564,0.083,0.138
+Peach's turnip,Ice Climbers,Run toward it,0.639,1.842,1.165,1.274
+Peach's turnip,Ice Climbers,Run away,2.1,6.872,0.073,0.085
+Peach's turnip,Jigglypuff,average of six,0.896,3.065,0.409,0.519
+Peach's turnip,Jigglypuff,Standing,0.618,2.783,0.353,0.613
+Peach's turnip,Jigglypuff,Crouching,0.958,2.968,0.512,0.783
+Peach's turnip,Jigglypuff,Dash toward it,0.074,0.992,0.555,0.471
+Peach's turnip,Jigglypuff,Dash away,1.877,5.552,0.111,0.385
+Peach's turnip,Jigglypuff,Run toward it,0.29,1.315,0.89,0.817
+Peach's turnip,Jigglypuff,Run away,1.56,4.78,0.031,0.045
+Peach's turnip,Kirby,average of six,1.269,4.576,0.368,0.521
+Peach's turnip,Kirby,Standing,1.375,3.797,0.2,0.44
+Peach's turnip,Kirby,Crouching,1.371,3.571,0.411,0.685
+Peach's turnip,Kirby,Dash toward it,0.714,2.175,0.508,0.7
+Peach's turnip,Kirby,Dash away,1.18,7.599,0.021,0.058
+Peach's turnip,Kirby,Run toward it,1.275,2.452,1.047,1.235
+Peach's turnip,Kirby,Run away,1.699,7.861,0.02,0.009
+Peach's turnip,Link,average of six,1.569,5.112,0.388,0.548
+Peach's turnip,Link,Standing,0.821,3.413,0.264,0.516
+Peach's turnip,Link,Crouching,0.844,3.192,0.456,0.77
+Peach's turnip,Link,Dash toward it,0.885,2.662,0.452,0.628
+Peach's turnip,Link,Dash away,3.348,9.649,0.136,0.188
+Peach's turnip,Link,Run toward it,0.907,2.649,0.948,1.134
+Peach's turnip,Link,Run away,2.608,9.105,0.074,0.053
+Peach's turnip,Luigi,average of six,1.377,4.319,0.575,0.691
+Peach's turnip,Luigi,Standing,1.022,2.988,0.453,0.665
+Peach's turnip,Luigi,Crouching,1.201,3.302,0.848,1.187
+Peach's turnip,Luigi,Dash toward it,0.076,1.378,0.712,0.795
+Peach's turnip,Luigi,Dash away,2.089,8.181,0.049,0.045
+Peach's turnip,Luigi,Run toward it,0.908,2.36,1.347,1.372
+Peach's turnip,Luigi,Run away,2.963,7.704,0.041,0.08
+Peach's turnip,Mario,average of six,1.306,3.876,0.622,0.748
+Peach's turnip,Mario,Standing,0.893,2.706,0.582,0.791
+Peach's turnip,Mario,Crouching,1.233,2.917,1.023,1.319
+Peach's turnip,Mario,Dash toward it,0.102,1.242,0.723,0.773
+Peach's turnip,Mario,Dash away,1.962,7.095,0.035,0.099
+Peach's turnip,Mario,Run toward it,0.747,1.985,1.332,1.384
+Peach's turnip,Mario,Run away,2.896,7.309,0.037,0.119
+Peach's turnip,Marth,average of six,2.038,4.559,0.307,0.326
+Peach's turnip,Marth,Standing,1.17,3.898,0.192,0.365
+Peach's turnip,Marth,Crouching,1.092,2.836,0.289,0.509
+Peach's turnip,Marth,Dash toward it,0.205,0.559,0.197,0.117
+Peach's turnip,Marth,Dash away,4.576,8.678,0.047,0.103
+Peach's turnip,Marth,Run toward it,0.516,1.352,1.076,0.841
+Peach's turnip,Marth,Run away,4.667,10.032,0.042,0.021
+Peach's turnip,Mewtwo,average of six,0.819,3.335,0.325,0.504
+Peach's turnip,Mewtwo,Standing,1.1,3.756,0.224,0.526
+Peach's turnip,Mewtwo,Crouching,0.955,3.157,0.202,0.484
+Peach's turnip,Mewtwo,Dash toward it,0.638,1.862,0.395,0.528
+Peach's turnip,Mewtwo,Dash away,0.884,6.058,0.104,0.23
+Peach's turnip,Mewtwo,Run toward it,0.942,2.289,1.013,1.118
+Peach's turnip,Mewtwo,Run away,0.393,2.889,0.009,0.138
+Peach's turnip,Mr. Game & Watch,average of six,0.642,2.551,0.319,0.353
+Peach's turnip,Mr. Game & Watch,Standing,0.077,1.669,0.493,0.595
+Peach's turnip,Mr. Game & Watch,Crouching,0.907,3.31,0.056,0.318
+Peach's turnip,Mr. Game & Watch,Dash toward it,0.083,0.321,0.25,0.027
+Peach's turnip,Mr. Game & Watch,Dash away,1.505,5.55,0.343,0.759
+Peach's turnip,Mr. Game & Watch,Run toward it,0.058,0.544,0.703,0.325
+Peach's turnip,Mr. Game & Watch,Run away,1.22,3.915,0.067,0.094
+Peach's turnip,Ness,average of six,1.817,4.622,0.411,0.595
+Peach's turnip,Ness,Standing,1.49,3.686,0.385,0.677
+Peach's turnip,Ness,Crouching,1.348,3.655,0.327,0.632
+Peach's turnip,Ness,Dash toward it,0.454,1.85,0.491,0.663
+Peach's turnip,Ness,Dash away,3.742,8.422,0.095,0.228
+Peach's turnip,Ness,Run toward it,0.803,1.968,1.09,1.243
+Peach's turnip,Ness,Run away,3.064,8.148,0.08,0.125
+Peach's turnip,Peach,average of six,2.013,5.528,0.402,0.56
+Peach's turnip,Peach,Standing,1.722,4.739,0.184,0.408
+Peach's turnip,Peach,Crouching,1.491,3.677,0.78,1.11
+Peach's turnip,Peach,Dash toward it,0.559,2.231,0.417,0.585
+Peach's turnip,Peach,Dash away,4.523,11.013,0.134,0.199
+Peach's turnip,Peach,Run toward it,0.82,2.3,0.824,0.982
+Peach's turnip,Peach,Run away,2.966,9.205,0.073,0.073
+Peach's turnip,Pichu,average of six,1.492,3.965,0.575,0.809
+Peach's turnip,Pichu,Standing,1.156,2.725,0.689,0.865
+Peach's turnip,Pichu,Crouching,0.824,2.63,0.825,1.105
+Peach's turnip,Pichu,Dash toward it,0.5,1.916,0.57,0.747
+Peach's turnip,Pichu,Dash away,3.554,7.846,0.111,0.585
+Peach's turnip,Pichu,Run toward it,0.954,2.29,1.157,1.328
+Peach's turnip,Pichu,Run away,1.965,6.383,0.099,0.223
+Peach's turnip,Pikachu,average of six,0.594,2.336,0.631,0.661
+Peach's turnip,Pikachu,Standing,0.986,2.763,0.681,0.882
+Peach's turnip,Pikachu,Crouching,0.668,2.04,1.01,0.913
+Peach's turnip,Pikachu,Dash toward it,0.28,1.142,0.77,0.789
+Peach's turnip,Pikachu,Dash away,0.472,2.568,0.007,0.007
+Peach's turnip,Pikachu,Run toward it,0.713,2.159,1.282,1.263
+Peach's turnip,Pikachu,Run away,0.445,3.347,0.039,0.114
+Peach's turnip,Roy,average of six,1.922,4.478,0.331,0.357
+Peach's turnip,Roy,Standing,0.162,2.146,0.235,0.398
+Peach's turnip,Roy,Crouching,1.174,3.131,0.396,0.639
+Peach's turnip,Roy,Dash toward it,0.383,0.789,0.216,0.154
+Peach's turnip,Roy,Dash away,4.569,8.868,0.042,0.138
+Peach's turnip,Roy,Run toward it,0.415,1.22,1.057,0.787
+Peach's turnip,Roy,Run away,4.831,10.715,0.038,0.028
+Peach's turnip,Samus,average of six,1.908,5.675,0.235,0.349
+Peach's turnip,Samus,Standing,1.509,4.619,0.087,0.223
+Peach's turnip,Samus,Crouching,1.807,4.63,0.207,0.428
+Peach's turnip,Samus,Dash toward it,1.014,2.752,0.106,0.231
+Peach's turnip,Samus,Dash away,3.134,10.089,0.222,0.348
+Peach's turnip,Samus,Run toward it,1.467,3.24,0.675,0.798
+Peach's turnip,Samus,Run away,2.521,8.718,0.114,0.065
+Peach's turnip,Sheik,average of six,1.576,5.466,0.239,0.406
+Peach's turnip,Sheik,Standing,1.512,4.872,0.037,0.136
+Peach's turnip,Sheik,Crouching,1.796,4.428,0.298,0.656
+Peach's turnip,Sheik,Dash toward it,0.554,2.021,0.17,0.331
+Peach's turnip,Sheik,Dash away,2.246,8.629,0.096,0.261
+Peach's turnip,Sheik,Run toward it,1.047,2.357,0.801,0.982
+Peach's turnip,Sheik,Run away,2.302,10.488,0.032,0.072
+Peach's turnip,Young Link,average of six,1.519,4.09,0.617,0.78
+Peach's turnip,Young Link,Standing,0.992,2.866,0.61,0.802
+Peach's turnip,Young Link,Crouching,0.803,2.377,0.789,0.976
+Peach's turnip,Young Link,Dash toward it,0.595,1.756,0.677,0.723
+Peach's turnip,Young Link,Dash away,3.319,8.247,0.329,0.76
+Peach's turnip,Young Link,Run toward it,0.942,1.98,1.207,1.238
+Peach's turnip,Young Link,Run away,2.463,7.311,0.088,0.18
+Peach's turnip,Zelda,average of six,2.269,5.96,0.311,0.454
+Peach's turnip,Zelda,Standing,1.98,5.312,0.111,0.29
+Peach's turnip,Zelda,Crouching,1.753,4.186,0.67,1.035
+Peach's turnip,Zelda,Dash toward it,0.93,3.22,0.292,0.468
+Peach's turnip,Zelda,Dash away,4.35,10.378,0.12,0.124
+Peach's turnip,Zelda,Run toward it,1.108,3.308,0.578,0.745
+Peach's turnip,Zelda,Run away,3.494,9.357,0.097,0.061
+Young Link's boomerang,average of 25,average of six,1.173,3.455,0.508,0.595
+Young Link's boomerang,average of 25,Standing,0.995,3.284,0.447,0.593
+Young Link's boomerang,average of 25,Crouching,0.976,3.113,0.619,0.808
+Young Link's boomerang,average of 25,Dash toward it,0.424,1.579,0.476,0.536
+Young Link's boomerang,average of 25,Dash away,2.138,5.534,0.251,0.335
+Young Link's boomerang,average of 25,Run toward it,0.726,1.946,1.046,1.062
+Young Link's boomerang,average of 25,Run away,1.781,5.275,0.207,0.234
+Young Link's boomerang,Bowser,average of six,0.513,2.87,0.335,0.264
+Young Link's boomerang,Bowser,Standing,0.162,2.481,0.157,0.339
+Young Link's boomerang,Bowser,Crouching,0.069,1.193,0.284,0.25
+Young Link's boomerang,Bowser,Dash toward it,0.14,1.384,0.435,0.302
+Young Link's boomerang,Bowser,Dash away,1.312,5.671,0.109,0.071
+Young Link's boomerang,Bowser,Run toward it,0.052,1.198,0.761,0.491
+Young Link's boomerang,Bowser,Run away,1.345,5.292,0.262,0.13
+Young Link's boomerang,Captain Falcon,average of six,0.798,3.071,0.463,0.595
+Young Link's boomerang,Captain Falcon,Standing,0.968,3.648,0.264,0.482
+Young Link's boomerang,Captain Falcon,Crouching,0.969,3.66,0.76,1.025
+Young Link's boomerang,Captain Falcon,Dash toward it,0.336,1.624,0.415,0.525
+Young Link's boomerang,Captain Falcon,Dash away,0.975,3.378,0.083,0.119
+Young Link's boomerang,Captain Falcon,Run toward it,0.788,1.942,1.11,1.219
+Young Link's boomerang,Captain Falcon,Run away,0.749,4.174,0.145,0.199
+Young Link's boomerang,Donkey Kong,average of six,0.694,2.287,0.465,0.295
+Young Link's boomerang,Donkey Kong,Standing,0.053,1.077,0.427,0.344
+Young Link's boomerang,Donkey Kong,Crouching,0.189,0.923,0.478,0.255
+Young Link's boomerang,Donkey Kong,Dash toward it,0.214,0.765,0.2,0.152
+Young Link's boomerang,Donkey Kong,Dash away,2.161,5.466,0.254,0.226
+Young Link's boomerang,Donkey Kong,Run toward it,0.074,0.646,1.167,0.597
+Young Link's boomerang,Donkey Kong,Run away,1.473,4.844,0.263,0.197
+Young Link's boomerang,Dr. Mario,average of six,1.129,3.213,0.697,0.803
+Young Link's boomerang,Dr. Mario,Standing,0.87,2.834,0.637,0.746
+Young Link's boomerang,Dr. Mario,Crouching,1.075,2.911,1.007,1.284
+Young Link's boomerang,Dr. Mario,Dash toward it,0.218,1.242,0.695,0.731
+Young Link's boomerang,Dr. Mario,Dash away,2.0,5.317,0.277,0.419
+Young Link's boomerang,Dr. Mario,Run toward it,0.644,1.824,1.32,1.323
+Young Link's boomerang,Dr. Mario,Run away,1.965,5.152,0.247,0.315
+Young Link's boomerang,Falco,average of six,1.013,3.478,0.65,0.771
+Young Link's boomerang,Falco,Standing,0.838,3.202,0.622,0.731
+Young Link's boomerang,Falco,Crouching,0.212,2.282,0.686,0.902
+Young Link's boomerang,Falco,Dash toward it,0.328,1.535,0.795,0.912
+Young Link's boomerang,Falco,Dash away,2.052,5.716,0.192,0.226
+Young Link's boomerang,Falco,Run toward it,0.735,2.04,1.367,1.532
+Young Link's boomerang,Falco,Run away,1.911,6.091,0.24,0.322
+Young Link's boomerang,Fox,average of six,0.86,3.107,0.621,0.793
+Young Link's boomerang,Fox,Standing,1.334,3.782,0.683,0.94
+Young Link's boomerang,Fox,Crouching,0.535,2.981,0.656,0.88
+Young Link's boomerang,Fox,Dash toward it,0.443,1.598,0.669,0.797
+Young Link's boomerang,Fox,Dash away,0.936,3.345,0.104,0.169
+Young Link's boomerang,Fox,Run toward it,1.064,2.246,1.346,1.489
+Young Link's boomerang,Fox,Run away,0.848,4.692,0.266,0.485
+Young Link's boomerang,Ganondorf,average of six,1.164,4.123,0.365,0.52
+Young Link's boomerang,Ganondorf,Standing,0.721,3.617,0.191,0.393
+Young Link's boomerang,Ganondorf,Crouching,0.897,3.969,0.628,0.908
+Young Link's boomerang,Ganondorf,Dash toward it,0.405,2.189,0.366,0.547
+Young Link's boomerang,Ganondorf,Dash away,2.284,6.522,0.137,0.201
+Young Link's boomerang,Ganondorf,Run toward it,0.644,2.388,0.771,0.952
+Young Link's boomerang,Ganondorf,Run away,2.035,6.055,0.096,0.118
+Young Link's boomerang,Ice Climbers,average of six,0.927,3.3,0.553,0.66
+Young Link's boomerang,Ice Climbers,Standing,1.002,3.271,0.604,0.762
+Young Link's boomerang,Ice Climbers,Crouching,0.248,2.313,0.62,0.825
+Young Link's boomerang,Ice Climbers,Dash toward it,0.287,1.563,0.606,0.702
+Young Link's boomerang,Ice Climbers,Dash away,1.884,5.493,0.204,0.324
+Young Link's boomerang,Ice Climbers,Run toward it,0.567,1.973,1.109,1.146
+Young Link's boomerang,Ice Climbers,Run away,1.576,5.187,0.177,0.199
+Young Link's boomerang,Jigglypuff,average of six,0.83,2.868,0.463,0.531
+Young Link's boomerang,Jigglypuff,Standing,0.6,2.943,0.403,0.577
+Young Link's boomerang,Jigglypuff,Crouching,0.949,3.123,0.571,0.779
+Young Link's boomerang,Jigglypuff,Dash toward it,0.105,0.922,0.481,0.402
+Young Link's boomerang,Jigglypuff,Dash away,1.709,4.668,0.334,0.495
+Young Link's boomerang,Jigglypuff,Run toward it,0.256,1.266,0.846,0.761
+Young Link's boomerang,Jigglypuff,Run away,1.363,4.286,0.142,0.172
+Young Link's boomerang,Kirby,average of six,1.299,4.151,0.415,0.557
+Young Link's boomerang,Kirby,Standing,1.46,3.957,0.279,0.463
+Young Link's boomerang,Kirby,Crouching,1.426,3.778,0.437,0.659
+Young Link's boomerang,Kirby,Dash toward it,0.657,2.072,0.509,0.667
+Young Link's boomerang,Kirby,Dash away,1.458,6.194,0.119,0.223
+Young Link's boomerang,Kirby,Run toward it,1.237,2.454,1.043,1.221
+Young Link's boomerang,Kirby,Run away,1.559,6.452,0.105,0.108
+Young Link's boomerang,Link,average of six,1.453,4.144,0.468,0.623
+Young Link's boomerang,Link,Standing,0.871,3.445,0.399,0.659
+Young Link's boomerang,Link,Crouching,0.865,3.399,0.545,0.782
+Young Link's boomerang,Link,Dash toward it,0.747,2.371,0.484,0.648
+Young Link's boomerang,Link,Dash away,2.971,6.885,0.281,0.385
+Young Link's boomerang,Link,Run toward it,0.913,2.433,0.972,1.142
+Young Link's boomerang,Link,Run away,2.352,6.33,0.127,0.121
+Young Link's boomerang,Luigi,average of six,1.239,3.643,0.63,0.734
+Young Link's boomerang,Luigi,Standing,1.094,3.239,0.544,0.657
+Young Link's boomerang,Luigi,Crouching,1.138,3.405,0.903,1.179
+Young Link's boomerang,Luigi,Dash toward it,0.261,1.423,0.729,0.803
+Young Link's boomerang,Luigi,Dash away,2.069,5.752,0.116,0.199
+Young Link's boomerang,Luigi,Run toward it,0.735,2.258,1.323,1.348
+Young Link's boomerang,Luigi,Run away,2.135,5.778,0.165,0.219
+Young Link's boomerang,Mario,average of six,1.188,3.286,0.703,0.818
+Young Link's boomerang,Mario,Standing,0.907,2.888,0.656,0.765
+Young Link's boomerang,Mario,Crouching,1.131,2.95,1.011,1.29
+Young Link's boomerang,Mario,Dash toward it,0.229,1.321,0.696,0.743
+Young Link's boomerang,Mario,Dash away,2.05,5.4,0.28,0.422
+Young Link's boomerang,Mario,Run toward it,0.696,1.874,1.32,1.352
+Young Link's boomerang,Mario,Run away,2.114,5.283,0.257,0.333
+Young Link's boomerang,Marth,average of six,1.491,3.28,0.433,0.425
+Young Link's boomerang,Marth,Standing,1.27,3.797,0.362,0.532
+Young Link's boomerang,Marth,Crouching,1.07,2.808,0.42,0.607
+Young Link's boomerang,Marth,Dash toward it,0.159,0.464,0.233,0.12
+Young Link's boomerang,Marth,Dash away,3.232,5.834,0.152,0.162
+Young Link's boomerang,Marth,Run toward it,0.583,1.479,1.12,0.901
+Young Link's boomerang,Marth,Run away,2.629,5.298,0.312,0.23
+Young Link's boomerang,Mewtwo,average of six,0.88,3.171,0.415,0.529
+Young Link's boomerang,Mewtwo,Standing,1.073,3.815,0.344,0.508
+Young Link's boomerang,Mewtwo,Crouching,0.94,3.37,0.279,0.451
+Young Link's boomerang,Mewtwo,Dash toward it,0.603,1.896,0.447,0.525
+Young Link's boomerang,Mewtwo,Dash away,1.047,4.503,0.322,0.394
+Young Link's boomerang,Mewtwo,Run toward it,0.87,2.289,0.974,1.055
+Young Link's boomerang,Mewtwo,Run away,0.75,3.154,0.124,0.241
+Young Link's boomerang,Mr. Game & Watch,average of six,0.64,2.129,0.395,0.355
+Young Link's boomerang,Mr. Game & Watch,Standing,0.082,1.67,0.552,0.589
+Young Link's boomerang,Mr. Game & Watch,Crouching,0.879,3.412,0.184,0.394
+Young Link's boomerang,Mr. Game & Watch,Dash toward it,0.038,0.225,0.223,0.029
+Young Link's boomerang,Mr. Game & Watch,Dash away,1.83,4.155,0.567,0.714
+Young Link's boomerang,Mr. Game & Watch,Run toward it,0.067,0.491,0.658,0.293
+Young Link's boomerang,Mr. Game & Watch,Run away,0.947,2.819,0.187,0.108
+Young Link's boomerang,Ness,average of six,1.657,4.085,0.502,0.644
+Young Link's boomerang,Ness,Standing,1.552,3.976,0.468,0.68
+Young Link's boomerang,Ness,Crouching,1.415,3.724,0.415,0.655
+Young Link's boomerang,Ness,Dash toward it,0.436,1.797,0.46,0.602
+Young Link's boomerang,Ness,Dash away,3.09,6.656,0.348,0.465
+Young Link's boomerang,Ness,Run toward it,0.726,1.989,1.057,1.191
+Young Link's boomerang,Ness,Run away,2.72,6.367,0.262,0.272
+Young Link's boomerang,Peach,average of six,1.867,4.488,0.494,0.651
+Young Link's boomerang,Peach,Standing,1.671,4.364,0.432,0.6
+Young Link's boomerang,Peach,Crouching,1.531,3.991,0.814,1.087
+Young Link's boomerang,Peach,Dash toward it,0.822,2.417,0.471,0.643
+Young Link's boomerang,Peach,Dash away,3.811,7.638,0.256,0.399
+Young Link's boomerang,Peach,Run toward it,0.824,2.257,0.851,1.006
+Young Link's boomerang,Peach,Run away,2.541,6.259,0.138,0.172
+Young Link's boomerang,Pichu,average of six,1.072,3.173,0.629,0.754
+Young Link's boomerang,Pichu,Standing,0.996,2.563,0.639,0.697
+Young Link's boomerang,Pichu,Crouching,0.68,2.678,0.819,1.05
+Young Link's boomerang,Pichu,Dash toward it,0.464,1.818,0.501,0.639
+Young Link's boomerang,Pichu,Dash away,2.128,5.195,0.34,0.424
+Young Link's boomerang,Pichu,Run toward it,0.843,2.166,1.107,1.266
+Young Link's boomerang,Pichu,Run away,1.319,4.617,0.368,0.447
+Young Link's boomerang,Pikachu,average of six,0.567,2.178,0.728,0.773
+Young Link's boomerang,Pikachu,Standing,0.968,2.836,0.75,0.891
+Young Link's boomerang,Pikachu,Crouching,0.548,2.007,1.028,0.933
+Young Link's boomerang,Pikachu,Dash toward it,0.205,1.013,0.759,0.769
+Young Link's boomerang,Pikachu,Dash away,0.347,2.412,0.171,0.239
+Young Link's boomerang,Pikachu,Run toward it,0.839,1.88,1.438,1.469
+Young Link's boomerang,Pikachu,Run away,0.494,2.924,0.219,0.336
+Young Link's boomerang,Roy,average of six,1.477,3.313,0.468,0.449
+Young Link's boomerang,Roy,Standing,0.19,2.065,0.397,0.507
+Young Link's boomerang,Roy,Crouching,1.171,2.99,0.585,0.75
+Young Link's boomerang,Roy,Dash toward it,0.357,0.722,0.246,0.144
+Young Link's boomerang,Roy,Dash away,3.523,6.547,0.185,0.226
+Young Link's boomerang,Roy,Run toward it,0.366,1.219,1.096,0.857
+Young Link's boomerang,Roy,Run away,3.254,6.334,0.296,0.212
+Young Link's boomerang,Samus,average of six,1.676,4.348,0.35,0.488
+Young Link's boomerang,Samus,Standing,1.49,4.128,0.227,0.445
+Young Link's boomerang,Samus,Crouching,1.976,4.357,0.42,0.65
+Young Link's boomerang,Samus,Dash toward it,0.984,2.505,0.202,0.337
+Young Link's boomerang,Samus,Dash away,2.481,6.708,0.391,0.476
+Young Link's boomerang,Samus,Run toward it,1.515,3.076,0.752,0.897
+Young Link's boomerang,Samus,Run away,1.614,5.316,0.108,0.126
+Young Link's boomerang,Sheik,average of six,1.478,4.482,0.347,0.5
+Young Link's boomerang,Sheik,Standing,1.64,4.699,0.121,0.314
+Young Link's boomerang,Sheik,Crouching,1.865,4.493,0.428,0.663
+Young Link's boomerang,Sheik,Dash toward it,0.705,2.174,0.215,0.371
+Young Link's boomerang,Sheik,Dash away,1.799,6.097,0.324,0.435
+Young Link's boomerang,Sheik,Run toward it,1.038,2.371,0.772,0.958
+Young Link's boomerang,Sheik,Run away,1.819,7.061,0.22,0.262
+Young Link's boomerang,Young Link,average of six,1.275,3.325,0.696,0.756
+Young Link's boomerang,Young Link,Standing,0.952,2.812,0.707,0.714
+Young Link's boomerang,Young Link,Crouching,0.743,2.642,0.771,0.92
+Young Link's boomerang,Young Link,Dash toward it,0.539,1.677,0.63,0.689
+Young Link's boomerang,Young Link,Dash away,2.462,5.299,0.541,0.646
+Young Link's boomerang,Young Link,Run toward it,0.931,1.942,1.179,1.211
+Young Link's boomerang,Young Link,Run away,2.023,5.576,0.347,0.357
+Young Link's boomerang,Zelda,average of six,2.145,4.868,0.409,0.581
+Young Link's boomerang,Zelda,Standing,2.101,4.987,0.305,0.49
+Young Link's boomerang,Zelda,Crouching,1.889,4.475,0.738,1.022
+Young Link's boomerang,Zelda,Dash toward it,0.907,2.75,0.432,0.61
+Young Link's boomerang,Zelda,Dash away,3.838,7.494,0.179,0.325
+Young Link's boomerang,Zelda,Run toward it,1.155,2.96,0.692,0.866
+Young Link's boomerang,Zelda,Run away,2.982,6.542,0.111,0.174
+Link's boomerang,average of 25,average of six,1.308,3.758,0.502,0.58
+Link's boomerang,average of 25,Standing,1.001,3.342,0.432,0.591
+Link's boomerang,average of 25,Crouching,0.937,3.012,0.642,0.831
+Link's boomerang,average of 25,Dash toward it,0.396,1.529,0.467,0.518
+Link's boomerang,average of 25,Dash away,2.659,6.533,0.284,0.379
+Link's boomerang,average of 25,Run toward it,0.71,1.932,1.051,1.04
+Link's boomerang,average of 25,Run away,2.146,6.202,0.139,0.118
+Link's boomerang,Bowser,average of six,0.686,3.403,0.336,0.22
+Link's boomerang,Bowser,Standing,0.172,2.545,0.152,0.295
+Link's boomerang,Bowser,Crouching,0.028,0.988,0.301,0.205
+Link's boomerang,Bowser,Dash toward it,0.132,1.403,0.428,0.297
+Link's boomerang,Bowser,Dash away,1.702,6.788,0.097,0.035
+Link's boomerang,Bowser,Run toward it,0.018,1.172,0.85,0.422
+Link's boomerang,Bowser,Run away,2.065,7.518,0.185,0.063
+Link's boomerang,Captain Falcon,average of six,0.792,3.192,0.434,0.547
+Link's boomerang,Captain Falcon,Standing,0.955,3.593,0.281,0.475
+Link's boomerang,Captain Falcon,Crouching,1.123,3.718,0.688,0.984
+Link's boomerang,Captain Falcon,Dash toward it,0.306,1.566,0.41,0.499
+Link's boomerang,Captain Falcon,Dash away,1.068,3.76,0.058,0.066
+Link's boomerang,Captain Falcon,Run toward it,0.758,1.959,1.111,1.205
+Link's boomerang,Captain Falcon,Run away,0.543,4.558,0.058,0.054
+Link's boomerang,Donkey Kong,average of six,0.867,2.793,0.446,0.272
+Link's boomerang,Donkey Kong,Standing,0.039,1.056,0.399,0.307
+Link's boomerang,Donkey Kong,Crouching,0.185,1.005,0.54,0.311
+Link's boomerang,Donkey Kong,Dash toward it,0.079,0.489,0.176,0.081
+Link's boomerang,Donkey Kong,Dash away,2.882,7.309,0.24,0.271
+Link's boomerang,Donkey Kong,Run toward it,0.048,0.588,1.207,0.603
+Link's boomerang,Donkey Kong,Run away,1.972,6.312,0.111,0.06
+Link's boomerang,Dr. Mario,average of six,1.286,3.568,0.674,0.763
+Link's boomerang,Dr. Mario,Standing,0.921,3.054,0.626,0.794
+Link's boomerang,Dr. Mario,Crouching,0.995,2.931,1.035,1.29
+Link's boomerang,Dr. Mario,Dash toward it,0.269,1.247,0.694,0.738
+Link's boomerang,Dr. Mario,Dash away,2.493,6.262,0.267,0.399
+Link's boomerang,Dr. Mario,Run toward it,0.666,1.853,1.293,1.258
+Link's boomerang,Dr. Mario,Run away,2.369,6.064,0.129,0.1
+Link's boomerang,Falco,average of six,1.058,3.684,0.61,0.722
+Link's boomerang,Falco,Standing,0.89,3.407,0.543,0.726
+Link's boomerang,Falco,Crouching,0.146,2.158,0.711,0.901
+Link's boomerang,Falco,Dash toward it,0.287,1.475,0.806,0.915
+Link's boomerang,Falco,Dash away,2.198,6.266,0.125,0.133
+Link's boomerang,Falco,Run toward it,0.726,2.068,1.354,1.512
+Link's boomerang,Falco,Run away,2.1,6.732,0.119,0.146
+Link's boomerang,Fox,average of six,0.875,3.415,0.598,0.74
+Link's boomerang,Fox,Standing,1.196,3.68,0.683,0.915
+Link's boomerang,Fox,Crouching,0.489,2.82,0.677,0.933
+Link's boomerang,Fox,Dash toward it,0.392,1.452,0.678,0.812
+Link's boomerang,Fox,Dash away,1.207,4.064,0.098,0.093
+Link's boomerang,Fox,Run toward it,1.079,2.073,1.352,1.51
+Link's boomerang,Fox,Run away,0.889,6.401,0.098,0.178
+Link's boomerang,Ganondorf,average of six,1.246,4.208,0.375,0.505
+Link's boomerang,Ganondorf,Standing,0.668,3.5,0.194,0.377
+Link's boomerang,Ganondorf,Crouching,1.043,4.006,0.574,0.883
+Link's boomerang,Ganondorf,Dash toward it,0.337,2.191,0.361,0.508
+Link's boomerang,Ganondorf,Dash away,2.666,6.797,0.174,0.215
+Link's boomerang,Ganondorf,Run toward it,0.57,2.433,0.791,0.947
+Link's boomerang,Ganondorf,Run away,2.193,6.319,0.155,0.101
+Link's boomerang,Ice Climbers,average of six,1.102,3.563,0.551,0.659
+Link's boomerang,Ice Climbers,Standing,1.001,3.22,0.563,0.778
+Link's boomerang,Ice Climbers,Crouching,0.192,2.237,0.636,0.854
+Link's boomerang,Ice Climbers,Dash toward it,0.326,1.555,0.581,0.677
+Link's boomerang,Ice Climbers,Dash away,2.374,6.456,0.244,0.35
+Link's boomerang,Ice Climbers,Run toward it,0.668,1.843,1.147,1.222
+Link's boomerang,Ice Climbers,Run away,2.052,6.07,0.136,0.071
+Link's boomerang,Jigglypuff,average of six,0.963,3.21,0.446,0.521
+Link's boomerang,Jigglypuff,Standing,0.594,3.303,0.386,0.574
+Link's boomerang,Jigglypuff,Crouching,0.964,3.083,0.593,0.795
+Link's boomerang,Jigglypuff,Dash toward it,0.127,0.931,0.481,0.427
+Link's boomerang,Jigglypuff,Dash away,2.03,5.535,0.314,0.495
+Link's boomerang,Jigglypuff,Run toward it,0.309,1.265,0.837,0.74
+Link's boomerang,Jigglypuff,Run away,1.756,5.143,0.065,0.093
+Link's boomerang,Kirby,average of six,1.384,4.311,0.447,0.583
+Link's boomerang,Kirby,Standing,1.429,3.693,0.291,0.516
+Link's boomerang,Kirby,Crouching,1.467,3.72,0.512,0.729
+Link's boomerang,Kirby,Dash toward it,0.724,2.171,0.552,0.712
+Link's boomerang,Kirby,Dash away,1.6,6.739,0.181,0.281
+Link's boomerang,Kirby,Run toward it,1.297,2.478,1.084,1.251
+Link's boomerang,Kirby,Run away,1.79,7.068,0.065,0.01
+Link's boomerang,Link,average of six,1.455,4.364,0.437,0.564
+Link's boomerang,Link,Standing,0.922,3.593,0.414,0.601
+Link's boomerang,Link,Crouching,0.82,3.438,0.469,0.744
+Link's boomerang,Link,Dash toward it,0.621,2.312,0.423,0.556
+Link's boomerang,Link,Dash away,3.252,7.607,0.24,0.366
+Link's boomerang,Link,Run toward it,0.857,2.467,0.952,1.055
+Link's boomerang,Link,Run away,2.26,6.77,0.125,0.059
+Link's boomerang,Luigi,average of six,1.384,3.934,0.623,0.695
+Link's boomerang,Luigi,Standing,1.131,3.526,0.505,0.664
+Link's boomerang,Luigi,Crouching,1.033,3.266,0.91,1.194
+Link's boomerang,Luigi,Dash toward it,0.261,1.427,0.702,0.777
+Link's boomerang,Luigi,Dash away,2.418,6.506,0.162,0.185
+Link's boomerang,Luigi,Run toward it,0.686,2.082,1.324,1.257
+Link's boomerang,Luigi,Run away,2.778,6.8,0.135,0.093
+Link's boomerang,Mario,average of six,1.343,3.616,0.677,0.771
+Link's boomerang,Mario,Standing,0.967,3.079,0.648,0.811
+Link's boomerang,Mario,Crouching,1.063,2.995,1.036,1.292
+Link's boomerang,Mario,Dash toward it,0.28,1.28,0.695,0.751
+Link's boomerang,Mario,Dash away,2.534,6.279,0.263,0.397
+Link's boomerang,Mario,Run toward it,0.708,1.887,1.291,1.277
+Link's boomerang,Mario,Run away,2.505,6.175,0.128,0.099
+Link's boomerang,Marth,average of six,1.81,3.743,0.52,0.5
+Link's boomerang,Marth,Standing,1.255,3.627,0.38,0.536
+Link's boomerang,Marth,Crouching,0.993,2.502,0.602,0.815
+Link's boomerang,Marth,Dash toward it,0.149,0.469,0.263,0.133
+Link's boomerang,Marth,Dash away,4.444,7.829,0.39,0.396
+Link's boomerang,Marth,Run toward it,0.267,1.135,1.184,0.903
+Link's boomerang,Marth,Run away,3.751,6.895,0.303,0.22
+Link's boomerang,Mewtwo,average of six,1.017,3.366,0.356,0.469
+Link's boomerang,Mewtwo,Standing,1.124,4.024,0.316,0.498
+Link's boomerang,Mewtwo,Crouching,0.929,3.35,0.261,0.387
+Link's boomerang,Mewtwo,Dash toward it,0.694,1.93,0.335,0.427
+Link's boomerang,Mewtwo,Dash away,1.497,5.281,0.245,0.399
+Link's boomerang,Mewtwo,Run toward it,0.908,2.342,0.933,0.995
+Link's boomerang,Mewtwo,Run away,0.953,3.272,0.046,0.106
+Link's boomerang,Mr. Game & Watch,average of six,0.726,2.383,0.369,0.377
+Link's boomerang,Mr. Game & Watch,Standing,0.056,1.649,0.552,0.59
+Link's boomerang,Mr. Game & Watch,Crouching,0.884,3.33,0.12,0.349
+Link's boomerang,Mr. Game & Watch,Dash toward it,0.018,0.168,0.216,0.012
+Link's boomerang,Mr. Game & Watch,Dash away,2.126,5.004,0.605,0.879
+Link's boomerang,Mr. Game & Watch,Run toward it,0.1,0.502,0.631,0.332
+Link's boomerang,Mr. Game & Watch,Run away,1.173,3.647,0.09,0.101
+Link's boomerang,Ness,average of six,1.897,4.469,0.492,0.628
+Link's boomerang,Ness,Standing,1.482,3.956,0.421,0.641
+Link's boomerang,Ness,Crouching,1.407,3.599,0.473,0.703
+Link's boomerang,Ness,Dash toward it,0.337,1.568,0.403,0.518
+Link's boomerang,Ness,Dash away,4.239,8.163,0.4,0.569
+Link's boomerang,Ness,Run toward it,0.747,1.994,1.036,1.176
+Link's boomerang,Ness,Run away,3.172,7.534,0.219,0.158
+Link's boomerang,Peach,average of six,1.921,4.7,0.495,0.637
+Link's boomerang,Peach,Standing,1.757,4.423,0.353,0.544
+Link's boomerang,Peach,Crouching,1.502,3.821,0.83,1.112
+Link's boomerang,Peach,Dash toward it,0.627,2.159,0.461,0.602
+Link's boomerang,Peach,Dash away,4.115,8.55,0.316,0.451
+Link's boomerang,Peach,Run toward it,0.839,2.259,0.84,0.984
+Link's boomerang,Peach,Run away,2.689,6.986,0.173,0.131
+Link's boomerang,Pichu,average of six,1.434,3.83,0.615,0.741
+Link's boomerang,Pichu,Standing,1.093,3.022,0.617,0.744
+Link's boomerang,Pichu,Crouching,0.686,2.666,0.83,1.084
+Link's boomerang,Pichu,Dash toward it,0.467,1.828,0.509,0.62
+Link's boomerang,Pichu,Dash away,3.36,7.004,0.424,0.6
+Link's boomerang,Pichu,Run toward it,0.802,2.243,1.123,1.224
+Link's boomerang,Pichu,Run away,2.194,6.217,0.187,0.173
+Link's boomerang,Pikachu,average of six,0.57,2.324,0.722,0.733
+Link's boomerang,Pikachu,Standing,0.93,2.891,0.737,0.876
+Link's boomerang,Pikachu,Crouching,0.746,2.125,1.184,1.046
+Link's boomerang,Pikachu,Dash toward it,0.261,1.103,0.815,0.828
+Link's boomerang,Pikachu,Dash away,0.437,2.806,0.212,0.256
+Link's boomerang,Pikachu,Run toward it,0.683,2.029,1.372,1.299
+Link's boomerang,Pikachu,Run away,0.364,2.991,0.008,0.094
+Link's boomerang,Roy,average of six,1.701,3.742,0.544,0.527
+Link's boomerang,Roy,Standing,0.165,2.166,0.428,0.536
+Link's boomerang,Roy,Crouching,0.642,2.232,0.766,0.937
+Link's boomerang,Roy,Dash toward it,0.239,0.604,0.269,0.158
+Link's boomerang,Roy,Dash away,4.482,8.265,0.384,0.428
+Link's boomerang,Roy,Run toward it,0.322,1.285,1.143,0.895
+Link's boomerang,Roy,Run away,4.354,7.902,0.272,0.207
+Link's boomerang,Samus,average of six,1.786,4.391,0.393,0.521
+Link's boomerang,Samus,Standing,1.564,4.003,0.267,0.447
+Link's boomerang,Samus,Crouching,1.748,4.006,0.474,0.715
+Link's boomerang,Samus,Dash toward it,0.981,2.536,0.206,0.323
+Link's boomerang,Samus,Dash away,3.276,7.437,0.496,0.618
+Link's boomerang,Samus,Run toward it,1.548,3.039,0.795,0.915
+Link's boomerang,Samus,Run away,1.598,5.325,0.122,0.11
+Link's boomerang,Sheik,average of six,1.771,5.026,0.34,0.486
+Link's boomerang,Sheik,Standing,1.751,4.793,0.136,0.298
+Link's boomerang,Sheik,Crouching,1.83,4.387,0.361,0.617
+Link's boomerang,Sheik,Dash toward it,0.586,2.027,0.198,0.344
+Link's boomerang,Sheik,Dash away,2.689,7.498,0.368,0.493
+Link's boomerang,Sheik,Run toward it,1.085,2.425,0.775,0.98
+Link's boomerang,Sheik,Run away,2.685,9.023,0.201,0.183
+Link's boomerang,Young Link,average of six,1.478,3.658,0.646,0.743
+Link's boomerang,Young Link,Standing,0.995,2.946,0.649,0.754
+Link's boomerang,Young Link,Crouching,0.686,2.672,0.71,0.853
+Link's boomerang,Young Link,Dash toward it,0.553,1.591,0.591,0.664
+Link's boomerang,Young Link,Dash away,3.368,6.733,0.574,0.775
+Link's boomerang,Young Link,Run toward it,0.925,1.921,1.158,1.177
+Link's boomerang,Young Link,Run away,2.339,6.087,0.196,0.237
+Link's boomerang,Zelda,average of six,2.154,5.063,0.415,0.568
+Link's boomerang,Zelda,Standing,1.978,4.805,0.264,0.483
+Link's boomerang,Zelda,Crouching,1.817,4.248,0.748,1.052
+Link's boomerang,Zelda,Dash toward it,0.857,2.748,0.42,0.574
+Link's boomerang,Zelda,Dash away,4.02,8.381,0.215,0.327
+Link's boomerang,Zelda,Run toward it,1.146,2.948,0.705,0.867
+Link's boomerang,Zelda,Run away,3.107,7.245,0.139,0.105
+Samus's Charge Shot,average of 25,average of six,1.993,4.494,0.593,0.701
+Samus's Charge Shot,average of 25,Standing,1.151,3.156,0.546,0.703
+Samus's Charge Shot,average of 25,Crouching,1.056,2.848,0.796,0.982
+Samus's Charge Shot,average of 25,Dash toward it,0.429,1.359,0.625,0.651
+Samus's Charge Shot,average of 25,Dash away,4.784,9.145,0.41,0.651
+Samus's Charge Shot,average of 25,Run toward it,0.772,1.847,1.156,1.152
+Samus's Charge Shot,average of 25,Run away,3.766,8.605,0.023,0.065
+Samus's Charge Shot,Bowser,average of six,0.904,4.196,0.382,0.242
+Samus's Charge Shot,Bowser,Standing,0.225,1.982,0.304,0.376
+Samus's Charge Shot,Bowser,Crouching,0.0,1.582,0.434,0.281
+Samus's Charge Shot,Bowser,Dash toward it,0.093,0.931,0.577,0.212
+Samus's Charge Shot,Bowser,Dash away,2.678,10.089,0.013,0.007
+Samus's Charge Shot,Bowser,Run toward it,0.017,1.113,0.957,0.576
+Samus's Charge Shot,Bowser,Run away,2.409,9.48,0.005,0.0
+Samus's Charge Shot,Captain Falcon,average of six,1.425,3.952,0.562,0.739
+Samus's Charge Shot,Captain Falcon,Standing,1.39,3.482,0.429,0.647
+Samus's Charge Shot,Captain Falcon,Crouching,1.157,3.659,0.882,1.198
+Samus's Charge Shot,Captain Falcon,Dash toward it,0.35,1.33,0.568,0.668
+Samus's Charge Shot,Captain Falcon,Dash away,2.819,6.158,0.255,0.596
+Samus's Charge Shot,Captain Falcon,Run toward it,0.943,1.836,1.219,1.322
+Samus's Charge Shot,Captain Falcon,Run away,1.89,7.248,0.02,0.004
+Samus's Charge Shot,Donkey Kong,average of six,1.628,3.252,0.457,0.224
+Samus's Charge Shot,Donkey Kong,Standing,0.0,0.485,0.558,0.241
+Samus's Charge Shot,Donkey Kong,Crouching,0.0,1.081,0.513,0.102
+Samus's Charge Shot,Donkey Kong,Dash toward it,0.008,0.392,0.254,0.059
+Samus's Charge Shot,Donkey Kong,Dash away,5.454,8.954,0.158,0.376
+Samus's Charge Shot,Donkey Kong,Run toward it,0.023,0.523,1.234,0.556
+Samus's Charge Shot,Donkey Kong,Run away,4.283,8.074,0.025,0.014
+Samus's Charge Shot,Dr. Mario,average of six,1.012,4.267,0.753,0.823
+Samus's Charge Shot,Dr. Mario,Standing,0.787,2.606,0.709,0.827
+Samus's Charge Shot,Dr. Mario,Crouching,0.946,2.415,1.212,1.427
+Samus's Charge Shot,Dr. Mario,Dash toward it,0.162,1.064,0.835,0.781
+Samus's Charge Shot,Dr. Mario,Dash away,1.931,8.597,0.39,0.63
+Samus's Charge Shot,Dr. Mario,Run toward it,0.413,1.78,1.369,1.272
+Samus's Charge Shot,Dr. Mario,Run away,1.834,9.137,0.002,0.0
+Samus's Charge Shot,Falco,average of six,2.205,4.524,0.669,0.831
+Samus's Charge Shot,Falco,Standing,1.183,3.24,0.702,0.984
+Samus's Charge Shot,Falco,Crouching,0.315,1.887,0.785,0.987
+Samus's Charge Shot,Falco,Dash toward it,0.254,1.262,0.968,1.108
+Samus's Charge Shot,Falco,Dash away,5.382,8.496,0.088,0.269
+Samus's Charge Shot,Falco,Run toward it,0.737,2.224,1.472,1.636
+Samus's Charge Shot,Falco,Run away,5.357,10.034,0.0,0.0
+Samus's Charge Shot,Fox,average of six,1.753,4.561,0.649,0.809
+Samus's Charge Shot,Fox,Standing,1.105,3.225,0.778,1.049
+Samus's Charge Shot,Fox,Crouching,0.549,2.56,0.703,0.898
+Samus's Charge Shot,Fox,Dash toward it,0.519,1.563,0.838,0.984
+Samus's Charge Shot,Fox,Dash away,4.058,7.921,0.096,0.306
+Samus's Charge Shot,Fox,Run toward it,1.109,2.115,1.448,1.607
+Samus's Charge Shot,Fox,Run away,3.175,9.984,0.028,0.011
+Samus's Charge Shot,Ganondorf,average of six,2.988,5.366,0.459,0.655
+Samus's Charge Shot,Ganondorf,Standing,1.161,3.409,0.362,0.564
+Samus's Charge Shot,Ganondorf,Crouching,1.206,4.048,0.733,1.094
+Samus's Charge Shot,Ganondorf,Dash toward it,0.582,1.906,0.536,0.734
+Samus's Charge Shot,Ganondorf,Dash away,7.289,10.699,0.15,0.383
+Samus's Charge Shot,Ganondorf,Run toward it,0.8,2.05,0.959,1.144
+Samus's Charge Shot,Ganondorf,Run away,6.887,10.082,0.016,0.011
+Samus's Charge Shot,Ice Climbers,average of six,1.906,4.647,0.647,0.764
+Samus's Charge Shot,Ice Climbers,Standing,0.909,2.84,0.713,0.911
+Samus's Charge Shot,Ice Climbers,Crouching,0.267,1.912,0.87,1.047
+Samus's Charge Shot,Ice Climbers,Dash toward it,0.353,1.332,0.757,0.84
+Samus's Charge Shot,Ice Climbers,Dash away,5.316,10.907,0.295,0.483
+Samus's Charge Shot,Ice Climbers,Run toward it,0.526,1.639,1.233,1.261
+Samus's Charge Shot,Ice Climbers,Run away,4.065,9.251,0.011,0.046
+Samus's Charge Shot,Jigglypuff,average of six,0.666,3.352,0.501,0.529
+Samus's Charge Shot,Jigglypuff,Standing,0.6,3.294,0.53,0.684
+Samus's Charge Shot,Jigglypuff,Crouching,1.258,2.957,0.784,0.953
+Samus's Charge Shot,Jigglypuff,Dash toward it,0.037,0.519,0.486,0.324
+Samus's Charge Shot,Jigglypuff,Dash away,1.086,6.827,0.337,0.478
+Samus's Charge Shot,Jigglypuff,Run toward it,0.151,0.854,0.799,0.564
+Samus's Charge Shot,Jigglypuff,Run away,0.861,5.66,0.072,0.173
+Samus's Charge Shot,Kirby,average of six,2.482,5.352,0.54,0.688
+Samus's Charge Shot,Kirby,Standing,2.119,5.015,0.448,0.592
+Samus's Charge Shot,Kirby,Crouching,1.863,3.974,0.7,0.894
+Samus's Charge Shot,Kirby,Dash toward it,0.883,2.079,0.622,0.769
+Samus's Charge Shot,Kirby,Dash away,7.235,11.778,0.349,0.599
+Samus's Charge Shot,Kirby,Run toward it,1.424,2.693,1.108,1.249
+Samus's Charge Shot,Kirby,Run away,1.372,6.573,0.015,0.028
+Samus's Charge Shot,Link,average of six,2.545,5.225,0.547,0.739
+Samus's Charge Shot,Link,Standing,1.249,3.331,0.562,0.838
+Samus's Charge Shot,Link,Crouching,0.79,3.134,0.625,0.878
+Samus's Charge Shot,Link,Dash toward it,0.662,1.885,0.659,0.844
+Samus's Charge Shot,Link,Dash away,5.417,10.518,0.315,0.545
+Samus's Charge Shot,Link,Run toward it,1.041,2.152,1.101,1.288
+Samus's Charge Shot,Link,Run away,6.113,10.327,0.019,0.042
+Samus's Charge Shot,Luigi,average of six,2.675,5.005,0.691,0.804
+Samus's Charge Shot,Luigi,Standing,1.105,3.152,0.599,0.847
+Samus's Charge Shot,Luigi,Crouching,1.096,2.657,1.129,1.382
+Samus's Charge Shot,Luigi,Dash toward it,0.175,1.211,0.845,0.881
+Samus's Charge Shot,Luigi,Dash away,7.279,11.283,0.122,0.3
+Samus's Charge Shot,Luigi,Run toward it,0.491,1.768,1.436,1.4
+Samus's Charge Shot,Luigi,Run away,5.905,9.96,0.016,0.014
+Samus's Charge Shot,Mario,average of six,1.074,4.387,0.757,0.839
+Samus's Charge Shot,Mario,Standing,0.854,2.63,0.728,0.85
+Samus's Charge Shot,Mario,Crouching,1.014,2.483,1.212,1.427
+Samus's Charge Shot,Mario,Dash toward it,0.179,1.099,0.836,0.81
+Samus's Charge Shot,Mario,Dash away,1.969,8.68,0.39,0.63
+Samus's Charge Shot,Mario,Run toward it,0.437,1.863,1.373,1.318
+Samus's Charge Shot,Mario,Run away,1.99,9.567,0.003,0.0
+Samus's Charge Shot,Marth,average of six,2.619,4.422,0.64,0.712
+Samus's Charge Shot,Marth,Standing,1.956,3.875,0.543,0.81
+Samus's Charge Shot,Marth,Crouching,1.32,2.632,0.929,1.201
+Samus's Charge Shot,Marth,Dash toward it,0.151,0.561,0.542,0.257
+Samus's Charge Shot,Marth,Dash away,5.406,8.244,0.537,0.854
+Samus's Charge Shot,Marth,Run toward it,0.9,1.953,1.262,1.132
+Samus's Charge Shot,Marth,Run away,5.982,9.27,0.029,0.016
+Samus's Charge Shot,Mewtwo,average of six,1.672,4.621,0.464,0.597
+Samus's Charge Shot,Mewtwo,Standing,1.18,3.697,0.454,0.727
+Samus's Charge Shot,Mewtwo,Crouching,0.541,2.558,0.387,0.523
+Samus's Charge Shot,Mewtwo,Dash toward it,0.401,1.529,0.527,0.682
+Samus's Charge Shot,Mewtwo,Dash away,4.635,10.116,0.304,0.46
+Samus's Charge Shot,Mewtwo,Run toward it,0.454,1.672,1.106,1.174
+Samus's Charge Shot,Mewtwo,Run away,2.821,8.157,0.006,0.013
+Samus's Charge Shot,Mr. Game & Watch,average of six,0.887,2.305,0.519,0.56
+Samus's Charge Shot,Mr. Game & Watch,Standing,0.162,1.904,0.588,0.59
+Samus's Charge Shot,Mr. Game & Watch,Crouching,1.307,3.246,0.406,0.693
+Samus's Charge Shot,Mr. Game & Watch,Dash toward it,0.0,0.042,0.294,0.009
+Samus's Charge Shot,Mr. Game & Watch,Dash away,2.967,5.594,1.209,1.641
+Samus's Charge Shot,Mr. Game & Watch,Run toward it,0.029,0.393,0.604,0.233
+Samus's Charge Shot,Mr. Game & Watch,Run away,0.855,2.653,0.011,0.193
+Samus's Charge Shot,Ness,average of six,2.616,5.144,0.563,0.717
+Samus's Charge Shot,Ness,Standing,0.868,3.224,0.474,0.611
+Samus's Charge Shot,Ness,Crouching,1.381,2.833,0.738,1.001
+Samus's Charge Shot,Ness,Dash toward it,0.18,1.362,0.62,0.723
+Samus's Charge Shot,Ness,Dash away,8.698,12.402,0.368,0.623
+Samus's Charge Shot,Ness,Run toward it,0.55,1.689,1.153,1.276
+Samus's Charge Shot,Ness,Run away,4.019,9.355,0.026,0.069
+Samus's Charge Shot,Peach,average of six,3.604,5.832,0.555,0.766
+Samus's Charge Shot,Peach,Standing,2.299,4.265,0.499,0.732
+Samus's Charge Shot,Peach,Crouching,1.179,3.6,0.83,1.097
+Samus's Charge Shot,Peach,Dash toward it,0.703,1.897,0.616,0.793
+Samus's Charge Shot,Peach,Dash away,9.051,12.366,0.349,0.582
+Samus's Charge Shot,Peach,Run toward it,1.06,2.13,1.005,1.182
+Samus's Charge Shot,Peach,Run away,7.331,10.734,0.03,0.209
+Samus's Charge Shot,Pichu,average of six,1.793,3.961,0.799,0.986
+Samus's Charge Shot,Pichu,Standing,0.474,2.149,0.554,0.62
+Samus's Charge Shot,Pichu,Crouching,0.868,2.208,1.061,1.296
+Samus's Charge Shot,Pichu,Dash toward it,0.597,1.477,0.755,0.888
+Samus's Charge Shot,Pichu,Dash away,4.314,8.039,1.093,1.544
+Samus's Charge Shot,Pichu,Run toward it,1.055,1.937,1.293,1.431
+Samus's Charge Shot,Pichu,Run away,3.452,7.953,0.036,0.138
+Samus's Charge Shot,Pikachu,average of six,1.834,3.731,0.736,0.717
+Samus's Charge Shot,Pikachu,Standing,0.683,2.608,0.63,0.659
+Samus's Charge Shot,Pikachu,Crouching,1.619,3.035,1.231,1.163
+Samus's Charge Shot,Pikachu,Dash toward it,0.739,1.755,0.826,0.904
+Samus's Charge Shot,Pikachu,Dash away,3.168,6.104,0.23,0.047
+Samus's Charge Shot,Pikachu,Run toward it,1.284,2.643,1.461,1.497
+Samus's Charge Shot,Pikachu,Run away,3.511,6.24,0.039,0.035
+Samus's Charge Shot,Roy,average of six,2.179,3.75,0.715,0.79
+Samus's Charge Shot,Roy,Standing,0.425,2.238,0.584,0.781
+Samus's Charge Shot,Roy,Crouching,1.377,2.493,1.0,1.244
+Samus's Charge Shot,Roy,Dash toward it,0.252,0.677,0.579,0.337
+Samus's Charge Shot,Roy,Dash away,6.792,9.327,0.866,1.278
+Samus's Charge Shot,Roy,Run toward it,0.349,1.254,1.233,1.041
+Samus's Charge Shot,Roy,Run away,3.882,6.509,0.027,0.063
+Samus's Charge Shot,Samus,average of six,3.028,5.212,0.512,0.743
+Samus's Charge Shot,Samus,Standing,2.063,4.112,0.417,0.623
+Samus's Charge Shot,Samus,Crouching,2.29,4.177,0.593,0.899
+Samus's Charge Shot,Samus,Dash toward it,1.193,2.333,0.352,0.508
+Samus's Charge Shot,Samus,Dash away,5.293,9.13,0.724,1.082
+Samus's Charge Shot,Samus,Run toward it,1.905,2.998,0.966,1.157
+Samus's Charge Shot,Samus,Run away,5.421,8.524,0.023,0.192
+Samus's Charge Shot,Sheik,average of six,2.108,5.199,0.472,0.68
+Samus's Charge Shot,Sheik,Standing,2.323,4.739,0.296,0.459
+Samus's Charge Shot,Sheik,Crouching,1.761,3.64,0.604,0.861
+Samus's Charge Shot,Sheik,Dash toward it,0.579,1.748,0.355,0.545
+Samus's Charge Shot,Sheik,Dash away,2.985,7.455,0.592,1.055
+Samus's Charge Shot,Sheik,Run toward it,1.207,2.234,0.939,1.143
+Samus's Charge Shot,Sheik,Run away,3.795,11.382,0.048,0.015
+Samus's Charge Shot,Young Link,average of six,1.027,4.23,0.737,0.854
+Samus's Charge Shot,Young Link,Standing,1.061,2.645,0.752,0.903
+Samus's Charge Shot,Young Link,Crouching,0.572,2.238,0.788,0.932
+Samus's Charge Shot,Young Link,Dash toward it,0.363,1.394,0.808,0.83
+Samus's Charge Shot,Young Link,Dash away,1.857,8.072,0.754,1.035
+Samus's Charge Shot,Young Link,Run toward it,0.685,1.705,1.3,1.267
+Samus's Charge Shot,Young Link,Run away,1.622,9.326,0.019,0.159
+Samus's Charge Shot,Zelda,average of six,3.192,5.846,0.491,0.708
+Samus's Charge Shot,Zelda,Standing,2.596,4.753,0.424,0.642
+Samus's Charge Shot,Zelda,Crouching,1.716,4.194,0.762,1.078
+Samus's Charge Shot,Zelda,Dash toward it,1.296,2.64,0.58,0.791
+Samus's Charge Shot,Zelda,Dash away,6.521,10.874,0.268,0.46
+Samus's Charge Shot,Zelda,Run toward it,1.715,2.961,0.871,1.083
+Samus's Charge Shot,Zelda,Run away,5.307,9.654,0.043,0.194
+Falco's laser,average of 25,average of six,1.369,2.76,1.075,1.049
+Falco's laser,average of 25,Standing,1.115,2.127,1.166,1.149
+Falco's laser,average of 25,Crouching,1.401,2.931,1.073,0.98
+Falco's laser,average of 25,Dash toward it,0.905,1.91,1.052,0.968
+Falco's laser,average of 25,Dash away,2.121,3.935,1.175,1.226
+Falco's laser,average of 25,Run toward it,1.004,2.073,1.321,1.226
+Falco's laser,average of 25,Run away,1.666,3.581,0.662,0.743
+Falco's laser,Bowser,average of six,0.492,2.327,0.841,0.726
+Falco's laser,Bowser,Standing,0.281,1.593,1.172,1.024
+Falco's laser,Bowser,Crouching,0.016,1.881,1.02,0.656
+Falco's laser,Bowser,Dash toward it,0.139,1.229,1.11,0.755
+Falco's laser,Bowser,Dash away,1.16,3.517,0.356,0.519
+Falco's laser,Bowser,Run toward it,0.136,1.668,1.315,1.115
+Falco's laser,Bowser,Run away,1.217,4.074,0.072,0.288
+Falco's laser,Captain Falcon,average of six,1.618,3.4,1.198,1.257
+Falco's laser,Captain Falcon,Standing,1.451,2.833,1.251,1.322
+Falco's laser,Captain Falcon,Crouching,1.041,2.604,1.28,1.249
+Falco's laser,Captain Falcon,Dash toward it,1.074,2.103,1.097,1.112
+Falco's laser,Captain Falcon,Dash away,2.7,5.29,1.563,1.691
+Falco's laser,Captain Falcon,Run toward it,1.364,2.47,1.495,1.487
+Falco's laser,Captain Falcon,Run away,2.082,5.101,0.501,0.683
+Falco's laser,Donkey Kong,average of six,1.164,2.816,1.01,0.8
+Falco's laser,Donkey Kong,Standing,0.19,1.417,1.249,0.848
+Falco's laser,Donkey Kong,Crouching,0.912,3.012,1.131,0.727
+Falco's laser,Donkey Kong,Dash toward it,0.638,1.65,0.884,0.597
+Falco's laser,Donkey Kong,Dash away,2.997,5.069,1.123,1.306
+Falco's laser,Donkey Kong,Run toward it,0.217,1.448,1.583,1.144
+Falco's laser,Donkey Kong,Run away,2.027,4.301,0.092,0.176
+Falco's laser,Dr. Mario,average of six,0.984,2.157,1.044,1.011
+Falco's laser,Dr. Mario,Standing,0.945,1.607,1.111,1.087
+Falco's laser,Dr. Mario,Crouching,0.755,2.475,1.003,0.92
+Falco's laser,Dr. Mario,Dash toward it,0.61,1.433,1.096,1.016
+Falco's laser,Dr. Mario,Dash away,1.598,3.045,1.115,1.142
+Falco's laser,Dr. Mario,Run toward it,0.743,1.644,1.277,1.18
+Falco's laser,Dr. Mario,Run away,1.251,2.739,0.659,0.723
+Falco's laser,Falco,average of six,1.213,2.619,1.16,1.164
+Falco's laser,Falco,Standing,1.336,2.199,1.345,1.353
+Falco's laser,Falco,Crouching,0.59,1.918,1.092,1.021
+Falco's laser,Falco,Dash toward it,0.835,1.976,1.334,1.305
+Falco's laser,Falco,Dash away,2.046,3.873,1.092,1.153
+Falco's laser,Falco,Run toward it,0.939,2.12,1.529,1.472
+Falco's laser,Falco,Run away,1.528,3.627,0.567,0.682
+Falco's laser,Fox,average of six,1.273,2.937,1.083,1.09
+Falco's laser,Fox,Standing,1.3,2.279,1.298,1.287
+Falco's laser,Fox,Crouching,0.675,2.18,1.029,0.953
+Falco's laser,Fox,Dash toward it,0.86,1.938,1.155,1.138
+Falco's laser,Fox,Dash away,2.22,4.519,1.199,1.287
+Falco's laser,Fox,Run toward it,1.054,2.245,1.432,1.334
+Falco's laser,Fox,Run away,1.528,4.461,0.383,0.541
+Falco's laser,Ganondorf,average of six,1.491,2.709,1.176,1.287
+Falco's laser,Ganondorf,Standing,1.371,2.288,1.218,1.354
+Falco's laser,Ganondorf,Crouching,1.211,2.683,1.341,1.37
+Falco's laser,Ganondorf,Dash toward it,1.238,2.079,1.17,1.27
+Falco's laser,Ganondorf,Dash away,2.146,3.568,1.172,1.332
+Falco's laser,Ganondorf,Run toward it,1.331,2.312,1.408,1.51
+Falco's laser,Ganondorf,Run away,1.649,3.323,0.744,0.885
+Falco's laser,Ice Climbers,average of six,0.937,2.009,1.02,0.996
+Falco's laser,Ice Climbers,Standing,0.945,1.764,1.073,1.058
+Falco's laser,Ice Climbers,Crouching,0.432,1.715,0.896,0.81
+Falco's laser,Ice Climbers,Dash toward it,0.765,1.586,1.087,1.028
+Falco's laser,Ice Climbers,Dash away,1.445,2.884,1.079,1.107
+Falco's laser,Ice Climbers,Run toward it,0.843,1.63,1.253,1.175
+Falco's laser,Ice Climbers,Run away,1.191,2.473,0.733,0.795
+Falco's laser,Jigglypuff,average of six,0.89,1.962,0.867,0.794
+Falco's laser,Jigglypuff,Standing,0.677,1.758,0.907,0.852
+Falco's laser,Jigglypuff,Crouching,1.98,3.739,0.743,0.691
+Falco's laser,Jigglypuff,Dash toward it,0.35,0.986,0.859,0.708
+Falco's laser,Jigglypuff,Dash away,0.99,2.265,0.954,0.923
+Falco's laser,Jigglypuff,Run toward it,0.478,1.188,1.018,0.871
+Falco's laser,Jigglypuff,Run away,0.864,1.835,0.723,0.719
+Falco's laser,Kirby,average of six,1.252,3.063,0.866,0.85
+Falco's laser,Kirby,Standing,1.11,2.841,0.906,0.892
+Falco's laser,Kirby,Crouching,2.451,4.35,0.756,0.682
+Falco's laser,Kirby,Dash toward it,0.791,2.115,0.907,0.89
+Falco's laser,Kirby,Dash away,1.262,3.583,0.946,0.974
+Falco's laser,Kirby,Run toward it,0.968,2.313,1.097,1.031
+Falco's laser,Kirby,Run away,0.931,3.176,0.586,0.633
+Falco's laser,Link,average of six,1.359,2.613,1.184,1.21
+Falco's laser,Link,Standing,1.291,2.272,1.324,1.338
+Falco's laser,Link,Crouching,0.796,1.792,1.088,1.06
+Falco's laser,Link,Dash toward it,1.059,2.135,1.187,1.19
+Falco's laser,Link,Dash away,2.005,3.641,1.225,1.3
+Falco's laser,Link,Run toward it,1.283,2.334,1.455,1.439
+Falco's laser,Link,Run away,1.72,3.507,0.826,0.936
+Falco's laser,Luigi,average of six,1.194,2.487,1.096,1.07
+Falco's laser,Luigi,Standing,1.134,1.93,1.196,1.152
+Falco's laser,Luigi,Crouching,1.19,2.915,1.104,1.015
+Falco's laser,Luigi,Dash toward it,0.73,1.665,1.238,1.175
+Falco's laser,Luigi,Dash away,1.743,3.304,1.015,1.085
+Falco's laser,Luigi,Run toward it,0.909,1.933,1.461,1.34
+Falco's laser,Luigi,Run away,1.46,3.176,0.562,0.653
+Falco's laser,Mario,average of six,1.019,2.225,1.045,1.015
+Falco's laser,Mario,Standing,0.991,1.648,1.117,1.098
+Falco's laser,Mario,Crouching,0.776,2.498,1.003,0.92
+Falco's laser,Mario,Dash toward it,0.629,1.551,1.096,1.022
+Falco's laser,Mario,Dash away,1.639,3.154,1.115,1.142
+Falco's laser,Mario,Run toward it,0.764,1.677,1.277,1.188
+Falco's laser,Mario,Run away,1.315,2.825,0.659,0.723
+Falco's laser,Marth,average of six,3.2,4.755,1.215,1.209
+Falco's laser,Marth,Standing,1.529,2.522,1.317,1.348
+Falco's laser,Marth,Crouching,3.797,5.343,1.282,1.306
+Falco's laser,Marth,Dash toward it,2.163,3.317,1.027,0.798
+Falco's laser,Marth,Dash away,5.237,7.258,1.437,1.534
+Falco's laser,Marth,Run toward it,1.881,3.179,1.51,1.4
+Falco's laser,Marth,Run away,4.592,6.91,0.714,0.869
+Falco's laser,Mewtwo,average of six,1.026,2.196,1.101,1.076
+Falco's laser,Mewtwo,Standing,1.283,2.191,1.226,1.235
+Falco's laser,Mewtwo,Crouching,0.917,1.948,1.069,1.007
+Falco's laser,Mewtwo,Dash toward it,0.773,1.532,1.083,1.011
+Falco's laser,Mewtwo,Dash away,1.779,3.411,1.241,1.331
+Falco's laser,Mewtwo,Run toward it,0.82,1.8,1.366,1.24
+Falco's laser,Mewtwo,Run away,0.584,2.295,0.62,0.629
+Falco's laser,Mr. Game & Watch,average of six,0.552,1.362,1.011,0.742
+Falco's laser,Mr. Game & Watch,Standing,0.604,1.519,1.057,0.97
+Falco's laser,Mr. Game & Watch,Crouching,0.446,1.064,1.417,0.878
+Falco's laser,Mr. Game & Watch,Dash toward it,0.001,0.745,0.712,0.253
+Falco's laser,Mr. Game & Watch,Dash away,1.251,2.405,1.16,1.061
+Falco's laser,Mr. Game & Watch,Run toward it,0.177,0.79,0.948,0.554
+Falco's laser,Mr. Game & Watch,Run away,0.834,1.649,0.769,0.738
+Falco's laser,Ness,average of six,1.244,2.648,0.973,0.962
+Falco's laser,Ness,Standing,1.004,1.918,1.029,1.017
+Falco's laser,Ness,Crouching,2.423,4.195,0.929,0.897
+Falco's laser,Ness,Dash toward it,0.554,1.685,0.98,0.93
+Falco's laser,Ness,Dash away,1.641,3.471,1.074,1.097
+Falco's laser,Ness,Run toward it,0.647,1.68,1.146,1.089
+Falco's laser,Ness,Run away,1.197,2.939,0.677,0.744
+Falco's laser,Peach,average of six,1.516,2.926,1.202,1.225
+Falco's laser,Peach,Standing,1.701,2.809,1.308,1.349
+Falco's laser,Peach,Crouching,0.883,2.525,1.089,1.047
+Falco's laser,Peach,Dash toward it,1.086,2.19,1.187,1.188
+Falco's laser,Peach,Dash away,2.304,4.041,1.271,1.337
+Falco's laser,Peach,Run toward it,1.268,2.34,1.385,1.366
+Falco's laser,Peach,Run away,1.851,3.654,0.97,1.061
+Falco's laser,Pichu,average of six,0.901,2.423,0.918,0.839
+Falco's laser,Pichu,Standing,0.569,1.33,0.923,0.834
+Falco's laser,Pichu,Crouching,0.918,2.66,0.878,0.779
+Falco's laser,Pichu,Dash toward it,0.559,1.631,0.823,0.738
+Falco's laser,Pichu,Dash away,1.419,3.434,1.155,1.076
+Falco's laser,Pichu,Run toward it,0.725,1.943,1.037,0.909
+Falco's laser,Pichu,Run away,1.216,3.543,0.694,0.699
+Falco's laser,Pikachu,average of six,0.913,2.44,0.89,0.761
+Falco's laser,Pikachu,Standing,0.816,1.724,0.996,0.909
+Falco's laser,Pikachu,Crouching,1.437,2.99,0.894,0.782
+Falco's laser,Pikachu,Dash toward it,0.819,1.942,0.953,0.869
+Falco's laser,Pikachu,Dash away,1.035,3.381,0.911,0.695
+Falco's laser,Pikachu,Run toward it,0.915,2.085,1.169,1.035
+Falco's laser,Pikachu,Run away,0.456,2.522,0.416,0.276
+Falco's laser,Roy,average of six,3.062,4.626,1.204,1.179
+Falco's laser,Roy,Standing,1.052,2.174,1.288,1.288
+Falco's laser,Roy,Crouching,3.918,5.48,1.251,1.262
+Falco's laser,Roy,Dash toward it,2.111,3.331,1.016,0.809
+Falco's laser,Roy,Dash away,4.883,6.825,1.396,1.47
+Falco's laser,Roy,Run toward it,1.947,3.308,1.443,1.294
+Falco's laser,Roy,Run away,4.462,6.639,0.83,0.95
+Falco's laser,Samus,average of six,2.101,3.386,1.277,1.363
+Falco's laser,Samus,Standing,1.729,3.008,1.246,1.353
+Falco's laser,Samus,Crouching,3.335,4.647,1.324,1.41
+Falco's laser,Samus,Dash toward it,1.642,2.702,1.011,1.071
+Falco's laser,Samus,Dash away,2.753,4.736,1.647,1.747
+Falco's laser,Samus,Run toward it,1.645,2.548,1.407,1.499
+Falco's laser,Samus,Run away,1.499,2.674,1.026,1.1
+Falco's laser,Sheik,average of six,1.977,3.844,1.156,1.212
+Falco's laser,Sheik,Standing,1.603,2.821,1.13,1.227
+Falco's laser,Sheik,Crouching,2.359,4.43,1.094,1.086
+Falco's laser,Sheik,Dash toward it,1.114,2.39,0.997,1.024
+Falco's laser,Sheik,Dash away,2.576,4.679,1.545,1.637
+Falco's laser,Sheik,Run toward it,1.475,2.907,1.329,1.301
+Falco's laser,Sheik,Run away,2.737,5.835,0.841,1.0
+Falco's laser,Young Link,average of six,1.082,1.957,1.139,1.09
+Falco's laser,Young Link,Standing,1.099,1.734,1.202,1.158
+Falco's laser,Young Link,Crouching,0.544,1.208,0.957,0.85
+Falco's laser,Young Link,Dash toward it,0.738,1.464,1.067,0.995
+Falco's laser,Young Link,Dash away,1.71,2.972,1.368,1.36
+Falco's laser,Young Link,Run toward it,0.985,1.687,1.317,1.215
+Falco's laser,Young Link,Run away,1.414,2.675,0.922,0.965
+Falco's laser,Zelda,average of six,1.757,3.101,1.197,1.285
+Falco's laser,Zelda,Standing,1.862,2.997,1.256,1.375
+Falco's laser,Zelda,Crouching,1.213,3.029,1.151,1.114
+Falco's laser,Zelda,Dash toward it,1.355,2.379,1.218,1.304
+Falco's laser,Zelda,Dash away,2.475,4.046,1.212,1.342
+Falco's laser,Zelda,Run toward it,1.581,2.571,1.372,1.459
+Falco's laser,Zelda,Run away,2.055,3.586,0.975,1.114
+Fox's laser,average of 25,average of six,1.035,2.034,1.102,1.007
+Fox's laser,average of 25,Standing,0.934,1.764,1.166,1.065
+Fox's laser,average of 25,Crouching,0.969,1.91,1.033,0.926
+Fox's laser,average of 25,Dash toward it,0.817,1.72,1.062,0.943
+Fox's laser,average of 25,Dash away,1.438,2.69,1.201,1.135
+Fox's laser,average of 25,Run toward it,0.872,1.751,1.246,1.109
+Fox's laser,average of 25,Run away,1.18,2.372,0.904,0.864
+Fox's laser,Bowser,average of six,0.58,2.034,1.104,0.941
+Fox's laser,Bowser,Standing,0.564,1.662,1.31,1.131
+Fox's laser,Bowser,Crouching,0.063,1.514,1.09,0.745
+Fox's laser,Bowser,Dash toward it,0.351,1.648,1.275,1.007
+Fox's laser,Bowser,Dash away,1.11,2.737,0.844,0.868
+Fox's laser,Bowser,Run toward it,0.252,1.71,1.423,1.138
+Fox's laser,Bowser,Run away,1.142,2.93,0.681,0.757
+Fox's laser,Captain Falcon,average of six,1.117,2.446,1.253,1.169
+Fox's laser,Captain Falcon,Standing,1.075,2.348,1.299,1.197
+Fox's laser,Captain Falcon,Crouching,0.925,1.867,1.199,1.132
+Fox's laser,Captain Falcon,Dash toward it,0.866,2.001,1.141,1.053
+Fox's laser,Captain Falcon,Dash away,1.576,3.401,1.511,1.41
+Fox's laser,Captain Falcon,Run toward it,1.001,2.111,1.419,1.311
+Fox's laser,Captain Falcon,Run away,1.258,2.947,0.952,0.913
+Fox's laser,Donkey Kong,average of six,0.891,2.354,1.176,0.966
+Fox's laser,Donkey Kong,Standing,0.423,1.548,1.3,0.993
+Fox's laser,Donkey Kong,Crouching,0.496,2.058,1.184,0.859
+Fox's laser,Donkey Kong,Dash toward it,0.581,1.872,1.096,0.797
+Fox's laser,Donkey Kong,Dash away,2.03,3.828,1.332,1.329
+Fox's laser,Donkey Kong,Run toward it,0.358,1.699,1.626,1.23
+Fox's laser,Donkey Kong,Run away,1.461,3.12,0.517,0.59
+Fox's laser,Dr. Mario,average of six,0.932,1.693,1.02,0.947
+Fox's laser,Dr. Mario,Standing,0.882,1.369,1.057,0.978
+Fox's laser,Dr. Mario,Crouching,0.77,1.572,0.942,0.854
+Fox's laser,Dr. Mario,Dash toward it,0.797,1.552,1.04,0.947
+Fox's laser,Dr. Mario,Dash away,1.272,2.308,1.105,1.057
+Fox's laser,Dr. Mario,Run toward it,0.817,1.443,1.142,1.039
+Fox's laser,Dr. Mario,Run away,1.056,1.916,0.831,0.806
+Fox's laser,Falco,average of six,0.971,1.958,1.162,1.092
+Fox's laser,Falco,Standing,1.035,1.772,1.284,1.208
+Fox's laser,Falco,Crouching,0.665,1.452,1.036,0.949
+Fox's laser,Falco,Dash toward it,0.715,1.767,1.262,1.176
+Fox's laser,Falco,Dash away,1.405,2.754,1.178,1.116
+Fox's laser,Falco,Run toward it,0.875,1.712,1.357,1.264
+Fox's laser,Falco,Run away,1.133,2.288,0.853,0.837
+Fox's laser,Fox,average of six,1.024,2.003,1.1,1.045
+Fox's laser,Fox,Standing,1.063,1.764,1.224,1.154
+Fox's laser,Fox,Crouching,0.74,1.586,0.986,0.916
+Fox's laser,Fox,Dash toward it,0.777,1.645,1.113,1.045
+Fox's laser,Fox,Dash away,1.516,2.894,1.227,1.188
+Fox's laser,Fox,Run toward it,0.941,1.714,1.265,1.176
+Fox's laser,Fox,Run away,1.104,2.415,0.784,0.793
+Fox's laser,Ganondorf,average of six,1.127,2.472,1.317,1.239
+Fox's laser,Ganondorf,Standing,1.077,2.269,1.377,1.28
+Fox's laser,Ganondorf,Crouching,1.038,2.001,1.29,1.226
+Fox's laser,Ganondorf,Dash toward it,0.995,2.335,1.304,1.233
+Fox's laser,Ganondorf,Dash away,1.423,3.057,1.359,1.283
+Fox's laser,Ganondorf,Run toward it,1.033,2.356,1.485,1.389
+Fox's laser,Ganondorf,Run away,1.199,2.811,1.086,1.026
+Fox's laser,Ice Climbers,average of six,0.826,1.517,1.009,0.939
+Fox's laser,Ice Climbers,Standing,0.878,1.424,1.029,0.957
+Fox's laser,Ice Climbers,Crouching,0.577,1.282,0.879,0.799
+Fox's laser,Ice Climbers,Dash toward it,0.764,1.396,1.037,0.965
+Fox's laser,Ice Climbers,Dash away,0.998,1.894,1.083,1.017
+Fox's laser,Ice Climbers,Run toward it,0.813,1.392,1.138,1.045
+Fox's laser,Ice Climbers,Run away,0.926,1.711,0.887,0.853
+Fox's laser,Jigglypuff,average of six,0.819,1.435,0.883,0.803
+Fox's laser,Jigglypuff,Standing,0.718,1.339,0.905,0.833
+Fox's laser,Jigglypuff,Crouching,1.112,1.956,0.791,0.72
+Fox's laser,Jigglypuff,Dash toward it,0.546,0.982,0.86,0.748
+Fox's laser,Jigglypuff,Dash away,1.0,1.712,0.956,0.891
+Fox's laser,Jigglypuff,Run toward it,0.629,1.114,0.962,0.848
+Fox's laser,Jigglypuff,Run away,0.911,1.509,0.823,0.775
+Fox's laser,Kirby,average of six,0.975,1.926,0.909,0.853
+Fox's laser,Kirby,Standing,0.947,1.884,0.932,0.88
+Fox's laser,Kirby,Crouching,1.278,2.222,0.803,0.737
+Fox's laser,Kirby,Dash toward it,0.804,1.594,0.913,0.853
+Fox's laser,Kirby,Dash away,1.058,2.207,0.999,0.943
+Fox's laser,Kirby,Run toward it,0.887,1.678,1.024,0.946
+Fox's laser,Kirby,Run away,0.876,1.971,0.785,0.762
+Fox's laser,Link,average of six,1.046,2.028,1.196,1.135
+Fox's laser,Link,Standing,1.005,1.85,1.294,1.226
+Fox's laser,Link,Crouching,0.805,1.495,1.046,0.984
+Fox's laser,Link,Dash toward it,0.926,1.866,1.171,1.112
+Fox's laser,Link,Dash away,1.343,2.527,1.256,1.204
+Fox's laser,Link,Run toward it,0.996,1.964,1.362,1.277
+Fox's laser,Link,Run away,1.199,2.467,1.044,1.005
+Fox's laser,Luigi,average of six,1.052,1.955,1.092,1.027
+Fox's laser,Luigi,Standing,0.992,1.559,1.134,1.058
+Fox's laser,Luigi,Crouching,0.918,1.862,1.025,0.948
+Fox's laser,Luigi,Dash toward it,0.893,1.81,1.177,1.081
+Fox's laser,Luigi,Dash away,1.384,2.602,1.104,1.075
+Fox's laser,Luigi,Run toward it,0.931,1.686,1.293,1.184
+Fox's laser,Luigi,Run away,1.193,2.21,0.822,0.814
+Fox's laser,Mario,average of six,0.95,1.72,1.02,0.949
+Fox's laser,Mario,Standing,0.897,1.375,1.062,0.986
+Fox's laser,Mario,Crouching,0.797,1.602,0.942,0.854
+Fox's laser,Mario,Dash toward it,0.806,1.584,1.04,0.95
+Fox's laser,Mario,Dash away,1.292,2.351,1.105,1.057
+Fox's laser,Mario,Run toward it,0.83,1.46,1.142,1.043
+Fox's laser,Mario,Run away,1.081,1.95,0.831,0.806
+Fox's laser,Marth,average of six,1.788,3.069,1.234,1.07
+Fox's laser,Marth,Standing,1.058,2.024,1.295,1.158
+Fox's laser,Marth,Crouching,2.045,3.345,1.281,1.138
+Fox's laser,Marth,Dash toward it,1.29,2.293,1.001,0.746
+Fox's laser,Marth,Dash away,2.686,4.276,1.391,1.256
+Fox's laser,Marth,Run toward it,1.281,2.493,1.417,1.171
+Fox's laser,Marth,Run away,2.367,3.984,1.021,0.95
+Fox's laser,Mewtwo,average of six,1.067,1.842,1.135,1.034
+Fox's laser,Mewtwo,Standing,1.16,1.836,1.228,1.148
+Fox's laser,Mewtwo,Crouching,0.945,1.611,1.086,0.977
+Fox's laser,Mewtwo,Dash toward it,0.995,1.585,1.085,0.97
+Fox's laser,Mewtwo,Dash away,1.519,2.527,1.253,1.215
+Fox's laser,Mewtwo,Run toward it,0.992,1.665,1.259,1.122
+Fox's laser,Mewtwo,Run away,0.79,1.826,0.9,0.771
+Fox's laser,Mr. Game & Watch,average of six,0.56,1.093,0.883,0.747
+Fox's laser,Mr. Game & Watch,Standing,0.614,1.189,0.991,0.898
+Fox's laser,Mr. Game & Watch,Crouching,0.412,0.813,0.817,0.693
+Fox's laser,Mr. Game & Watch,Dash toward it,0.117,0.709,0.732,0.452
+Fox's laser,Mr. Game & Watch,Dash away,0.973,1.674,1.032,0.974
+Fox's laser,Mr. Game & Watch,Run toward it,0.42,0.847,0.9,0.682
+Fox's laser,Mr. Game & Watch,Run away,0.822,1.325,0.824,0.784
+Fox's laser,Ness,average of six,1.015,1.838,0.983,0.922
+Fox's laser,Ness,Standing,0.949,1.56,1.01,0.94
+Fox's laser,Ness,Crouching,1.301,2.3,0.945,0.887
+Fox's laser,Ness,Dash toward it,0.777,1.548,0.969,0.898
+Fox's laser,Ness,Dash away,1.323,2.36,1.077,1.03
+Fox's laser,Ness,Run toward it,0.753,1.383,1.058,0.967
+Fox's laser,Ness,Run away,0.988,1.875,0.838,0.811
+Fox's laser,Peach,average of six,1.079,2.156,1.203,1.117
+Fox's laser,Peach,Standing,1.137,2.198,1.307,1.175
+Fox's laser,Peach,Crouching,0.845,1.728,1.036,0.964
+Fox's laser,Peach,Dash toward it,0.867,1.879,1.175,1.1
+Fox's laser,Peach,Dash away,1.436,2.687,1.283,1.197
+Fox's laser,Peach,Run toward it,0.951,1.91,1.302,1.209
+Fox's laser,Peach,Run away,1.24,2.533,1.114,1.056
+Fox's laser,Pichu,average of six,0.823,1.574,0.891,0.822
+Fox's laser,Pichu,Standing,0.711,1.202,0.887,0.797
+Fox's laser,Pichu,Crouching,0.784,1.595,0.87,0.787
+Fox's laser,Pichu,Dash toward it,0.628,1.241,0.802,0.748
+Fox's laser,Pichu,Dash away,1.115,2.068,1.046,0.988
+Fox's laser,Pichu,Run toward it,0.721,1.374,0.937,0.85
+Fox's laser,Pichu,Run away,0.977,1.963,0.805,0.761
+Fox's laser,Pikachu,average of six,0.772,1.6,0.915,0.828
+Fox's laser,Pikachu,Standing,0.798,1.313,0.941,0.88
+Fox's laser,Pikachu,Crouching,0.831,1.67,0.903,0.802
+Fox's laser,Pikachu,Dash toward it,0.681,1.423,0.921,0.851
+Fox's laser,Pikachu,Dash away,0.93,2.101,0.985,0.871
+Fox's laser,Pikachu,Run toward it,0.771,1.465,1.047,0.953
+Fox's laser,Pikachu,Run away,0.622,1.628,0.695,0.61
+Fox's laser,Roy,average of six,1.64,2.837,1.196,1.028
+Fox's laser,Roy,Standing,0.803,1.715,1.247,1.094
+Fox's laser,Roy,Crouching,1.921,3.174,1.227,1.094
+Fox's laser,Roy,Dash toward it,1.272,2.256,0.98,0.725
+Fox's laser,Roy,Dash away,2.478,3.923,1.336,1.201
+Fox's laser,Roy,Run toward it,1.203,2.346,1.342,1.099
+Fox's laser,Roy,Run away,2.161,3.605,1.041,0.955
+Fox's laser,Samus,average of six,1.396,2.749,1.331,1.186
+Fox's laser,Samus,Standing,1.207,2.534,1.324,1.171
+Fox's laser,Samus,Crouching,1.916,3.358,1.367,1.224
+Fox's laser,Samus,Dash toward it,1.156,2.379,1.108,1.01
+Fox's laser,Samus,Dash away,1.7,3.285,1.562,1.407
+Fox's laser,Samus,Run toward it,1.23,2.363,1.418,1.24
+Fox's laser,Samus,Run away,1.166,2.577,1.204,1.064
+Fox's laser,Sheik,average of six,1.328,2.558,1.197,1.148
+Fox's laser,Sheik,Standing,1.214,2.352,1.245,1.213
+Fox's laser,Sheik,Crouching,1.381,2.563,1.082,1.017
+Fox's laser,Sheik,Dash toward it,1.096,2.108,1.053,1.002
+Fox's laser,Sheik,Dash away,1.659,3.092,1.466,1.408
+Fox's laser,Sheik,Run toward it,1.153,2.158,1.26,1.187
+Fox's laser,Sheik,Run away,1.465,3.076,1.078,1.061
+Fox's laser,Young Link,average of six,0.872,1.518,1.064,0.985
+Fox's laser,Young Link,Standing,0.87,1.428,1.113,1.039
+Fox's laser,Young Link,Crouching,0.652,1.08,0.909,0.809
+Fox's laser,Young Link,Dash toward it,0.726,1.316,0.996,0.92
+Fox's laser,Young Link,Dash away,1.17,1.999,1.217,1.142
+Fox's laser,Young Link,Run toward it,0.83,1.445,1.163,1.064
+Fox's laser,Young Link,Run away,0.986,1.838,0.987,0.934
+Fox's laser,Zelda,average of six,1.217,2.485,1.279,1.181
+Fox's laser,Zelda,Standing,1.26,2.575,1.36,1.236
+Fox's laser,Zelda,Crouching,0.999,2.034,1.094,1.024
+Fox's laser,Zelda,Dash toward it,1.007,2.201,1.293,1.193
+Fox's laser,Zelda,Dash away,1.551,2.976,1.329,1.242
+Fox's laser,Zelda,Run toward it,1.121,2.295,1.405,1.282
+Fox's laser,Zelda,Run away,1.364,2.829,1.19,1.107
