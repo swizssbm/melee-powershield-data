@@ -1,9 +1,11 @@
 # How likely is each shield press a powershield attempt? Nobody can label intent, so it is worked out from how presses bunch up.
 # A press is either an attempt (its timing is tight around the moment it was aimed at) or an ordinary shield (its timing is spread out).
 # Context decides how likely an attempt is before looking at the timing; the timing then moves that up or down. Fitted together with EM.
-# Two groups of presses are known, and the model is built around them (Dec 27):
-#   every ZPS try, landed or not (A held, Z and a digital shield press up to 6 frames apart, either one first), is an attempt. Its likelihood is 1
+# Two groups of presses are known (Dec 27):
 #   light shields with no click and no Z are ordinary shields. They are never counted, and they say how ordinary shields are spread in time
+#   every ZPS try, landed or not (A held, Z and a digital shield press up to 6 frames apart, either one first), is an attempt. Its likelihood is 1.
+#   The model learns nothing from those: hardly anyone uses ZPS and 94% of the tries are the user's own, so they say how one player times ZPS, not what other attempts look like.
+#   They are only used to check it (likelytest.py)
 import sys,json,glob
 from rule import *
 from impact import TOUCH,BOOM,GR,answers
@@ -46,15 +48,15 @@ def table(react=REACT):
     return d
 close=lambda d:d.u<np.where(d.grp=="slow",4.5,5.5)
 def habit(d):
-    """how tightly this player's other presses sit around contact, without this press itself. Same game counts three times"""
-    key=np.where(d.src=="own",d.who.astype(str),d.f+"|"+d.i.astype(str)); key=pd.Series(key,index=d.index); g=d.grp.where(d.grp=="slow","laser"); in_=(~d.soft).astype(float); near=close(d).astype(float)*in_; out=np.zeros(len(d))
+    """how tightly this player's other presses sit around contact, without this press itself or any ZPS try. Same game counts three times"""
+    key=np.where(d.src=="own",d.who.astype(str),d.f+"|"+d.i.astype(str)); key=pd.Series(key,index=d.index); g=d.grp.where(d.grp=="slow","laser"); in_=(~d.soft&~d.zt).astype(float); near=close(d).astype(float)*in_; out=np.zeros(len(d))
     for lv,w in (((key,g),1.),((d.f,d.i,g),2.)):
         k=pd.Series(list(zip(*lv)),index=d.index); a=near.groupby(k).transform("sum")-near; n=in_.groupby(k).transform("sum")-in_; d["_a%d"%int(w)]=a*w; d["_n%d"%int(w)]=n*w
     base=near.groupby(d.grp).transform("sum")/in_.groupby(d.grp).transform("sum"); a=d._a1+d._a2+4*base; n=d._n1+d._n2+4; p=np.clip(a/n,.02,.98); return np.log(p/(1-p))-np.log(base/(1-base)), np.log1p(np.minimum(d._n1,200))
 def design(d,react=REACT):
     X={}; X["one"]=np.ones(len(d)); h,n=habit(d); X["habit"]=h.to_numpy(); X["habit_known"]=(h*(n>2.5)).to_numpy()
     quick=np.where(d.grp=="slow",d.aage,d.jage.fillna(99)); X["too_soon"]=(quick<react).astype(float)
-    for t in ("zps","adt","late"): X["press_"+t]=((d.zt if t=="zps" else (d.press==t)&~d.zt)).astype(float)
+    for t in ("adt","late"): X["press_"+t]=((d.press==t)&~d.zt).astype(float)
     s=d.s0; X["dash"]=(s==20).astype(float); X["run"]=(s==21).astype(float); X["crouch"]=s.between(39,41).astype(float); X["land"]=(s.isin([42,43])|s.between(70,74)).astype(float); X["walk"]=s.between(15,17).astype(float); X["other_state"]=(~(s.isin([14,18,20,21,42,43])|s.between(15,17)|s.between(39,41)|s.between(70,74))).astype(float)
     X["others"]=(d.src=="zip").astype(float) # someone else's replays: outside the user's own folder fewer shields are attempts
     X["close"]=(d.adist<25).astype(float); X["far"]=(d.adist>60).astype(float); X["low_shield"]=(d.hp<30).astype(float)
@@ -64,14 +66,14 @@ smooth=lambda h:np.convolve(np.r_[h[0],h,h[-1]],[.25,.5,.25],"valid")
 def ordinary(d,grp):
     """timing of ordinary shields, straight from the known ones. A flat spread counts as much as 34 of them, so a rare frame never gets 0"""
     q=d[d.soft&(d.grp==grp)&(np.where(d.grp=="slow",d.aage,d.jage.fillna(99))>=REACT)]; h=np.bincount(q.b,minlength=AX[grp][1])+34/AX[grp][1]; h=smooth(h); return h/h.sum()
-def fit(d,X,train,grp,iters=60,ridge=2.,context=True,known=True,start=None):
-    LO,NB,LAST=AX[grp]; m=(d.grp==grp).to_numpy(); KN=d.zt.to_numpy(bool)&known; soft=d.soft.to_numpy(bool); tr=m&train&~soft; Z=X.loc[:,[c for c in X if X.loc[tr,c].std()>0 or c=="one"]]; Z=Z if context else Z[["one"]]; cols=list(Z); Z=Z.to_numpy(float); b=d.b.to_numpy(); B=ordinary(d[train],grp); A=np.exp(-.5*(np.arange(NB)+LO+.5)**2/4); A[LAST:]=0; A/=A.sum(); w=np.zeros(Z.shape[1]); rho=.1; t2=d.t2.to_numpy(); b2=np.where(np.isfinite(t2)&(t2>=LO)&(t2<LO+NB),np.floor(np.nan_to_num(t2)-LO),-1).astype(int)
+def fit(d,X,train,grp,iters=60,ridge=2.,context=True,start=None):
+    LO,NB,LAST=AX[grp]; m=(d.grp==grp).to_numpy(); KN=d.zt.to_numpy(bool); soft=d.soft.to_numpy(bool); tr=m&train&~soft&~KN; Z=X.loc[:,[c for c in X if X.loc[tr,c].std()>0 or c=="one"]]; Z=Z if context else Z[["one"]]; cols=list(Z); Z=Z.to_numpy(float); b=d.b.to_numpy(); B=ordinary(d[train],grp); A=np.exp(-.5*(np.arange(NB)+LO+.5)**2/4); A[LAST:]=0; A/=A.sum(); w=np.zeros(Z.shape[1]); rho=.1; t2=d.t2.to_numpy(); b2=np.where(np.isfinite(t2)&(t2>=LO)&(t2<LO+NB),np.floor(np.nan_to_num(t2)-LO),-1).astype(int)
     def dens(A,rho):
         a=A[b];
         if grp!="falco": return a
         has=np.isfinite(t2); a2=np.where(b2>=0,A[np.maximum(b2,0)],0); return np.where(has,(1-rho)*a+rho*a2,a)
     for it in range(iters):
-        pi=1/(1+np.exp(-Z@w)); a=pi*dens(A,rho); o=(1-pi)*B[b]; r=np.where(KN,1.,a/(a+o+1e-12))
+        pi=1/(1+np.exp(-Z@w)); a=pi*dens(A,rho); o=(1-pi)*B[b]; r=a/(a+o+1e-12)
         # timing of attempts: no attempt is assumed to be more than 8 frames off what it was aimed at
         h=np.bincount(b[tr],weights=r[tr],minlength=NB);
         if grp=="falco":

@@ -1,7 +1,7 @@
 # the likelihood model on replays it has not seen: four rounds, each fitted on three quarters of the replays and scored on the rest.
-# In the scoring it is not told which presses are ZPS tries, so tries should score high and known ordinary shields low
+# The model never learns from ZPS tries, so they are a fair check: tries should score high and known ordinary shields low
 from likely import *
-d=table(); X=design(d); h=pd.util.hash_array(d.f.to_numpy(dtype=object))%4; XT=X.copy(); XT.loc[d.zt.to_numpy(bool),["press_zps","press_adt","press_late"]]=0.; U=np.zeros(len(d)); L=np.zeros(len(d)); W=np.zeros(len(d))
+d=table(); X=design(d); h=pd.util.hash_array(d.f.to_numpy(dtype=object))%4; XT=X; U=np.zeros(len(d)); L=np.zeros(len(d)); W=np.zeros(len(d))
 def score(f,d,X):
     """likelihood of being an attempt, for presses the fit has or hasn't seen"""
     b,t2=d.b.to_numpy(),d.t2.to_numpy(); lo,n,_=AX[d.grp.iloc[0]]; pi=1/(1+np.exp(-X[list(f["raw"])].to_numpy(float)@np.array(list(f["raw"].values())))); a=f["A"][b]
