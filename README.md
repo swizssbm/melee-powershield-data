@@ -18,7 +18,7 @@ How many frames can you press on and still powershield it? For Super Smash Bros.
 | Falco's lasers, real matches | 1.42 | **2.69** | 1.21 | 1.17 |
 | Dr. Mario's pills, simulation | 1.13 | **5.34** | 0.18 | 0.25 |
 | Dr. Mario's pills, simulation, only shots that would hit | 1.19 | **4.20** | 0.19 | 0.28 |
-| Dr. Mario's pills, real matches | 1.30 | **4.31** | 0.25 | 0.33 |
+| Dr. Mario's pills, real matches | 1.31 | **4.32** | 0.25 | 0.33 |
 
 The main simulation numbers count shots that would hit you **and near misses**: shots that would miss, but that a ZPS with a full shield could still reflect. That definition favors ZPS, so the numbers for shots that would hit are always shown next to them.
 
@@ -45,10 +45,11 @@ The **simulation** set gives all 25 characters, eight stances and every distance
 
 The **real replays** set only uses moments that came up in matches: Swiz's Slippi folder, Cody Schwab's Slippi replays, and tournament sets. Each moment was played again with every technique and all 25 characters. Unlike the simulation, it keeps moments where the shot is out of reach for some of those characters, so compare the techniques within a set rather than one set with the other.
 
-- Nobody can see what a player meant to do, so each press counts by how likely it was a powershield attempt, from 0 to 100%. Together they add up to about 12,047 attempts.
-- Two kinds of presses are known, and the likelihood is built on them. A **ZPS try** always counts in full, even when it failed: A held, with Z and the shoulder button up to 6 frames apart. A light shield with no full press and no Z is an ordinary shield and never counts.
+- Nobody can see what a player meant to do, so each press counts by how likely it was a powershield attempt, from 0 to 100%. Together they add up to about 11,928 attempts.
+- Two kinds of presses are known. A **ZPS try** always counts in full, even when it failed: A held, with Z and the shoulder button up to 6 frames apart. A light shield with no full press and no Z is an ordinary shield and never counts, and the likelihood compares every other press with those.
+- The likelihood learns nothing from the ZPS tries. Hardly anyone uses ZPS and 94% of the tries here are Swiz's own, so they show how one player times ZPS, not what other attempts look like.
 - For every other press it goes by how close it was to contact and what came before it, such as when that Falco usually fires after jumping and whether there were 16 frames to react.
-- On replays the model had not seen, and without being told which presses were known, ZPS tries against slower projectiles scored 89% on average and ordinary shields 33%. Against Falco's lasers it was 96% and 53%, because nearly every shield near a laser lands close to contact. Fox's lasers and boomerangs have few presses and are the hardest to judge.
+- On replays the model had not seen, with the ZPS tries as a check, they scored 74% on average against slower projectiles and ordinary shields 27%. Against Falco's lasers it was 96% and 52%, because nearly every shield near a laser lands close to contact. Fox's lasers and boomerangs have few presses and are the hardest to judge.
 - Failed ZPS tries are their own group: 44% of the tries against Falco's lasers and 45% of the ones against slower projectiles missed the shared frame. Almost all ZPS tries come from Swiz's folder, so this is one player with one set of controllers.
 - Singles only. With two opponents a shield may be meant for the other one, so doubles and other four-player games are left out.
 - Every group has both players' presses. In Swiz's Slippi folder, over 90% of the attempts are Swiz's own.
