@@ -1,5 +1,6 @@
 # data/sweep/near_*.npz -> window-explorer/sim-data.js and window-explorer/heights/<number>.js
 import os; HOME=os.environ.get("PS_HOME",".")
+# "types" (needs only data/sweep/near_falco_*.npz) writes window-explorer/falco-types.js: Falco's lasers again, split into the five height types
 # parts: "falco", "fox", "rest" work out their pieces (run them side by side), then "join" writes the page files and data/sweep/simulation_windows.npz + simulation_summary.csv, which the charts use
 import numpy as np, pandas as pd, json, sys, os, zlib, base64
 D=HOME; S=D+"\\data\\sweep\\"; W=D+"\\window-explorer\\"; F4=["digital","zps","adt49","adt94"]; H12=list(range(60,0,-5))
@@ -61,3 +62,11 @@ if part=="join":
             for ci in[None]+list(range(25)):
                 for si in[None]+list(range(8)): x=v[k][slice(None) if ci is None else [ci]][:,slice(None) if si is None else [si]]; T.append((nm[k],w,"average of 25" if ci is None else CN(o["chars"][ci]),"average of eight" if si is None else PN[si],*np.nanmean(x.reshape(-1,4),0).round(3)) if np.isfinite(x).any() else (nm[k],w,CN(o["chars"][ci]),PN[si],*[np.nan]*4))
     pd.DataFrame(T,columns="projectile shots_counted character stance normal zps adt49 adt94".split()).to_csv(S+"simulation_summary.csv",index=False,encoding="utf-8-sig"); print("simulation_windows.npz",round(os.path.getsize(S+"simulation_windows.npz")/1e6,1),"MB, summary rows",len(T))
+if part=="types":
+    z=np.load(S+"near_falco_real_heights.npz"); wy=[str(w) for w in z["ways"]]; m=np.load(S+"near_falco_more_stances.npz"); H=pd.read_csv(S+"falco_height_breakdown.csv"); Y=H.drop_duplicates("laser_id").sort_values("laser_id").height.to_numpy(); ty=(Y[:,None]>np.array([7.5,9.7,14.5,18])).sum(1) # the same cuts as simulator/js/heights.js: very low, low, mid, high, very high
+    P=z["shares"].astype(float); R=z["frames"][...,:2]; full=np.array([[wy.index(f"{t}|{h}") for h in range(1,61)] for t in F4]).ravel(); ad=np.array([[wy.index(f"adt{v}|{h}") for h in (60,45,30,15)] for v in range(43,141)]).ravel(); MN,MF=m["shares"][...,:2].astype(float),m["frames"][...,:2]; o={k:[] for k in "n las adt mn mf out hy".split()}
+    for b in range(5):
+        j=np.flatnonzero(ty==b); X=P[:,:,j]; r=R[:,:,j]; n=X[...,:2].sum(2); mn=MN[:,:,j].sum(2); e=n[:,:,None,None]
+        o["n"].append(n/len(j)); o["las"].append(avg(r[:,:,:,full].astype("f8").sum(2).reshape(25,8,4,60,2),e).transpose(4,0,1,2,3)); o["adt"].append(avg(r[:,:,:,ad].astype("f8").sum(2).reshape(25,8,98,4,2),e).transpose(4,3,0,1,2)); o["mn"].append(mn/len(j)); o["mf"].append(avg(MF[:,:,j].astype("f8").sum(2),mn[:,:,None,None]).transpose(4,0,1,2,3)); o["out"].append(1-X[...,:3].sum(-1).mean(-1)); o["hy"].append(X[...,2].mean(-1))
+    u=lambda x,q:np.clip(np.round(np.stack(x)*q),0,65535).astype("u2"); O={k:pk2(u(v,60000 if k in("n","mn","out","hy") else 1000)) for k,v in o.items()}; O["Y"]=[[round(float(Y[ty==b].min()),2),round(float(Y[ty==b].max()),2),int((ty==b).sum())] for b in range(5)]; print(O["Y"],{k:round(len(v)/1000) for k,v in O.items()},"kB"); open(W+"falco-types.js","w",encoding="utf-8",newline="\n").write("window.TYPES="+json.dumps(O)+";\n")
+    for b in range(5): print(b,[round(float(x),3) for x in np.nanmean(np.where(o["n"][b].sum(-1)[...,None]>25/60000,(o["n"][b][:,:,None]*o["las"][b][...,59].transpose(1,2,3,0)).sum(-1)/np.maximum(o["n"][b].sum(-1),1e-9)[...,None],np.nan).reshape(-1,4),0)])
