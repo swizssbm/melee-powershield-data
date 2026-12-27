@@ -6,19 +6,23 @@ How many frames can you press on and still powershield it? For Super Smash Bros.
 
 **Open the pages:**
 
-- **[Simulation](https://swizssbm.github.io/melee-powershield-data/):** every situation counts the same, however rare it is in a real match.
-- **[Real replays](https://swizssbm.github.io/melee-powershield-data/matches.html):** 15,257 shield presses from Slippi replays, weighted by what players really ran into. Filter by player rating, bracket stage, character and more.
+- **[Simulation](https://swizssbm.github.io/melee-powershield-data/):** every character, stance and distance counts the same, however rare it is in a real match.
+- **[Real replays](https://swizssbm.github.io/melee-powershield-data/matches.html):** 14,773 shield presses from Slippi replays, weighted by what players really ran into. Filter by player rating, bracket stage, character, shield health and more.
 
 <img src="charts/simulation/sim1_every_projectile.png" width="420" alt="Simulated windows against every projectile"> <img src="charts/real-matches/match2_skill_level.png" width="420" alt="Windows in real matches by skill level">
 
 | Average working frames | Normal | ZPS | ADT 49 | ADT 94 |
 |---|---|---|---|---|
-| Falco's lasers, simulation | 1.37 | **2.76** | 1.08 | 1.05 |
-| Falco's lasers, real matches | 1.44 | **2.69** | 1.21 | 1.17 |
-| Dr. Mario's pills, simulation | 0.89 | **3.57** | 0.26 | 0.37 |
-| Dr. Mario's pills, real matches | 1.36 | **4.33** | 0.24 | 0.31 |
+| Falco's lasers, simulation | 1.60 | **3.24** | 1.19 | 1.19 |
+| Falco's lasers, simulation, only shots that would hit | 1.59 | **2.55** | 1.26 | 1.32 |
+| Falco's lasers, real matches | 1.42 | **2.69** | 1.21 | 1.17 |
+| Dr. Mario's pills, simulation | 1.13 | **5.34** | 0.18 | 0.25 |
+| Dr. Mario's pills, simulation, only shots that would hit | 1.19 | **4.20** | 0.19 | 0.28 |
+| Dr. Mario's pills, real matches | 1.30 | **4.31** | 0.25 | 0.33 |
 
-In real matches ZPS has 1.8 to 1.9 times the normal window against Falco's lasers at every rating cutoff from 1800 to 2700, and down to the top 8 of majors.
+The main simulation numbers count shots that would hit you **and near misses**: shots that would miss, but that a ZPS with a full shield could still reflect. That definition favors ZPS, so the numbers for shots that would hit are always shown next to them.
+
+In real matches ZPS has 1.8 to 1.9 times the normal window against Falco's lasers at every rating cutoff from 1800 to 2700, and 1.8 to 2.0 times in majors down to the top 8. Both pages can also show the lead as extra frames instead.
 
 See also the [powershield simulator](https://swizssbm.github.io/melee-powershield-simulator/) ([code](https://github.com/swizssbm/melee-powershield-simulator)), where you can try a press or check your own replays, and the [Dolphin test results](https://github.com/swizssbm/melee-powershield-windows) for Falco's lasers.
 
@@ -30,18 +34,32 @@ See also the [powershield simulator](https://swizssbm.github.io/melee-powershiel
 
 ## Simulation or real replays?
 
-The **simulation** set gives all 25 characters, six stances and every height the same weight. The stances are standing, crouching, dashing toward and away, and running toward and away. Falco's lasers cover all 47 short hop heights. Other projectiles were moved to every distance where they would hit somebody who does nothing. Pills, turnips and missiles don't fly one fixed path, so up to 16 different flights of each were copied from replays.
+The **simulation** set gives all 25 characters, eight stances and every distance the same weight. The stances are standing, crouching, dashing and running, each toward the projectile and away from it.
 
-The **real replays** set only uses moments that came up in matches: Swiz's Slippi folder, Cody Schwab's Slippi replays, and tournament sets. Each moment was played again with every technique and all 25 characters.
+- **Would hit:** the shot hits somebody who never presses anything.
+- **Near miss:** it would miss them, but a ZPS with a full shield could still reflect it on some frame. The near misses stay the same ones when the shield health goes down.
+- **Left out:** shots that even ZPS can't reach (14% of the Falco laser cases), and shots that Link's or Young Link's own shield would stop.
+- Falco's lasers cover all 47 short hop heights and every frame of a stance.
+- Other projectiles were moved to every distance and to every height from 0 to 30 units in steps of 0.1. The averages use the heights where 98% of them reached the defender in the replays. Samus's Charge Shot and homing missile, and Pikachu's Thunder Jolt, have fewer than 70 replay shots each, so their height ranges are rough.
+- Pills, turnips and missiles don't fly one fixed path, so up to 16 different flights of each were copied from replays.
 
-- Nobody can see what a player meant to do, so each press counts by how likely it was a powershield attempt, from 0 to 100%. Together they add up to about 12,719 attempts.
-- The likelihood comes from how early the press was and what came before it, such as when that Falco usually fires after jumping and whether there were 16 frames to react.
+The **real replays** set only uses moments that came up in matches: Swiz's Slippi folder, Cody Schwab's Slippi replays, and tournament sets. Each moment was played again with every technique and all 25 characters. Unlike the simulation, it keeps moments where the shot is out of reach for some of those characters, so compare the techniques within a set rather than one set with the other.
+
+- Nobody can see what a player meant to do, so each press counts by how likely it was a powershield attempt, from 0 to 100%. Together they add up to about 12,047 attempts.
+- Two kinds of presses are known, and the likelihood is built on them. A **ZPS try** always counts in full, even when it failed: A held, with Z and the shoulder button up to 6 frames apart. A light shield with no full press and no Z is an ordinary shield and never counts.
+- For every other press it goes by how close it was to contact and what came before it, such as when that Falco usually fires after jumping and whether there were 16 frames to react.
+- On replays the model had not seen, and without being told which presses were known, ZPS tries against slower projectiles scored 89% on average and ordinary shields 33%. Against Falco's lasers it was 96% and 53%, because nearly every shield near a laser lands close to contact. Fox's lasers and boomerangs have few presses and are the hardest to judge.
+- Failed ZPS tries are their own group: 44% of the tries against Falco's lasers and 45% of the ones against slower projectiles missed the shared frame. Almost all ZPS tries come from Swiz's folder, so this is one player with one set of controllers.
+- Singles only. With two opponents a shield may be meant for the other one, so doubles and other four-player games are left out.
+- Every group has both players' presses. In Swiz's Slippi folder, over 90% of the attempts are Swiz's own.
 - Presses made after the projectile already hit are left out, because no technique could have saved them.
 - The average is balanced, so a character with many attempts does not decide it. Each character uses its own attempts plus the shared mix, which counts as much as 100 attempts.
 
 ## How accurate is it?
 
 The simulator gave the same answer as the real match in 99.0% of 10,380 Falco laser presses and 98.8% of 4,048 presses against other projectiles. Most of those lasers come from Swiz's Slippi folder. In everyone else's replays it is 97.0% of 2,056. The misses are mostly presses at the very edge of a window.
+
+Which of Falco's lasers hit, pass by or get stopped by Link's shield was also compared with a test in the real game: 4,622 of 4,670 agree. 47 of the other 48 are dashes that had already turned into runs in that test, and one is unexplained (Donkey Kong dashing away).
 
 Not covered: Sheik's needles, Mewtwo's Shadow Ball, Pikachu's Thunder, thrown items such as Mr. Saturn, beam swords and Bob-ombs, and Yoshi as the defender. Ice Climbers are simulated as Popo alone. Projectiles other than lasers have few tournament attempts, so check the number of attempts next to each result.
 
@@ -50,18 +68,19 @@ Not covered: Sheik's needles, Mewtwo's Shadow Ball, Pikachu's Thunder, thrown it
 | File | What it is |
 |---|---|
 | `index.html`, `matches.html` | the two pages. To use them offline, download this repository and open either one |
-| [`powershield-windows-every-projectile.pdf`](powershield-windows-every-projectile.pdf) | all 25 charts in one PDF |
-| `charts/simulation/` | 20 charts: every projectile, every character, shield health and ADT values, every stance, and one sheet per projectile |
-| `charts/real-matches/` | 5 charts: every projectile, skill level, every character, what defenders were doing, and what happened to the attempts |
-| `data/simulation_summary.csv` | simulated averages by projectile, character and stance, at full shield health |
+| [`powershield-windows-every-projectile.pdf`](powershield-windows-every-projectile.pdf) | all 34 charts in one PDF |
+| `charts/simulation/` | 28 charts: every projectile, every character, shield health and ADT values, 30 stances, which of Falco's 47 lasers each character can reflect (one sheet per stance), and one sheet per projectile |
+| `charts/real-matches/` | 6 charts: every projectile, skill level, every character, what defenders were doing, what happened to the attempts, and the same by what was pressed |
+| `data/simulation_summary.csv` | simulated averages by projectile, character and stance, at full shield health: with near misses, only shots that would hit, and only near misses |
+| `data/simulation_windows.npz` | the simulation by projectile, character, stance, technique and shield health, and by height |
+| `data/falco_height_breakdown.csv` | each of Falco's 47 lasers for each character and stance: whether it hits always, sometimes or never, and whether a normal powershield or ZPS can reflect it |
+| `data/falco_height_totals.csv` | the same, counted per character and stance |
 | `data/match_weighted_summary.csv` | real-match averages by projectile and character |
-| `data/real_situations.csv` | the 15,257 presses, one row each |
+| `data/real_situations.csv` | the 14,773 presses, one row each |
 | `data/real_situations_windows.npz` | the window for each of those rows, for 25 characters and 19 techniques |
-| `data/falco_windows_*.npz` | the full tables for Falco's lasers, five characters per file |
-| `data/projectiles_by_height.npz` | the other projectiles by hit height, stance, character and shield health |
-| `data/falco_equal_weight.json` | the averages behind two of the charts |
+| `data/falco_windows_*.npz` | every ADT value and shield health for each of Falco's lasers, five characters per file |
 | `chart_scripts/` | `python chart_scripts/draw_charts.py` redraws every chart and the PDF (needs `numpy`, `pandas` and `matplotlib`) |
-| `sweep/` | the scripts that did the simulating and counting |
+| `sweep/` | the scripts that did the simulating and counting. `sweep/near/` is the simulation with near misses |
 
 There are no game files or replays here. Player names are left out, apart from the two people the replay groups are named after and three well-known players on their main characters. Ratings are rounded down to the cutoffs the page uses.
 
@@ -76,10 +95,25 @@ There are no game files or replays here. Player names are left out, apart from t
 | `stance`, `action_state`, `action_frame` | what the defender was doing on the frame before the press |
 | `speed_share`, `stick_x` | speed as a share of the character's top speed, and the stick |
 | `projectile_height` | height in game units when it reaches the defender |
+| `technique` | normal, zps, adt, or failed_zps when Z and the shoulder button landed on different frames |
+| `failed_zps_first_button`, `failed_zps_frames_apart` | for a failed ZPS: which button came first, and by how many frames |
 | `analog_value` | the light press, for ADT |
 | `attempt_likelihood` | how likely the press was a powershield attempt, 0 to 1 |
 | `it_worked`, `zps_would_have_worked` | what really happened, and whether ZPS on the same frame would have reflected it |
 | `counted_by_the_old_rule` | counted by the first, simpler rule: anything up to 15 frames early |
+
+### Reading the simulation file
+
+```python
+import numpy as np
+w = np.load("data/simulation_windows.npz")
+shots, frames = w["shots"], w["frames"]  # projectile x character x stance x (would hit, near miss), and the same with technique x shield health
+k = list(w["projectiles"]).index("Falco's laser")
+n, f = shots[k][:, :, None], frames[k][:, :, :, 0]  # 0 = full shield
+print(((n * f).sum(-1) / n.sum(-1)).mean((0, 1)))   # normal, ZPS, ADT 49, ADT 94
+```
+
+`shots` says how much of the average each group makes up. `laser_frames` has every shield health from 1 to 60 for Falco's and Fox's lasers, `height_shots` and `height_frames` have the 0.1-unit heights, and `finer_shots` and `finer_frames` have 30 more stances against Falco's lasers, such as walking, turning and landing.
 
 ### Reading the full Falco tables
 
@@ -91,11 +125,11 @@ ways = list(t["ways"])                  # "zps|60" = ZPS at 60 shield health, "a
 print(t["characters"], frames[0, 0, :, ways.index("zps|60")])
 ```
 
-Shield health runs from 1 to 60 for normal, ZPS, ADT 49, 70, 94 and 140, and in steps of 5 for every ADT value from 43 to 140.
+These tables use six stances and average over every laser, including the ones that fly past out of reach, so they come out lower than the simulation file. Shield health runs from 1 to 60 for normal, ZPS, ADT 49, 70, 94 and 140, and in steps of 5 for every ADT value from 43 to 140.
 
 ### The scripts in `sweep/`
 
-They are here to show how it was done, not as a ready-made tool. They need the simulator with its character data as files, and that data belongs to the game, so it can't be included. They also need your own replays, and Python 3.12 or newer. `sweep.js` is the fast version of the simulator: instead of playing one laser position at a time, it works out the whole stretch of positions where a press reflects. `likely.py` is the attempt likelihood, `weigh.py` the match weighting.
+They are here to show how it was done, not as a ready-made tool. They need the simulator with its character data as files, and that data belongs to the game, so it can't be included. They also need your own replays, and Python 3.12 or newer. `sweep.js` is the fast version of the simulator: instead of playing one laser position at a time, it works out the whole stretch of positions where a press reflects. `cover.js` builds on it and sorts shots into would hit, near miss and out of reach. `likely.py` is the attempt likelihood, `likelytest.py` its test on unseen replays, `weigh.py` the match weighting.
 
 ## Credits
 
