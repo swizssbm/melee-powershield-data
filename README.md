@@ -22,9 +22,11 @@ How many frames can you press on and still powershield it? For Super Smash Bros.
 
 The main simulation numbers count shots that would hit you **and near misses**: shots that would miss, but that a ZPS with a full shield could still reflect. That definition favors ZPS, so the numbers for shots that would hit are always shown next to them.
 
-In real matches ZPS has 1.8 to 1.9 times the normal window against Falco's lasers at every rating cutoff from 1800 to 2700, and 1.8 to 2.0 times in majors down to the top 8. Both pages can also show the lead as extra frames instead.
+In real matches ZPS has 1.8 to 1.9 times the normal window against Falco's lasers at every rating cutoff from 1800 to 2700, and 1.8 to 2.0 times in majors down to the top 8. Both pages can also show the lead as extra frames instead, compare ZPS with ADT 49 or ADT 94, and lower how often the ZPS input is landed.
 
 Of about 8,891 powershield attempts against Falco's lasers in the replays, 44% worked. If every one had been a ZPS on the same frame, 69% would have. Against everything except lasers it goes from 46% to 82%. This assumes the ZPS input itself never fails.
+
+The height of the laser matters a lot. In the same replays ZPS has 1.5 times the normal window against Falco's low and very low lasers, 1.9 times against mid ones and 3.5 times against high ones. Both pages can be filtered by height type.
 
 See also the [powershield simulator](https://swizssbm.github.io/melee-powershield-simulator/) ([code](https://github.com/swizssbm/melee-powershield-simulator)), where you can try a press or check your own replays, and the [Dolphin test results](https://github.com/swizssbm/melee-powershield-windows) for Falco's lasers.
 
@@ -56,6 +58,9 @@ The **real replays** set only uses moments that came up in matches: Swiz's Slipp
 - Singles only. With two opponents a shield may be meant for the other one, so doubles and other four-player games are left out.
 - Every group has both players' presses. In Swiz's Slippi folder, over 90% of the attempts are Swiz's own.
 - Presses made after the projectile already hit are left out, because no technique could have saved them.
+- The “give or take” margins are worked out player by player. One player made most of these presses, and a thousand presses by one person say more about that person than about everybody else.
+- “How often would it work for you?” turns the windows into a chance to succeed, for presses that spread more or less around the best frame to aim for. Presses that come too late count as failures there. The spreads given for Swiz and everyone else are estimates from the early half of their presses, because late ones aren't in the list.
+- “Every moment at every value” plays each moment again at 12 shield healths, so only the shield changes.
 - The average is balanced, so a character with many attempts does not decide it. Each character uses its own attempts plus the shared mix, which counts as much as 100 attempts.
 
 ## How accurate is it?

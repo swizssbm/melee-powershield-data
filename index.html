@@ -6,7 +6,7 @@
 <meta name="description" content="An interactive page of Super Smash Bros. Melee powershield windows from a simulator: how many frames work for a normal powershield, a Z-Powershield (ZPS) and analog (ADT) presses against every common projectile, with every situation counted the same. Counts shots that would hit and near misses. Choose projectile, character, stance and shield health, and see which of Falco's 47 short hop laser heights each character can reflect. Its second page has the same numbers for real replays. White with a gold panel.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap">
-<link rel="stylesheet" href="page.css?v=733d5631">
+<link rel="stylesheet" href="page.css?v=758498f5">
 </head>
 <body>
 <nav class="wrap" aria-label="Pages"><a href="index.html" aria-current="page">Simulation</a><a href="matches.html">Real replays</a></nav>
@@ -14,6 +14,7 @@
   <div class="lead">
     <h1>How much bigger is the ZPS window on average?</h1>
     <div class="nums"><b class="big" id="ratio">…</b><p id="other"></p></div>
+    <fieldset class="seg" id="vsSeg"></fieldset>
     <fieldset class="seg" id="leadSeg"></fieldset>
     <p id="say">Loading the numbers…</p>
     <p id="nearSay"></p>
@@ -36,6 +37,7 @@
   <h2>Choose the situation</h2>
   <p>These choices carry through the whole page.</p>
   <div class="filters" id="filters"></div>
+  <div id="landBox"></div>
   <button id="reset" type="button">Clear all choices</button>
 </div></section>
 
@@ -54,9 +56,10 @@
 <section class="tint"><div class="wrap">
   <h2>How high it comes in</h2>
   <p id="heightSay"></p>
+  <fieldset class="seg" id="upSeg"></fieldset>
   <div class="key" data-key="4"></div>
   <svg class="line" id="height" role="img" aria-label="Working frames by the height the projectile comes in at"></svg>
-  <p class="note" style="margin-top:10px">For scale, Marth stands about 19 units tall.</p>
+  <p class="note" id="tallSay" style="margin-top:10px"></p>
 </div></section>
 
 <section><div class="wrap">
@@ -88,8 +91,8 @@
   <ul id="how"></ul>
 </div></section>
 <div id="tip"></div>
-<script src="shared.js?v=587d0939"></script>
+<script src="shared.js?v=1373bf89"></script>
 <script src="sim-data.js?v=808a2530"></script>
-<script src="sim.js?v=1f1d4eb6"></script>
+<script src="sim.js?v=97c51adc"></script>
 </body>
 </html>
