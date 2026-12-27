@@ -15,14 +15,16 @@ How many frames can you press on and still powershield it? For Super Smash Bros.
 |---|---|---|---|---|
 | Falco's lasers, simulation | 1.60 | **3.24** | 1.19 | 1.19 |
 | Falco's lasers, simulation, only shots that would hit | 1.59 | **2.55** | 1.26 | 1.32 |
-| Falco's lasers, real matches | 1.42 | **2.69** | 1.21 | 1.17 |
+| Falco's lasers, real matches | 1.44 | **2.70** | 1.21 | 1.17 |
 | Dr. Mario's pills, simulation | 1.13 | **5.34** | 0.18 | 0.25 |
 | Dr. Mario's pills, simulation, only shots that would hit | 1.19 | **4.20** | 0.19 | 0.28 |
-| Dr. Mario's pills, real matches | 1.31 | **4.32** | 0.25 | 0.33 |
+| Dr. Mario's pills, real matches | 1.32 | **4.26** | 0.24 | 0.32 |
 
 The main simulation numbers count shots that would hit you **and near misses**: shots that would miss, but that a ZPS with a full shield could still reflect. That definition favors ZPS, so the numbers for shots that would hit are always shown next to them.
 
 In real matches ZPS has 1.8 to 1.9 times the normal window against Falco's lasers at every rating cutoff from 1800 to 2700, and 1.8 to 2.0 times in majors down to the top 8. Both pages can also show the lead as extra frames instead.
+
+Of about 8,891 powershield attempts against Falco's lasers in the replays, 44% worked. If every one had been a ZPS on the same frame, 69% would have. Against everything except lasers it goes from 46% to 82%. This assumes the ZPS input itself never fails.
 
 See also the [powershield simulator](https://swizssbm.github.io/melee-powershield-simulator/) ([code](https://github.com/swizssbm/melee-powershield-simulator)), where you can try a press or check your own replays, and the [Dolphin test results](https://github.com/swizssbm/melee-powershield-windows) for Falco's lasers.
 
@@ -58,7 +60,7 @@ The **real replays** set only uses moments that came up in matches: Swiz's Slipp
 
 ## How accurate is it?
 
-The simulator gave the same answer as the real match in 99.0% of 10,380 Falco laser presses and 98.8% of 4,048 presses against other projectiles. Most of those lasers come from Swiz's Slippi folder. In everyone else's replays it is 97.0% of 2,056. The misses are mostly presses at the very edge of a window.
+The simulator gave the same answer as the real match in 99.9% of 10,381 Falco laser presses and 99.9% of 4,322 presses against other projectiles. Most of those lasers come from Swiz's Slippi folder. In everyone else's replays it is 99.8% of 2,041. For moments from real matches it starts from what the defender did in the 70 frames before the press, because a landing or a crouch can let a laser's front pass over them while its tail still reaches their shield.
 
 Which of Falco's lasers hit, pass by or get stopped by Link's shield was also compared with a test in the real game: 4,622 of 4,670 agree. 47 of the other 48 are dashes that had already turned into runs in that test, and one is unexplained (Donkey Kong dashing away).
 
@@ -130,7 +132,7 @@ These tables use six stances and average over every laser, including the ones th
 
 ### The scripts in `sweep/`
 
-They are here to show how it was done, not as a ready-made tool. They need the simulator with its character data as files, and that data belongs to the game, so it can't be included. They also need your own replays, and Python 3.12 or newer. `sweep.js` is the fast version of the simulator: instead of playing one laser position at a time, it works out the whole stretch of positions where a press reflects. `cover.js` builds on it and sorts shots into would hit, near miss and out of reach. `likely.py` is the attempt likelihood, `likelytest.py` its test on unseen replays, `weigh.py` the match weighting.
+They are here to show how it was done, not as a ready-made tool. They need the simulator with its character data as files, and that data belongs to the game, so it can't be included. They also need your own replays, and Python 3.12 or newer. `sweep.js` is the fast version of the simulator: instead of playing one laser position at a time, it works out the whole stretch of positions where a press reflects. `real.js` starts it from the recorded frames of a real match, and `realcheck.py` compares the results with what happened in that match. `cover.js` builds on it and sorts shots into would hit, near miss and out of reach. `likely.py` is the attempt likelihood, `likelytest.py` its test on unseen replays, `weigh.py` the match weighting.
 
 ## Credits
 
