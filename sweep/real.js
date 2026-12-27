@@ -36,5 +36,10 @@ function make(S,q,A){ const Ch=S.Ch,own=!A,R=own?turned(q):translate(S,q,A),H=R.
 async function run(c,rows,A){ const S=G.SS&&G.SS[c]||((G.SS||(G.SS={}))[c]=await W.load(c)); S.place(0); const T=G.ARCS.TT,out=new Float32Array(rows.length*T.length); rows.forEach((q,i)=>{ const z=make(S,q,A[q.who]),hp=Math.max(1,q.hp),at=i*T.length; if(!z){ out.fill(NaN,at,at+T.length); return }
   if(q.f){ G.ARC.real(S,z,q.f,T.map(t=>W.press(S,t,hp,q.dmg||3)),16,0).forEach((v,t)=>out[at+t]=v); return }
   const v=q.fox?7:5,age=Math.max(1,Math.round((-9-q.from)/v+1)),P=(q.fox?G.MATCH.FOXB:W.beam)(age<9?age:undefined),y=Math.round(q.y*1e4)/1e4,L=W.before(S,z.T,z.key,y,P.r,P); if(!L.length) return; const U=z.F.map(g=>W.body(g.H,y,P.r,P.v)),rel=P.v-z.T[z.key-1].gv; T.forEach((t,k)=>out[at+k]=W.reflect(L,z.F,U,W.press(S,t,hp),y,P)/rel) }); return out }
-G.REAL={make,translate,turned,kin,run};
+// the same moments with the shield at other healths: run() for each value in HP. Everything but the shield's size stays as it was. Returns moments x HP x techniques
+async function healths(c,rows,A,HP,TT){ const S=G.SS&&G.SS[c]||((G.SS||(G.SS={}))[c]=await W.load(c)); S.place(0); const n=HP.length*TT.length,out=new Float32Array(rows.length*n),PQ=new Map(),presses=dmg=>{ let Q=PQ.get(dmg); if(!Q) PQ.set(dmg,Q=HP.flatMap(h=>TT.map(t=>W.press(S,t,h,dmg)))); return Q };
+  rows.forEach((q,i)=>{ const z=make(S,q,A[q.who]),at=i*n; if(!z){ out.fill(NaN,at,at+n); return }
+    if(q.f){ G.ARC.real(S,z,q.f,presses(q.dmg||3),16,0).forEach((v,t)=>out[at+t]=v); return }
+    const v=q.fox?7:5,age=Math.max(1,Math.round((-9-q.from)/v+1)),P=(q.fox?G.MATCH.FOXB:W.beam)(age<9?age:undefined),y=Math.round(q.y*1e4)/1e4,L=W.before(S,z.T,z.key,y,P.r,P); if(!L.length) return; const U=z.F.map(g=>W.body(g.H,y,P.r,P.v)),rel=P.v-z.T[z.key-1].gv; presses(3).forEach((p,k)=>out[at+k]=W.reflect(L,z.F,U,p,y,P)/rel) }); return out }
+G.REAL={make,translate,turned,kin,run,healths};
 })(self);

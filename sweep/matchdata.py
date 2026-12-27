@@ -1,4 +1,4 @@
-# window-explorer/match-data.js: every simulated moment from real matches, packed small. Windows are one byte each, frames = 32*(code/254)^2, 255 = no data. usage: matchdata.py <project folder>
+# window-explorer/match-data.js and match-health.js: every simulated moment from real matches, packed small. Needs timing.py's timing.npz and healthrun.py's health/*.npy. Windows are one byte each, frames = 32*(code/254)^2, 255 = no data. usage: matchdata.py <project folder>
 import sys,zlib,base64,os; D=sys.argv[1]; sys.argv=sys.argv[:1]
 from weigh import *
 from outcome import outcomes
@@ -14,6 +14,14 @@ c=R.file.astype("category").cat.codes.to_numpy(); f=np.random.default_rng(5).per
 band=lambda e:np.select([e.isna()]+[e>=t for t in (2700,2500,2200,2000,1800)],[0,2700,2500,2200,2000,1800],1) # the page only needs the cutoffs, not anybody's rating
 o,first,gap=outcomes(R) # what was pressed and whether it worked: see outcome.py. +32 = a failed ZPS with Z first
 o=o+32*(np.array(first)=="Z")
-sit=dict(kind=(np.array([kinds.index(q) for q in R.k]),"u1"),who=(np.array([C.index(w) for w in R.who]),"u1"),post=(np.array([PO.index(p) for p in R.post]),"u1"),hp=(np.round(R.hp*4),"u1"),src=(typ,"u1"),de=(band(R.delo),"<u2"),ae=(band(R.aelo),"<u2"),stage=(R.stage.fillna(0),"<u2"),player=(np.array(who),"u1"),file=(f,"<u2"),p=(np.round(R.p*200),"u1"),old=(R.old.astype(int),"u1"),out=(o,"u1"))
-O=dict(chars=C,posts=PO,kinds=[KN[q] for q in kinds],n=len(R),V=pk(code(V5)),sit={n:pk(np.asarray(v).astype(t)) for n,(v,t) in sit.items()})
+W=np.load("timing.npz"); assert len(W["pl"])==len(R) # who pressed (a number in random order, no names), which press frames reflect, and when the projectile arrives. See timing.py
+spread=json.load(open("spread.json"))
+sit=dict(kind=(np.array([kinds.index(q) for q in R.k]),"u1"),who=(np.array([C.index(w) for w in R.who]),"u1"),post=(np.array([PO.index(p) for p in R.post]),"u1"),hp=(np.round(R.hp*4),"u1"),src=(typ,"u1"),de=(band(R.delo),"<u2"),ae=(band(R.aelo),"<u2"),stage=(R.stage.fillna(0),"<u2"),player=(np.array(who),"u1"),file=(f,"<u2"),p=(np.round(R.p*200),"u1"),old=(R.old.astype(int),"u1"),out=(o,"u1"),pl=(W["pl"],"<u2"),same=(W["same"],"u1"),at=(W["at"],"u1"),ht=(np.where((R.kind==55)&(R.y>=4.47)&(R.y<=20.78),1+(R.y.to_numpy()[:,None]>np.array([7.5,9.7,14.5,18])).sum(1),0),"u1"))
+O=dict(chars=C,posts=PO,kinds=[KN[q] for q in kinds],n=len(R),V=pk(code(V5)),when=pk(W["when"].astype("<u4").view("u1").reshape(-1,4).T),landed=round(float(((o&7)==2).sum()/np.isin(o&7,(2,4)).sum()),3),spread=spread,sit={n:pk(np.asarray(v).astype(t)) for n,(v,t) in sit.items()})
 open(D+"/window-explorer/match-data.js","w",encoding="utf-8").write("window.DATA="+json.dumps(O)+";\n"); print(len(R),"moments",round(os.path.getsize(D+"/window-explorer/match-data.js")/1e6,2),"MB",[(KN[q],int((R.k==q).sum()),round(R.p[R.k==q].sum())) for q in kinds])
+# the same moments at 12 shield healths, 60 down to 5: quarter frames (averages move by 0.003 at most), stored as the step from the shield health before it. The page loads this file only when it needs it
+if os.path.isdir("health"):
+    ix=np.load("rows.npy"); H=np.full((len(C),len(R),5,12),255,"u1")
+    for i,c in enumerate(C):
+        h=np.load(f"health/{c}.npy").astype("f4").transpose(0,2,1); assert h.shape==(len(ix),19,12); h5=np.stack([h[:,0],h[:,1],h[:,T.index("adt49")],h[:,T.index("adt94")],np.einsum("sth,t->sh",h[:,2:],a)],1); H[i,ix]=np.round(h5*4)
+    miss=np.setdiff1d(np.arange(len(R)),ix); d=H.astype("i2"); d[...,1:]-=H[...,:-1].astype("i2"); d=(d&255).astype("u1"); b=pk(d.transpose(3,2,1,0)); open(D+"/window-explorer/match-health.js","w",encoding="utf-8").write('window.HEALTH="'+b+'";\n'); print("health file",round(len(b)/1e6,2),"MB, moments without",len(miss))
