@@ -1,417 +1,443 @@
 ﻿projectile,attempts,character,normal,zps,adt49,adt94
-Pikachu's Thunder Jolt,29,average of 25,0.992,3.854,0.342,0.487
-Pikachu's Thunder Jolt,29,Bowser,0.172,1.662,0.185,0.138
-Pikachu's Thunder Jolt,29,Captain Falcon,1.003,4.284,0.377,0.58
-Pikachu's Thunder Jolt,29,Donkey Kong,0.935,1.927,0.228,0.096
-Pikachu's Thunder Jolt,29,Dr. Mario,0.894,4.039,0.591,0.807
-Pikachu's Thunder Jolt,29,Falco,0.561,3.423,0.529,0.765
-Pikachu's Thunder Jolt,29,Fox,0.681,3.791,0.413,0.638
-Pikachu's Thunder Jolt,29,Ganondorf,0.79,4.438,0.213,0.489
-Pikachu's Thunder Jolt,29,Ice Climbers,0.446,2.602,0.417,0.625
-Pikachu's Thunder Jolt,29,Jigglypuff,0.372,2.743,0.245,0.331
-Pikachu's Thunder Jolt,29,Kirby,1.189,4.066,0.249,0.421
-Pikachu's Thunder Jolt,29,Link,0.845,4.623,0.306,0.597
-Pikachu's Thunder Jolt,29,Luigi,1.034,5.11,0.523,0.702
-Pikachu's Thunder Jolt,29,Mario,0.976,4.159,0.592,0.81
-Pikachu's Thunder Jolt,29,Marth,1.928,4.283,0.258,0.175
-Pikachu's Thunder Jolt,29,Mewtwo,0.847,4.464,0.293,0.446
-Pikachu's Thunder Jolt,29,Mr. Game & Watch,0.551,2.826,0.114,0.039
-Pikachu's Thunder Jolt,29,Ness,1.196,4.217,0.263,0.4
-Pikachu's Thunder Jolt,29,Peach,1.411,5.018,0.334,0.558
-Pikachu's Thunder Jolt,29,Pichu,0.673,3.617,0.461,0.738
-Pikachu's Thunder Jolt,29,Pikachu,0.552,2.499,0.682,0.706
-Pikachu's Thunder Jolt,29,Roy,1.618,3.809,0.222,0.127
-Pikachu's Thunder Jolt,29,Samus,2.0,4.883,0.117,0.218
-Pikachu's Thunder Jolt,29,Sheik,1.782,5.307,0.217,0.551
-Pikachu's Thunder Jolt,29,Young Link,0.647,3.067,0.527,0.765
-Pikachu's Thunder Jolt,29,Zelda,1.695,5.494,0.206,0.455
-Luigi's fireball,38,average of 25,1.629,5.658,0.125,0.175
-Luigi's fireball,38,Bowser,0.942,4.746,0.12,0.052
-Luigi's fireball,38,Captain Falcon,1.569,5.144,0.145,0.183
-Luigi's fireball,38,Donkey Kong,2.644,6.102,0.141,0.057
-Luigi's fireball,38,Dr. Mario,0.845,4.189,0.178,0.28
-Luigi's fireball,38,Falco,1.353,5.28,0.183,0.307
-Luigi's fireball,38,Fox,1.277,5.317,0.197,0.278
-Luigi's fireball,38,Ganondorf,1.918,6.184,0.068,0.135
-Luigi's fireball,38,Ice Climbers,0.69,4.494,0.155,0.25
-Luigi's fireball,38,Jigglypuff,0.57,4.485,0.085,0.096
-Luigi's fireball,38,Kirby,0.73,6.374,0.091,0.127
-Luigi's fireball,38,Link,1.25,5.351,0.081,0.137
-Luigi's fireball,38,Luigi,1.133,5.219,0.206,0.313
-Luigi's fireball,38,Mario,0.904,4.274,0.18,0.286
-Luigi's fireball,38,Marth,3.822,7.171,0.134,0.185
-Luigi's fireball,38,Mewtwo,1.997,6.026,0.089,0.121
-Luigi's fireball,38,Mr. Game & Watch,1.193,5.397,0.07,0.06
-Luigi's fireball,38,Ness,2.133,6.952,0.09,0.134
-Luigi's fireball,38,Peach,2.12,6.795,0.093,0.176
-Luigi's fireball,38,Pichu,1.17,5.042,0.12,0.201
-Luigi's fireball,38,Pikachu,0.503,3.536,0.262,0.275
-Luigi's fireball,38,Roy,3.233,6.745,0.113,0.166
-Luigi's fireball,38,Samus,2.254,5.925,0.058,0.101
-Luigi's fireball,38,Sheik,2.464,7.93,0.073,0.074
-Luigi's fireball,38,Young Link,0.75,4.003,0.135,0.237
-Luigi's fireball,38,Zelda,3.258,8.771,0.052,0.14
-Link's bomb,193,average of 25,1.203,3.903,0.277,0.367
-Link's bomb,193,Bowser,0.687,3.54,0.246,0.09
-Link's bomb,193,Captain Falcon,1.169,3.788,0.269,0.379
-Link's bomb,193,Donkey Kong,1.647,4.192,0.211,0.066
-Link's bomb,193,Dr. Mario,0.84,3.333,0.404,0.521
-Link's bomb,193,Falco,1.087,3.607,0.446,0.571
-Link's bomb,193,Fox,1.222,3.592,0.416,0.53
-Link's bomb,193,Ganondorf,1.169,4.525,0.159,0.276
-Link's bomb,193,Ice Climbers,0.62,3.219,0.381,0.523
-Link's bomb,193,Jigglypuff,0.46,2.716,0.22,0.238
-Link's bomb,193,Kirby,1.048,4.147,0.206,0.318
-Link's bomb,193,Link,1.076,3.882,0.26,0.446
-Link's bomb,193,Luigi,1.094,4.284,0.423,0.531
-Link's bomb,193,Mario,0.878,3.387,0.404,0.53
-Link's bomb,193,Marth,2.263,5.297,0.263,0.258
-Link's bomb,193,Mewtwo,0.811,3.645,0.216,0.37
-Link's bomb,193,Mr. Game & Watch,0.608,2.518,0.147,0.131
-Link's bomb,193,Ness,1.302,3.941,0.212,0.345
-Link's bomb,193,Peach,1.576,4.586,0.208,0.351
-Link's bomb,193,Pichu,0.933,3.568,0.32,0.473
-Link's bomb,193,Pikachu,0.906,2.948,0.349,0.394
-Link's bomb,193,Roy,2.168,4.844,0.23,0.273
-Link's bomb,193,Samus,1.575,4.363,0.146,0.26
-Link's bomb,193,Sheik,2.141,5.624,0.183,0.412
-Link's bomb,193,Young Link,0.63,2.551,0.446,0.61
-Link's bomb,193,Zelda,2.15,5.487,0.147,0.275
-Dr. Mario's pill,946,average of 25,1.324,4.258,0.235,0.315
-Dr. Mario's pill,946,Bowser,0.555,3.69,0.142,0.132
-Dr. Mario's pill,946,Captain Falcon,1.189,4.383,0.293,0.421
-Dr. Mario's pill,946,Donkey Kong,1.781,4.995,0.212,0.114
-Dr. Mario's pill,946,Dr. Mario,0.969,3.187,0.354,0.427
-Dr. Mario's pill,946,Falco,0.978,4.006,0.397,0.535
-Dr. Mario's pill,946,Fox,1.044,3.941,0.386,0.48
-Dr. Mario's pill,946,Ganondorf,0.952,4.669,0.162,0.342
-Dr. Mario's pill,946,Ice Climbers,0.643,2.92,0.292,0.375
-Dr. Mario's pill,946,Jigglypuff,0.393,2.801,0.17,0.222
-Dr. Mario's pill,946,Kirby,0.955,4.199,0.145,0.237
-Dr. Mario's pill,946,Link,0.877,3.949,0.231,0.403
-Dr. Mario's pill,946,Luigi,1.188,3.893,0.354,0.442
-Dr. Mario's pill,946,Mario,0.922,3.106,0.355,0.424
-Dr. Mario's pill,946,Marth,3.492,7.121,0.153,0.191
-Dr. Mario's pill,946,Mewtwo,1.072,4.078,0.203,0.293
-Dr. Mario's pill,946,Mr. Game & Watch,0.659,2.489,0.138,0.124
-Dr. Mario's pill,946,Ness,1.401,4.325,0.161,0.259
-Dr. Mario's pill,946,Peach,1.639,4.905,0.188,0.336
-Dr. Mario's pill,946,Pichu,0.9,3.126,0.261,0.353
-Dr. Mario's pill,946,Pikachu,0.743,2.643,0.289,0.304
-Dr. Mario's pill,946,Roy,2.783,5.791,0.177,0.193
-Dr. Mario's pill,946,Samus,2.602,6.133,0.125,0.22
-Dr. Mario's pill,946,Sheik,2.294,6.6,0.209,0.35
-Dr. Mario's pill,946,Young Link,0.554,2.547,0.36,0.449
-Dr. Mario's pill,946,Zelda,2.513,6.96,0.11,0.252
-Samus's super missile,595,average of 25,1.1,3.515,0.521,0.596
-Samus's super missile,595,Bowser,0.263,1.878,0.311,0.18
-Samus's super missile,595,Captain Falcon,1.027,3.3,0.616,0.797
-Samus's super missile,595,Donkey Kong,0.778,2.237,0.524,0.159
-Samus's super missile,595,Dr. Mario,0.395,2.72,0.704,0.67
-Samus's super missile,595,Falco,0.659,2.777,0.806,0.959
-Samus's super missile,595,Fox,0.747,3.345,0.77,0.904
-Samus's super missile,595,Ganondorf,1.062,3.505,0.438,0.693
-Samus's super missile,595,Ice Climbers,0.339,2.548,0.559,0.63
-Samus's super missile,595,Jigglypuff,0.177,2.53,0.269,0.221
-Samus's super missile,595,Kirby,0.877,4.825,0.309,0.385
-Samus's super missile,595,Link,0.811,3.015,0.566,0.793
-Samus's super missile,595,Luigi,0.748,3.354,0.756,0.823
-Samus's super missile,595,Mario,0.421,2.792,0.716,0.704
-Samus's super missile,595,Marth,3.739,5.965,0.555,0.686
-Samus's super missile,595,Mewtwo,0.58,2.69,0.439,0.623
-Samus's super missile,595,Mr. Game & Watch,0.401,2.479,0.257,0.105
-Samus's super missile,595,Ness,1.01,4.065,0.4,0.482
-Samus's super missile,595,Peach,1.282,3.727,0.499,0.723
-Samus's super missile,595,Pichu,0.366,3.177,0.454,0.465
-Samus's super missile,595,Pikachu,0.898,3.492,0.567,0.525
-Samus's super missile,595,Roy,3.398,5.495,0.566,0.658
-Samus's super missile,595,Samus,2.597,4.746,0.442,0.691
-Samus's super missile,595,Sheik,2.336,6.163,0.421,0.678
-Samus's super missile,595,Young Link,0.426,2.028,0.739,0.771
-Samus's super missile,595,Zelda,2.171,5.03,0.342,0.579
-Yoshi's egg,62,average of 25,1.044,2.965,0.328,0.404
-Yoshi's egg,62,Bowser,0.492,3.242,0.196,0.23
-Yoshi's egg,62,Captain Falcon,0.956,3.226,0.369,0.516
-Yoshi's egg,62,Donkey Kong,1.494,3.571,0.301,0.203
-Yoshi's egg,62,Dr. Mario,0.801,2.054,0.421,0.526
-Yoshi's egg,62,Falco,0.621,2.603,0.449,0.469
-Yoshi's egg,62,Fox,0.922,2.639,0.403,0.433
-Yoshi's egg,62,Ganondorf,0.903,3.557,0.255,0.398
-Yoshi's egg,62,Ice Climbers,0.526,1.775,0.4,0.46
-Yoshi's egg,62,Jigglypuff,0.367,1.498,0.324,0.367
-Yoshi's egg,62,Kirby,0.761,2.411,0.258,0.422
-Yoshi's egg,62,Link,0.675,2.958,0.354,0.473
-Yoshi's egg,62,Luigi,0.806,2.662,0.433,0.457
-Yoshi's egg,62,Mario,0.836,2.114,0.42,0.535
-Yoshi's egg,62,Marth,2.815,5.301,0.229,0.271
-Yoshi's egg,62,Mewtwo,0.559,2.438,0.329,0.415
-Yoshi's egg,62,Mr. Game & Watch,0.644,2.076,0.245,0.256
-Yoshi's egg,62,Ness,1.139,2.864,0.234,0.377
-Yoshi's egg,62,Peach,1.256,3.629,0.331,0.444
-Yoshi's egg,62,Pichu,0.838,2.199,0.47,0.496
-Yoshi's egg,62,Pikachu,0.666,1.816,0.314,0.341
-Yoshi's egg,62,Roy,2.387,4.849,0.199,0.242
-Yoshi's egg,62,Samus,1.948,4.523,0.166,0.25
-Yoshi's egg,62,Sheik,1.643,4.442,0.329,0.561
-Yoshi's egg,62,Young Link,0.567,1.698,0.517,0.529
-Yoshi's egg,62,Zelda,1.477,3.978,0.262,0.431
-Samus's homing missile,23,average of 25,1.569,4.395,0.315,0.383
-Samus's homing missile,23,Bowser,0.576,2.98,0.279,0.035
-Samus's homing missile,23,Captain Falcon,1.5,4.148,0.343,0.37
-Samus's homing missile,23,Donkey Kong,1.513,3.197,0.258,0.048
-Samus's homing missile,23,Dr. Mario,0.961,3.726,0.448,0.525
-Samus's homing missile,23,Falco,1.486,3.934,0.547,0.695
-Samus's homing missile,23,Fox,1.305,3.917,0.496,0.642
-Samus's homing missile,23,Ganondorf,1.574,4.639,0.231,0.329
-Samus's homing missile,23,Ice Climbers,0.625,3.363,0.365,0.575
-Samus's homing missile,23,Jigglypuff,0.314,3.431,0.183,0.078
-Samus's homing missile,23,Kirby,1.622,6.028,0.232,0.293
-Samus's homing missile,23,Link,1.449,4.192,0.271,0.473
-Samus's homing missile,23,Luigi,1.718,5.431,0.448,0.618
-Samus's homing missile,23,Mario,1.048,3.856,0.45,0.533
-Samus's homing missile,23,Marth,2.312,4.908,0.336,0.353
-Samus's homing missile,23,Mewtwo,1.622,4.82,0.284,0.421
-Samus's homing missile,23,Mr. Game & Watch,1.164,3.247,0.103,0.046
-Samus's homing missile,23,Ness,1.58,4.358,0.247,0.352
-Samus's homing missile,23,Peach,2.413,5.135,0.257,0.418
-Samus's homing missile,23,Pichu,0.767,4.382,0.292,0.376
-Samus's homing missile,23,Pikachu,0.849,3.774,0.412,0.482
-Samus's homing missile,23,Roy,2.612,4.982,0.324,0.329
-Samus's homing missile,23,Samus,2.932,5.816,0.215,0.33
-Samus's homing missile,23,Sheik,3.163,6.319,0.254,0.343
-Samus's homing missile,23,Young Link,0.765,2.946,0.428,0.623
-Samus's homing missile,23,Zelda,3.356,6.346,0.184,0.294
-Young Link's bomb,112,average of 25,1.714,4.8,0.17,0.266
-Young Link's bomb,112,Bowser,1.227,5.264,0.136,0.103
-Young Link's bomb,112,Captain Falcon,1.892,4.983,0.108,0.225
-Young Link's bomb,112,Donkey Kong,2.527,6.017,0.118,0.097
-Young Link's bomb,112,Dr. Mario,1.587,4.219,0.208,0.351
-Young Link's bomb,112,Falco,1.425,4.434,0.192,0.225
-Young Link's bomb,112,Fox,1.521,4.309,0.181,0.225
-Young Link's bomb,112,Ganondorf,1.835,5.389,0.103,0.172
-Young Link's bomb,112,Ice Climbers,1.384,4.23,0.276,0.394
-Young Link's bomb,112,Jigglypuff,0.771,3.014,0.158,0.313
-Young Link's bomb,112,Kirby,1.022,3.942,0.128,0.255
-Young Link's bomb,112,Link,1.286,4.617,0.159,0.336
-Young Link's bomb,112,Luigi,1.827,5.402,0.221,0.282
-Young Link's bomb,112,Mario,1.649,4.291,0.211,0.353
-Young Link's bomb,112,Marth,2.691,6.469,0.139,0.18
-Young Link's bomb,112,Mewtwo,1.021,4.287,0.145,0.286
-Young Link's bomb,112,Mr. Game & Watch,1.083,3.891,0.153,0.212
-Young Link's bomb,112,Ness,1.995,5.165,0.137,0.251
-Young Link's bomb,112,Peach,2.314,5.601,0.142,0.234
-Young Link's bomb,112,Pichu,2.16,4.936,0.253,0.466
-Young Link's bomb,112,Pikachu,0.767,2.448,0.243,0.218
-Young Link's bomb,112,Roy,2.538,5.663,0.121,0.19
-Young Link's bomb,112,Samus,1.772,5.111,0.103,0.154
-Young Link's bomb,112,Sheik,2.646,6.4,0.13,0.362
-Young Link's bomb,112,Young Link,1.213,3.609,0.384,0.599
-Young Link's bomb,112,Zelda,2.695,6.309,0.099,0.155
-Ice Climbers' ice block,199,average of 25,1.639,4.468,0.182,0.287
-Ice Climbers' ice block,199,Bowser,1.576,4.814,0.078,0.067
-Ice Climbers' ice block,199,Captain Falcon,1.874,4.689,0.143,0.228
-Ice Climbers' ice block,199,Donkey Kong,2.31,5.138,0.093,0.088
-Ice Climbers' ice block,199,Dr. Mario,2.052,4.535,0.295,0.379
-Ice Climbers' ice block,199,Falco,1.477,4.17,0.22,0.307
-Ice Climbers' ice block,199,Fox,1.415,4.05,0.216,0.33
-Ice Climbers' ice block,199,Ganondorf,1.89,4.991,0.103,0.169
-Ice Climbers' ice block,199,Ice Climbers,1.484,4.08,0.29,0.444
-Ice Climbers' ice block,199,Jigglypuff,0.682,3.099,0.186,0.407
-Ice Climbers' ice block,199,Kirby,1.014,3.795,0.149,0.318
-Ice Climbers' ice block,199,Link,1.648,4.527,0.151,0.258
-Ice Climbers' ice block,199,Luigi,2.41,5.472,0.272,0.402
-Ice Climbers' ice block,199,Mario,2.087,4.579,0.292,0.376
-Ice Climbers' ice block,199,Marth,1.082,4.642,0.155,0.361
-Ice Climbers' ice block,199,Mewtwo,1.612,4.614,0.13,0.232
-Ice Climbers' ice block,199,Mr. Game & Watch,0.606,3.212,0.16,0.184
-Ice Climbers' ice block,199,Ness,1.797,4.669,0.154,0.281
-Ice Climbers' ice block,199,Peach,2.57,5.52,0.154,0.237
-Ice Climbers' ice block,199,Pichu,2.227,4.749,0.256,0.335
-Ice Climbers' ice block,199,Pikachu,0.508,2.341,0.274,0.277
-Ice Climbers' ice block,199,Roy,1.282,4.424,0.165,0.417
-Ice Climbers' ice block,199,Samus,0.524,3.902,0.087,0.158
-Ice Climbers' ice block,199,Sheik,2.434,5.756,0.122,0.203
-Ice Climbers' ice block,199,Young Link,1.508,3.773,0.299,0.54
-Ice Climbers' ice block,199,Zelda,2.911,6.164,0.115,0.192
-Mario's fireball,97,average of 25,1.918,5.165,0.22,0.344
-Mario's fireball,97,Bowser,1.308,4.616,0.113,0.117
-Mario's fireball,97,Captain Falcon,1.957,4.778,0.207,0.309
-Mario's fireball,97,Donkey Kong,2.731,5.319,0.176,0.145
-Mario's fireball,97,Dr. Mario,1.583,4.937,0.324,0.413
-Mario's fireball,97,Falco,1.789,4.761,0.244,0.343
-Mario's fireball,97,Fox,1.58,4.728,0.238,0.36
-Mario's fireball,97,Ganondorf,1.905,5.023,0.129,0.269
-Mario's fireball,97,Ice Climbers,1.165,4.026,0.33,0.498
-Mario's fireball,97,Jigglypuff,0.563,3.766,0.225,0.35
-Mario's fireball,97,Kirby,1.062,4.629,0.165,0.358
-Mario's fireball,97,Link,1.834,5.037,0.255,0.423
-Mario's fireball,97,Luigi,2.265,5.983,0.3,0.411
-Mario's fireball,97,Mario,1.631,5.017,0.324,0.418
-Mario's fireball,97,Marth,3.333,6.622,0.172,0.371
-Mario's fireball,97,Mewtwo,1.754,4.977,0.22,0.325
-Mario's fireball,97,Mr. Game & Watch,0.906,4.187,0.159,0.215
-Mario's fireball,97,Ness,2.486,5.94,0.134,0.309
-Mario's fireball,97,Peach,2.452,5.958,0.175,0.32
-Mario's fireball,97,Pichu,1.983,5.386,0.281,0.479
-Mario's fireball,97,Pikachu,0.816,3.554,0.221,0.296
-Mario's fireball,97,Roy,3.313,6.407,0.161,0.368
-Mario's fireball,97,Samus,1.858,5.274,0.099,0.253
-Mario's fireball,97,Sheik,3.089,7.479,0.229,0.409
-Mario's fireball,97,Young Link,1.295,3.838,0.476,0.583
-Mario's fireball,97,Zelda,3.285,6.881,0.132,0.262
-Link's boomerang,53,average of 25,1.042,2.618,0.586,0.588
-Link's boomerang,53,Bowser,0.335,1.948,0.584,0.234
-Link's boomerang,53,Captain Falcon,1.064,2.801,0.602,0.631
-Link's boomerang,53,Donkey Kong,0.612,1.654,0.442,0.189
-Link's boomerang,53,Dr. Mario,0.912,2.345,0.695,0.67
-Link's boomerang,53,Falco,0.837,2.304,0.774,0.811
-Link's boomerang,53,Fox,0.897,2.573,0.734,0.749
-Link's boomerang,53,Ganondorf,1.032,3.023,0.545,0.611
-Link's boomerang,53,Ice Climbers,0.884,2.333,0.657,0.708
-Link's boomerang,53,Jigglypuff,0.373,1.66,0.524,0.494
-Link's boomerang,53,Kirby,0.824,2.646,0.506,0.576
-Link's boomerang,53,Link,1.103,2.686,0.598,0.694
-Link's boomerang,53,Luigi,0.973,2.448,0.753,0.784
-Link's boomerang,53,Mario,0.999,2.443,0.696,0.679
-Link's boomerang,53,Marth,1.735,3.373,0.612,0.579
-Link's boomerang,53,Mewtwo,0.958,2.382,0.572,0.642
-Link's boomerang,53,Mr. Game & Watch,0.516,1.54,0.306,0.226
-Link's boomerang,53,Ness,1.601,3.188,0.54,0.611
-Link's boomerang,53,Peach,1.241,2.992,0.569,0.618
-Link's boomerang,53,Pichu,1.108,2.77,0.551,0.565
-Link's boomerang,53,Pikachu,0.528,1.692,0.605,0.584
-Link's boomerang,53,Roy,1.834,3.308,0.577,0.527
-Link's boomerang,53,Samus,1.331,3.433,0.529,0.625
-Link's boomerang,53,Sheik,1.98,4.37,0.494,0.558
-Link's boomerang,53,Young Link,0.886,1.948,0.658,0.702
-Link's boomerang,53,Zelda,1.483,3.587,0.53,0.626
-Samus's Charge Shot,19,average of 25,1.275,3.155,0.663,0.804
-Samus's Charge Shot,19,Bowser,0.381,2.097,0.481,0.328
-Samus's Charge Shot,19,Captain Falcon,1.505,3.484,0.694,0.953
-Samus's Charge Shot,19,Donkey Kong,0.9,2.265,0.456,0.212
-Samus's Charge Shot,19,Dr. Mario,0.999,2.608,0.823,0.978
-Samus's Charge Shot,19,Falco,1.105,2.911,0.798,1.019
-Samus's Charge Shot,19,Fox,1.132,3.341,0.742,0.979
-Samus's Charge Shot,19,Ganondorf,1.329,3.289,0.582,0.84
-Samus's Charge Shot,19,Ice Climbers,0.877,2.636,0.759,0.898
-Samus's Charge Shot,19,Jigglypuff,0.623,2.456,0.582,0.723
-Samus's Charge Shot,19,Kirby,1.12,3.533,0.569,0.71
-Samus's Charge Shot,19,Link,1.271,3.333,0.686,0.899
-Samus's Charge Shot,19,Luigi,1.077,2.878,0.779,0.94
-Samus's Charge Shot,19,Mario,1.033,2.648,0.823,0.979
-Samus's Charge Shot,19,Marth,2.329,3.992,0.633,0.771
-Samus's Charge Shot,19,Mewtwo,1.142,3.068,0.541,0.759
-Samus's Charge Shot,19,Mr. Game & Watch,0.634,2.183,0.554,0.596
-Samus's Charge Shot,19,Ness,1.312,3.668,0.598,0.74
-Samus's Charge Shot,19,Peach,1.848,4.082,0.724,0.913
-Samus's Charge Shot,19,Pichu,0.902,2.438,0.684,0.855
-Samus's Charge Shot,19,Pikachu,0.746,2.455,0.788,0.85
-Samus's Charge Shot,19,Roy,2.167,3.67,0.715,0.801
-Samus's Charge Shot,19,Samus,2.01,3.877,0.608,0.818
-Samus's Charge Shot,19,Sheik,2.027,4.836,0.464,0.688
-Samus's Charge Shot,19,Young Link,1.135,2.468,0.833,0.99
-Samus's Charge Shot,19,Zelda,2.284,4.663,0.667,0.868
-Peach's turnip,428,average of 25,1.974,4.812,0.395,0.553
-Peach's turnip,428,Bowser,1.397,4.464,0.3,0.227
-Peach's turnip,428,Captain Falcon,2.005,5.214,0.407,0.603
-Peach's turnip,428,Donkey Kong,2.25,4.843,0.321,0.24
-Peach's turnip,428,Dr. Mario,1.648,3.883,0.558,0.726
-Peach's turnip,428,Falco,1.711,4.64,0.478,0.658
-Peach's turnip,428,Fox,1.743,4.819,0.465,0.632
-Peach's turnip,428,Ganondorf,1.918,5.22,0.306,0.509
-Peach's turnip,428,Ice Climbers,1.384,3.699,0.478,0.683
-Peach's turnip,428,Jigglypuff,1.302,3.811,0.363,0.532
-Peach's turnip,428,Kirby,1.694,4.71,0.294,0.46
-Peach's turnip,428,Link,1.741,4.585,0.414,0.664
-Peach's turnip,428,Luigi,1.837,4.689,0.535,0.707
-Peach's turnip,428,Mario,1.706,3.952,0.558,0.731
-Peach's turnip,428,Marth,3.053,6.098,0.343,0.441
-Peach's turnip,428,Mewtwo,1.741,4.572,0.294,0.5
-Peach's turnip,428,Mr. Game & Watch,1.376,3.927,0.267,0.391
-Peach's turnip,428,Ness,2.337,5.288,0.315,0.512
-Peach's turnip,428,Peach,2.336,5.599,0.394,0.61
-Peach's turnip,428,Pichu,1.95,4.451,0.493,0.71
-Peach's turnip,428,Pikachu,1.305,3.3,0.521,0.583
-Peach's turnip,428,Roy,3.032,5.904,0.368,0.478
-Peach's turnip,428,Samus,2.649,5.952,0.263,0.431
-Peach's turnip,428,Sheik,3.273,7.36,0.297,0.579
-Peach's turnip,428,Young Link,1.543,3.495,0.627,0.827
-Peach's turnip,428,Zelda,2.415,5.838,0.224,0.38
-Young Link's boomerang,30,average of 25,1.75,3.691,0.373,0.523
-Young Link's boomerang,30,Bowser,1.169,3.642,0.207,0.089
-Young Link's boomerang,30,Captain Falcon,1.904,3.689,0.322,0.489
-Young Link's boomerang,30,Donkey Kong,2.036,4.068,0.2,0.132
-Young Link's boomerang,30,Dr. Mario,1.666,3.375,0.459,0.671
-Young Link's boomerang,30,Falco,1.724,3.548,0.33,0.516
-Young Link's boomerang,30,Fox,1.777,3.56,0.367,0.469
-Young Link's boomerang,30,Ganondorf,1.831,4.091,0.206,0.397
-Young Link's boomerang,30,Ice Climbers,1.59,3.644,0.525,0.721
-Young Link's boomerang,30,Jigglypuff,0.667,2.245,0.504,0.611
-Young Link's boomerang,30,Kirby,1.153,3.178,0.384,0.558
-Young Link's boomerang,30,Link,1.572,3.461,0.39,0.649
-Young Link's boomerang,30,Luigi,1.789,4.219,0.445,0.599
-Young Link's boomerang,30,Mario,1.784,3.506,0.459,0.67
-Young Link's boomerang,30,Marth,2.171,4.292,0.476,0.528
-Young Link's boomerang,30,Mewtwo,1.304,3.343,0.305,0.502
-Young Link's boomerang,30,Mr. Game & Watch,1.456,3.364,0.237,0.333
-Young Link's boomerang,30,Ness,1.956,3.891,0.366,0.594
-Young Link's boomerang,30,Peach,2.459,4.232,0.349,0.513
-Young Link's boomerang,30,Pichu,1.821,3.686,0.435,0.631
-Young Link's boomerang,30,Pikachu,0.725,1.993,0.361,0.433
-Young Link's boomerang,30,Roy,2.192,4.037,0.504,0.547
-Young Link's boomerang,30,Samus,2.057,4.176,0.377,0.586
-Young Link's boomerang,30,Sheik,2.764,5.016,0.267,0.579
-Young Link's boomerang,30,Young Link,1.458,3.151,0.621,0.812
-Young Link's boomerang,30,Zelda,2.735,4.86,0.237,0.442
-Falco's laser,8891,average of 25,1.439,2.697,1.206,1.168
-Falco's laser,8891,Bowser,0.611,2.075,0.921,0.726
-Falco's laser,8891,Captain Falcon,1.791,3.099,1.289,1.364
-Falco's laser,8891,Donkey Kong,1.742,3.141,1.173,1.071
-Falco's laser,8891,Dr. Mario,0.934,2.158,1.227,1.153
-Falco's laser,8891,Falco,1.347,2.628,1.33,1.349
-Falco's laser,8891,Fox,1.718,3.333,1.327,1.39
-Falco's laser,8891,Ganondorf,2.011,3.076,1.255,1.376
-Falco's laser,8891,Ice Climbers,0.977,2.038,1.213,1.185
-Falco's laser,8891,Jigglypuff,0.854,2.356,1.051,0.886
-Falco's laser,8891,Kirby,1.255,3.05,1.109,1.032
-Falco's laser,8891,Link,1.468,2.526,1.283,1.35
-Falco's laser,8891,Luigi,1.377,2.477,1.329,1.337
-Falco's laser,8891,Mario,0.912,2.104,1.216,1.146
-Falco's laser,8891,Marth,2.924,3.995,1.249,1.245
-Falco's laser,8891,Mewtwo,1.232,2.365,1.215,1.236
-Falco's laser,8891,Mr. Game & Watch,0.417,1.246,1.178,0.582
-Falco's laser,8891,Ness,1.031,2.535,1.13,1.071
-Falco's laser,8891,Peach,1.753,2.904,1.271,1.346
-Falco's laser,8891,Pichu,0.554,2.218,0.993,0.881
-Falco's laser,8891,Pikachu,1.114,2.46,1.176,1.041
-Falco's laser,8891,Roy,3.194,4.253,1.276,1.27
-Falco's laser,8891,Samus,2.163,3.189,1.282,1.384
-Falco's laser,8891,Sheik,1.738,3.204,1.165,1.228
-Falco's laser,8891,Young Link,0.974,2.001,1.265,1.247
-Falco's laser,8891,Zelda,1.888,2.985,1.217,1.311
-Fox's laser,184,average of 25,1.458,2.325,1.408,1.37
-Fox's laser,184,Bowser,0.623,1.793,1.218,1.081
-Fox's laser,184,Captain Falcon,1.783,2.55,1.506,1.514
-Fox's laser,184,Donkey Kong,0.905,2.031,1.339,1.113
-Fox's laser,184,Dr. Mario,1.217,2.079,1.408,1.405
-Fox's laser,184,Falco,1.444,2.102,1.435,1.457
-Fox's laser,184,Fox,1.532,2.238,1.441,1.462
-Fox's laser,184,Ganondorf,1.674,2.445,1.428,1.522
-Fox's laser,184,Ice Climbers,1.167,1.912,1.387,1.396
-Fox's laser,184,Jigglypuff,1.333,2.857,1.347,1.219
-Fox's laser,184,Kirby,1.634,2.744,1.313,1.26
-Fox's laser,184,Link,1.625,2.334,1.481,1.473
-Fox's laser,184,Luigi,1.497,2.141,1.405,1.446
-Fox's laser,184,Mario,1.233,2.096,1.408,1.404
-Fox's laser,184,Marth,2.237,3.017,1.504,1.478
-Fox's laser,184,Mewtwo,1.589,2.293,1.365,1.424
-Fox's laser,184,Mr. Game & Watch,0.78,1.539,1.493,1.02
-Fox's laser,184,Ness,1.469,2.334,1.354,1.371
-Fox's laser,184,Peach,1.754,2.426,1.481,1.476
-Fox's laser,184,Pichu,0.995,2.226,1.344,1.241
-Fox's laser,184,Pikachu,1.195,2.113,1.343,1.194
-Fox's laser,184,Roy,2.113,2.879,1.453,1.423
-Fox's laser,184,Samus,1.726,2.518,1.487,1.559
-Fox's laser,184,Sheik,1.84,2.771,1.386,1.382
-Fox's laser,184,Young Link,1.355,2.025,1.447,1.448
-Fox's laser,184,Zelda,1.722,2.659,1.426,1.491
+Young Link's arrow,52,average of 25,1.511,4.954,0.616,0.689
+Young Link's arrow,52,Bowser,0.21,2.633,0.509,0.685
+Young Link's arrow,52,Captain Falcon,1.398,3.511,0.847,1.081
+Young Link's arrow,52,Donkey Kong,2.108,4.098,0.697,0.898
+Young Link's arrow,52,Dr. Mario,0.641,4.978,0.772,0.6
+Young Link's arrow,52,Falco,1.539,4.945,0.558,0.643
+Young Link's arrow,52,Fox,1.761,5.969,0.572,0.755
+Young Link's arrow,52,Ganondorf,0.911,3.273,0.622,1.097
+Young Link's arrow,52,Ice Climbers,0.225,4.444,0.523,0.422
+Young Link's arrow,52,Jigglypuff,0.603,4.756,0.309,0.275
+Young Link's arrow,52,Kirby,0.827,5.921,0.335,0.284
+Young Link's arrow,52,Link,0.688,3.79,0.631,0.893
+Young Link's arrow,52,Luigi,1.69,5.445,0.77,0.98
+Young Link's arrow,52,Mario,0.665,5.036,0.772,0.6
+Young Link's arrow,52,Marth,4.763,7.774,0.404,0.481
+Young Link's arrow,52,Mewtwo,0.933,4.695,0.45,0.783
+Young Link's arrow,52,Mr. Game & Watch,0.43,2.169,1.602,0.993
+Young Link's arrow,52,Ness,1.661,6.414,0.357,0.429
+Young Link's arrow,52,Peach,1.928,5.506,0.645,0.933
+Young Link's arrow,52,Pichu,0.507,4.607,0.586,0.437
+Young Link's arrow,52,Pikachu,1.202,4.131,0.496,0.343
+Young Link's arrow,52,Roy,4.427,7.538,0.485,0.6
+Young Link's arrow,52,Samus,3.638,6.196,0.418,0.546
+Young Link's arrow,52,Sheik,2.164,6.828,0.612,0.995
+Young Link's arrow,52,Young Link,0.35,3.648,0.864,0.614
+Young Link's arrow,52,Zelda,2.513,5.533,0.559,0.869
+Luigi's fireball,79,average of 25,1.746,5.697,0.141,0.229
+Luigi's fireball,79,Bowser,0.649,3.675,0.069,0.031
+Luigi's fireball,79,Captain Falcon,1.43,5.564,0.106,0.281
+Luigi's fireball,79,Donkey Kong,2.475,5.564,0.122,0.077
+Luigi's fireball,79,Dr. Mario,0.941,4.167,0.215,0.336
+Luigi's fireball,79,Falco,1.041,4.739,0.181,0.314
+Luigi's fireball,79,Fox,1.013,5.455,0.177,0.287
+Luigi's fireball,79,Ganondorf,1.702,6.021,0.052,0.226
+Luigi's fireball,79,Ice Climbers,0.617,3.955,0.144,0.244
+Luigi's fireball,79,Jigglypuff,2.322,6.347,0.043,0.065
+Luigi's fireball,79,Kirby,2.955,8.593,0.048,0.079
+Luigi's fireball,79,Link,1.021,4.896,0.069,0.154
+Luigi's fireball,79,Luigi,1.21,5.669,0.25,0.372
+Luigi's fireball,79,Mario,1.006,4.258,0.215,0.339
+Luigi's fireball,79,Marth,4.209,7.748,0.177,0.27
+Luigi's fireball,79,Mewtwo,1.479,5.152,0.066,0.13
+Luigi's fireball,79,Mr. Game & Watch,0.464,1.953,0.666,0.796
+Luigi's fireball,79,Ness,2.18,7.645,0.055,0.109
+Luigi's fireball,79,Peach,1.82,6.825,0.075,0.206
+Luigi's fireball,79,Pichu,1.268,4.871,0.107,0.206
+Luigi's fireball,79,Pikachu,0.854,4.263,0.248,0.257
+Luigi's fireball,79,Roy,3.847,7.335,0.143,0.245
+Luigi's fireball,79,Samus,3.323,7.185,0.064,0.164
+Luigi's fireball,79,Sheik,2.57,8.629,0.044,0.089
+Luigi's fireball,79,Young Link,0.605,3.408,0.143,0.285
+Luigi's fireball,79,Zelda,2.652,8.521,0.041,0.174
+Dr. Mario's pill,1681,average of 25,1.472,4.761,0.303,0.404
+Dr. Mario's pill,1681,Bowser,0.579,3.664,0.158,0.198
+Dr. Mario's pill,1681,Captain Falcon,1.291,4.965,0.272,0.408
+Dr. Mario's pill,1681,Donkey Kong,2.179,5.876,0.201,0.137
+Dr. Mario's pill,1681,Dr. Mario,1.022,3.665,0.426,0.514
+Dr. Mario's pill,1681,Falco,1.239,4.59,0.432,0.569
+Dr. Mario's pill,1681,Fox,1.269,4.537,0.438,0.632
+Dr. Mario's pill,1681,Ganondorf,1.153,5.094,0.173,0.338
+Dr. Mario's pill,1681,Ice Climbers,0.689,3.409,0.35,0.452
+Dr. Mario's pill,1681,Jigglypuff,0.926,3.85,0.315,0.39
+Dr. Mario's pill,1681,Kirby,1.339,4.813,0.354,0.418
+Dr. Mario's pill,1681,Link,1.049,4.612,0.28,0.448
+Dr. Mario's pill,1681,Luigi,1.188,4.296,0.425,0.542
+Dr. Mario's pill,1681,Mario,0.955,3.634,0.406,0.502
+Dr. Mario's pill,1681,Marth,3.782,7.929,0.145,0.231
+Dr. Mario's pill,1681,Mewtwo,1.061,4.371,0.235,0.356
+Dr. Mario's pill,1681,Mr. Game & Watch,0.471,1.939,0.573,0.523
+Dr. Mario's pill,1681,Ness,1.446,5.053,0.21,0.328
+Dr. Mario's pill,1681,Peach,1.887,5.617,0.256,0.432
+Dr. Mario's pill,1681,Pichu,0.964,3.666,0.376,0.474
+Dr. Mario's pill,1681,Pikachu,0.738,2.936,0.361,0.408
+Dr. Mario's pill,1681,Roy,2.8,6.095,0.171,0.246
+Dr. Mario's pill,1681,Samus,2.939,7.181,0.147,0.282
+Dr. Mario's pill,1681,Sheik,2.487,6.96,0.29,0.473
+Dr. Mario's pill,1681,Young Link,0.811,3.246,0.454,0.55
+Dr. Mario's pill,1681,Zelda,2.534,7.028,0.116,0.256
+Pikachu's Thunder Jolt,132,average of 25,1.354,4.257,0.306,0.473
+Pikachu's Thunder Jolt,132,Bowser,0.414,2.977,0.086,0.221
+Pikachu's Thunder Jolt,132,Captain Falcon,1.143,4.8,0.308,0.609
+Pikachu's Thunder Jolt,132,Donkey Kong,1.319,3.521,0.281,0.174
+Pikachu's Thunder Jolt,132,Dr. Mario,0.944,3.42,0.524,0.701
+Pikachu's Thunder Jolt,132,Falco,0.619,3.411,0.373,0.582
+Pikachu's Thunder Jolt,132,Fox,0.836,3.845,0.304,0.549
+Pikachu's Thunder Jolt,132,Ganondorf,1.037,4.689,0.209,0.519
+Pikachu's Thunder Jolt,132,Ice Climbers,0.393,2.735,0.289,0.493
+Pikachu's Thunder Jolt,132,Jigglypuff,1.501,4.057,0.109,0.277
+Pikachu's Thunder Jolt,132,Kirby,2.353,5.435,0.143,0.254
+Pikachu's Thunder Jolt,132,Link,0.773,3.862,0.266,0.555
+Pikachu's Thunder Jolt,132,Luigi,1.079,4.139,0.437,0.643
+Pikachu's Thunder Jolt,132,Mario,1.012,3.506,0.515,0.705
+Pikachu's Thunder Jolt,132,Marth,3.024,6.503,0.105,0.175
+Pikachu's Thunder Jolt,132,Mewtwo,0.707,3.538,0.134,0.292
+Pikachu's Thunder Jolt,132,Mr. Game & Watch,0.58,1.861,1.311,1.13
+Pikachu's Thunder Jolt,132,Ness,1.742,4.966,0.087,0.253
+Pikachu's Thunder Jolt,132,Peach,1.6,4.827,0.322,0.583
+Pikachu's Thunder Jolt,132,Pichu,1.04,3.652,0.37,0.609
+Pikachu's Thunder Jolt,132,Pikachu,0.879,3.101,0.407,0.488
+Pikachu's Thunder Jolt,132,Roy,2.811,6.307,0.089,0.188
+Pikachu's Thunder Jolt,132,Samus,3.331,7.116,0.065,0.161
+Pikachu's Thunder Jolt,132,Sheik,2.238,6.036,0.185,0.498
+Pikachu's Thunder Jolt,132,Young Link,0.596,2.489,0.512,0.654
+Pikachu's Thunder Jolt,132,Zelda,1.88,5.643,0.226,0.516
+Samus's homing missile,181,average of 25,1.837,5.276,0.187,0.33
+Samus's homing missile,181,Bowser,0.469,3.444,0.044,0.101
+Samus's homing missile,181,Captain Falcon,1.573,5.317,0.204,0.484
+Samus's homing missile,181,Donkey Kong,1.428,3.875,0.126,0.122
+Samus's homing missile,181,Dr. Mario,1.156,4.381,0.302,0.506
+Samus's homing missile,181,Falco,0.862,3.776,0.194,0.359
+Samus's homing missile,181,Fox,0.907,4.484,0.152,0.337
+Samus's homing missile,181,Ganondorf,1.767,5.848,0.111,0.424
+Samus's homing missile,181,Ice Climbers,0.638,3.47,0.09,0.239
+Samus's homing missile,181,Jigglypuff,3.003,6.652,0.015,0.067
+Samus's homing missile,181,Kirby,4.017,8.321,0.014,0.039
+Samus's homing missile,181,Link,0.862,4.462,0.118,0.339
+Samus's homing missile,181,Luigi,1.525,5.193,0.252,0.438
+Samus's homing missile,181,Mario,1.252,4.495,0.305,0.507
+Samus's homing missile,181,Marth,3.791,7.523,0.062,0.181
+Samus's homing missile,181,Mewtwo,1.038,4.731,0.053,0.103
+Samus's homing missile,181,Mr. Game & Watch,0.868,2.537,1.442,1.463
+Samus's homing missile,181,Ness,2.446,6.517,0.025,0.062
+Samus's homing missile,181,Peach,1.838,5.475,0.188,0.414
+Samus's homing missile,181,Pichu,1.711,5.142,0.156,0.341
+Samus's homing missile,181,Pikachu,0.964,3.857,0.2,0.282
+Samus's homing missile,181,Roy,3.56,7.178,0.056,0.163
+Samus's homing missile,181,Samus,3.814,7.884,0.058,0.136
+Samus's homing missile,181,Sheik,3.292,7.651,0.091,0.302
+Samus's homing missile,181,Young Link,0.575,3.039,0.276,0.485
+Samus's homing missile,181,Zelda,2.572,6.646,0.125,0.367
+Yoshi's egg,151,average of 25,1.195,3.385,0.359,0.436
+Yoshi's egg,151,Bowser,0.551,3.501,0.219,0.27
+Yoshi's egg,151,Captain Falcon,1.005,3.535,0.428,0.592
+Yoshi's egg,151,Donkey Kong,1.669,4.227,0.341,0.297
+Yoshi's egg,151,Dr. Mario,0.807,2.279,0.451,0.513
+Yoshi's egg,151,Falco,0.728,3.097,0.411,0.466
+Yoshi's egg,151,Fox,0.834,2.959,0.376,0.445
+Yoshi's egg,151,Ganondorf,0.96,3.772,0.317,0.519
+Yoshi's egg,151,Ice Climbers,0.646,2.073,0.384,0.463
+Yoshi's egg,151,Jigglypuff,0.977,2.359,0.279,0.342
+Yoshi's egg,151,Kirby,1.351,3.238,0.261,0.364
+Yoshi's egg,151,Link,0.638,3.043,0.391,0.492
+Yoshi's egg,151,Luigi,0.989,3.002,0.44,0.502
+Yoshi's egg,151,Mario,0.864,2.293,0.454,0.521
+Yoshi's egg,151,Marth,3.184,6.218,0.186,0.261
+Yoshi's egg,151,Mewtwo,0.585,2.913,0.291,0.388
+Yoshi's egg,151,Mr. Game & Watch,0.621,1.539,0.946,0.798
+Yoshi's egg,151,Ness,1.205,3.518,0.224,0.345
+Yoshi's egg,151,Peach,1.19,3.797,0.359,0.491
+Yoshi's egg,151,Pichu,0.923,2.351,0.432,0.481
+Yoshi's egg,151,Pikachu,0.746,2.163,0.317,0.335
+Yoshi's egg,151,Roy,2.774,5.657,0.175,0.241
+Yoshi's egg,151,Samus,2.976,6.452,0.151,0.264
+Yoshi's egg,151,Sheik,1.652,4.856,0.331,0.565
+Yoshi's egg,151,Young Link,0.529,1.627,0.511,0.502
+Yoshi's egg,151,Zelda,1.466,4.167,0.291,0.447
+Young Link's bomb,683,average of 25,1.708,4.62,0.314,0.446
+Young Link's bomb,683,Bowser,0.74,3.483,0.186,0.166
+Young Link's bomb,683,Captain Falcon,1.493,4.659,0.268,0.459
+Young Link's bomb,683,Donkey Kong,1.698,4.029,0.224,0.146
+Young Link's bomb,683,Dr. Mario,1.298,3.869,0.429,0.597
+Young Link's bomb,683,Falco,1.187,4.09,0.368,0.518
+Young Link's bomb,683,Fox,1.379,4.575,0.327,0.478
+Young Link's bomb,683,Ganondorf,1.698,5.024,0.214,0.386
+Young Link's bomb,683,Ice Climbers,0.932,3.517,0.327,0.499
+Young Link's bomb,683,Jigglypuff,2.087,4.875,0.268,0.408
+Young Link's bomb,683,Kirby,2.403,5.559,0.314,0.422
+Young Link's bomb,683,Link,1.088,4.134,0.272,0.479
+Young Link's bomb,683,Luigi,1.537,4.558,0.403,0.554
+Young Link's bomb,683,Mario,1.393,3.989,0.43,0.602
+Young Link's bomb,683,Marth,3.173,6.301,0.181,0.291
+Young Link's bomb,683,Mewtwo,1.116,4.12,0.171,0.318
+Young Link's bomb,683,Mr. Game & Watch,0.741,2.553,1.076,1.102
+Young Link's bomb,683,Ness,2.213,5.445,0.164,0.307
+Young Link's bomb,683,Peach,1.973,5.183,0.271,0.466
+Young Link's bomb,683,Pichu,1.61,4.297,0.374,0.563
+Young Link's bomb,683,Pikachu,1.032,3.094,0.4,0.438
+Young Link's bomb,683,Roy,2.881,5.92,0.191,0.309
+Young Link's bomb,683,Samus,2.544,6.123,0.141,0.261
+Young Link's bomb,683,Sheik,3.043,6.895,0.214,0.438
+Young Link's bomb,683,Young Link,0.921,3.18,0.457,0.654
+Young Link's bomb,683,Zelda,2.525,6.015,0.168,0.286
+Ice Climbers' ice block,257,average of 25,1.688,4.502,0.197,0.303
+Ice Climbers' ice block,257,Bowser,1.576,4.813,0.078,0.067
+Ice Climbers' ice block,257,Captain Falcon,1.881,4.702,0.146,0.232
+Ice Climbers' ice block,257,Donkey Kong,2.309,5.136,0.093,0.088
+Ice Climbers' ice block,257,Dr. Mario,2.051,4.533,0.296,0.38
+Ice Climbers' ice block,257,Falco,1.473,4.193,0.234,0.324
+Ice Climbers' ice block,257,Fox,1.4,4.028,0.228,0.347
+Ice Climbers' ice block,257,Ganondorf,1.966,5.093,0.111,0.183
+Ice Climbers' ice block,257,Ice Climbers,1.484,4.078,0.29,0.445
+Ice Climbers' ice block,257,Jigglypuff,1.053,3.484,0.191,0.413
+Ice Climbers' ice block,257,Kirby,1.467,4.242,0.165,0.33
+Ice Climbers' ice block,257,Link,1.629,4.517,0.155,0.259
+Ice Climbers' ice block,257,Luigi,2.402,5.425,0.287,0.421
+Ice Climbers' ice block,257,Mario,2.087,4.579,0.292,0.376
+Ice Climbers' ice block,257,Marth,1.238,4.663,0.171,0.394
+Ice Climbers' ice block,257,Mewtwo,1.612,4.614,0.13,0.232
+Ice Climbers' ice block,257,Mr. Game & Watch,0.746,3.214,0.335,0.321
+Ice Climbers' ice block,257,Ness,1.797,4.669,0.154,0.281
+Ice Climbers' ice block,257,Peach,2.586,5.553,0.181,0.264
+Ice Climbers' ice block,257,Pichu,2.225,4.73,0.264,0.339
+Ice Climbers' ice block,257,Pikachu,0.536,2.368,0.281,0.286
+Ice Climbers' ice block,257,Roy,1.29,4.422,0.166,0.418
+Ice Climbers' ice block,257,Samus,0.581,3.907,0.1,0.169
+Ice Climbers' ice block,257,Sheik,2.422,5.701,0.161,0.255
+Ice Climbers' ice block,257,Young Link,1.481,3.732,0.31,0.55
+Ice Climbers' ice block,257,Zelda,2.911,6.163,0.115,0.192
+Link's boomerang,122,average of 25,1.26,3.36,0.586,0.66
+Link's boomerang,122,Bowser,0.329,1.755,0.507,0.211
+Link's boomerang,122,Captain Falcon,1.203,3.404,0.644,0.755
+Link's boomerang,122,Donkey Kong,0.623,1.741,0.422,0.181
+Link's boomerang,122,Dr. Mario,0.964,3.153,0.695,0.764
+Link's boomerang,122,Falco,0.646,2.381,0.692,0.777
+Link's boomerang,122,Fox,0.79,2.733,0.65,0.731
+Link's boomerang,122,Ganondorf,1.229,3.575,0.593,0.733
+Link's boomerang,122,Ice Climbers,0.663,2.509,0.569,0.667
+Link's boomerang,122,Jigglypuff,1.456,4.054,0.431,0.476
+Link's boomerang,122,Kirby,2.135,5.215,0.414,0.501
+Link's boomerang,122,Link,0.88,2.882,0.589,0.728
+Link's boomerang,122,Luigi,1.151,3.448,0.701,0.805
+Link's boomerang,122,Mario,1.043,3.245,0.696,0.772
+Link's boomerang,122,Marth,2.522,4.692,0.614,0.705
+Link's boomerang,122,Mewtwo,0.842,2.78,0.456,0.579
+Link's boomerang,122,Mr. Game & Watch,0.121,1.198,0.882,1.143
+Link's boomerang,122,Ness,2.305,4.709,0.468,0.573
+Link's boomerang,122,Peach,1.208,3.355,0.617,0.727
+Link's boomerang,122,Pichu,1.34,4.023,0.568,0.638
+Link's boomerang,122,Pikachu,0.812,2.558,0.621,0.622
+Link's boomerang,122,Roy,2.219,4.222,0.577,0.654
+Link's boomerang,122,Samus,2.125,4.565,0.522,0.68
+Link's boomerang,122,Sheik,2.664,5.777,0.479,0.635
+Link's boomerang,122,Young Link,0.694,2.099,0.666,0.749
+Link's boomerang,122,Zelda,1.536,3.919,0.564,0.693
+Samus's super missile,4893,average of 25,1.903,4.998,0.413,0.535
+Samus's super missile,4893,Bowser,1.052,3.483,0.28,0.219
+Samus's super missile,4893,Captain Falcon,1.53,4.678,0.431,0.631
+Samus's super missile,4893,Donkey Kong,2.14,4.82,0.375,0.198
+Samus's super missile,4893,Dr. Mario,0.93,3.871,0.511,0.595
+Samus's super missile,4893,Falco,1.312,4.213,0.531,0.681
+Samus's super missile,4893,Fox,1.452,4.516,0.615,0.744
+Samus's super missile,4893,Ganondorf,2.123,5.391,0.324,0.575
+Samus's super missile,4893,Ice Climbers,0.805,3.664,0.374,0.498
+Samus's super missile,4893,Jigglypuff,2.14,6.715,0.169,0.223
+Samus's super missile,4893,Kirby,1.89,6.445,0.304,0.353
+Samus's super missile,4893,Link,1.221,3.86,0.451,0.676
+Samus's super missile,4893,Luigi,1.498,4.564,0.607,0.761
+Samus's super missile,4893,Mario,0.979,3.972,0.52,0.616
+Samus's super missile,4893,Marth,5.194,8.096,0.338,0.583
+Samus's super missile,4893,Mewtwo,1.306,4.106,0.299,0.476
+Samus's super missile,4893,Mr. Game & Watch,0.435,1.743,0.767,0.626
+Samus's super missile,4893,Ness,2.16,6.101,0.261,0.374
+Samus's super missile,4893,Peach,1.936,4.943,0.428,0.627
+Samus's super missile,4893,Pichu,0.809,4.249,0.338,0.406
+Samus's super missile,4893,Pikachu,1.795,4.791,0.493,0.524
+Samus's super missile,4893,Roy,4.142,6.915,0.414,0.58
+Samus's super missile,4893,Samus,3.939,6.667,0.335,0.607
+Samus's super missile,4893,Sheik,3.665,8.894,0.298,0.561
+Samus's super missile,4893,Young Link,0.823,2.91,0.545,0.681
+Samus's super missile,4893,Zelda,2.294,5.336,0.327,0.551
+Mario's fireball,133,average of 25,1.973,5.176,0.254,0.365
+Mario's fireball,133,Bowser,1.308,4.616,0.113,0.117
+Mario's fireball,133,Captain Falcon,1.957,4.778,0.207,0.309
+Mario's fireball,133,Donkey Kong,2.731,5.319,0.176,0.145
+Mario's fireball,133,Dr. Mario,1.583,4.937,0.324,0.413
+Mario's fireball,133,Falco,1.795,4.77,0.248,0.347
+Mario's fireball,133,Fox,1.58,4.728,0.238,0.36
+Mario's fireball,133,Ganondorf,1.905,5.023,0.129,0.269
+Mario's fireball,133,Ice Climbers,1.166,4.027,0.33,0.499
+Mario's fireball,133,Jigglypuff,1.289,4.673,0.208,0.33
+Mario's fireball,133,Kirby,1.907,5.744,0.147,0.319
+Mario's fireball,133,Link,1.801,4.971,0.264,0.437
+Mario's fireball,133,Luigi,2.265,5.983,0.3,0.411
+Mario's fireball,133,Mario,1.631,5.017,0.324,0.418
+Mario's fireball,133,Marth,3.333,6.622,0.172,0.371
+Mario's fireball,133,Mewtwo,1.754,4.977,0.22,0.325
+Mario's fireball,133,Mr. Game & Watch,0.542,2.306,1.027,0.747
+Mario's fireball,133,Ness,2.486,5.94,0.134,0.309
+Mario's fireball,133,Peach,2.386,5.914,0.174,0.318
+Mario's fireball,133,Pichu,1.98,5.369,0.277,0.482
+Mario's fireball,133,Pikachu,0.854,3.56,0.223,0.292
+Mario's fireball,133,Roy,3.313,6.407,0.161,0.368
+Mario's fireball,133,Samus,2.122,5.572,0.111,0.263
+Mario's fireball,133,Sheik,3.089,7.479,0.229,0.409
+Mario's fireball,133,Young Link,1.261,3.8,0.48,0.593
+Mario's fireball,133,Zelda,3.285,6.881,0.132,0.262
+Link's bomb,571,average of 25,1.987,5.114,0.357,0.492
+Link's bomb,571,Bowser,0.845,3.675,0.211,0.143
+Link's bomb,571,Captain Falcon,1.63,4.588,0.339,0.561
+Link's bomb,571,Donkey Kong,1.971,4.284,0.302,0.115
+Link's bomb,571,Dr. Mario,1.361,4.727,0.45,0.616
+Link's bomb,571,Falco,1.175,3.8,0.39,0.527
+Link's bomb,571,Fox,1.391,4.417,0.361,0.547
+Link's bomb,571,Ganondorf,1.836,5.12,0.295,0.503
+Link's bomb,571,Ice Climbers,0.758,3.87,0.33,0.517
+Link's bomb,571,Jigglypuff,2.475,6.66,0.189,0.296
+Link's bomb,571,Kirby,3.013,7.378,0.274,0.368
+Link's bomb,571,Link,1.085,4.027,0.311,0.577
+Link's bomb,571,Luigi,1.846,5.504,0.458,0.606
+Link's bomb,571,Mario,1.43,4.822,0.451,0.62
+Link's bomb,571,Marth,4.484,7.303,0.247,0.425
+Link's bomb,571,Mewtwo,1.194,4.258,0.173,0.371
+Link's bomb,571,Mr. Game & Watch,0.705,2.43,1.558,1.316
+Link's bomb,571,Ness,3.222,6.65,0.154,0.303
+Link's bomb,571,Peach,1.743,4.875,0.338,0.549
+Link's bomb,571,Pichu,1.721,5.665,0.346,0.524
+Link's bomb,571,Pikachu,1.811,4.464,0.374,0.433
+Link's bomb,571,Roy,3.989,6.709,0.233,0.385
+Link's bomb,571,Samus,2.992,5.829,0.234,0.415
+Link's bomb,571,Sheik,4.057,8.32,0.205,0.499
+Link's bomb,571,Young Link,0.685,2.882,0.508,0.736
+Link's bomb,571,Zelda,2.253,5.593,0.191,0.339
+Samus's Charge Shot,208,average of 25,1.64,3.899,0.615,0.777
+Samus's Charge Shot,208,Bowser,0.568,2.465,0.294,0.15
+Samus's Charge Shot,208,Captain Falcon,1.572,3.845,0.627,0.884
+Samus's Charge Shot,208,Donkey Kong,1.088,3.003,0.305,0.185
+Samus's Charge Shot,208,Dr. Mario,1.298,3.357,0.76,0.915
+Samus's Charge Shot,208,Falco,1.154,3.135,0.677,0.857
+Samus's Charge Shot,208,Fox,1.259,3.534,0.651,0.822
+Samus's Charge Shot,208,Ganondorf,1.586,3.901,0.513,0.781
+Samus's Charge Shot,208,Ice Climbers,0.888,2.876,0.62,0.781
+Samus's Charge Shot,208,Jigglypuff,2.212,4.866,0.536,0.658
+Samus's Charge Shot,208,Kirby,2.779,5.806,0.574,0.727
+Samus's Charge Shot,208,Link,1.222,3.338,0.62,0.838
+Samus's Charge Shot,208,Luigi,1.422,3.973,0.68,0.855
+Samus's Charge Shot,208,Mario,1.363,3.426,0.76,0.912
+Samus's Charge Shot,208,Marth,2.688,4.984,0.648,0.869
+Samus's Charge Shot,208,Mewtwo,1.33,3.657,0.456,0.627
+Samus's Charge Shot,208,Mr. Game & Watch,0.647,1.668,1.072,1.34
+Samus's Charge Shot,208,Ness,2.276,5.165,0.507,0.664
+Samus's Charge Shot,208,Peach,1.823,4.151,0.646,0.848
+Samus's Charge Shot,208,Pichu,1.437,3.874,0.669,0.835
+Samus's Charge Shot,208,Pikachu,1.262,3.173,0.694,0.73
+Samus's Charge Shot,208,Roy,2.605,4.769,0.663,0.894
+Samus's Charge Shot,208,Samus,2.478,4.711,0.575,0.8
+Samus's Charge Shot,208,Sheik,2.956,6.423,0.446,0.674
+Samus's Charge Shot,208,Young Link,0.985,2.564,0.783,0.978
+Samus's Charge Shot,208,Zelda,2.11,4.819,0.592,0.805
+Peach's turnip,1748,average of 25,2.166,5.042,0.464,0.616
+Peach's turnip,1748,Bowser,1.545,4.663,0.298,0.288
+Peach's turnip,1748,Captain Falcon,1.928,5.112,0.436,0.637
+Peach's turnip,1748,Donkey Kong,2.164,5.207,0.378,0.322
+Peach's turnip,1748,Dr. Mario,1.712,3.974,0.591,0.765
+Peach's turnip,1748,Falco,1.725,4.597,0.546,0.703
+Peach's turnip,1748,Fox,1.82,4.943,0.519,0.699
+Peach's turnip,1748,Ganondorf,2.043,5.742,0.371,0.596
+Peach's turnip,1748,Ice Climbers,1.433,3.677,0.503,0.691
+Peach's turnip,1748,Jigglypuff,2.346,4.97,0.433,0.594
+Peach's turnip,1748,Kirby,2.646,5.62,0.379,0.524
+Peach's turnip,1748,Link,1.745,4.552,0.467,0.686
+Peach's turnip,1748,Luigi,1.881,4.534,0.604,0.75
+Peach's turnip,1748,Mario,1.724,3.966,0.595,0.772
+Peach's turnip,1748,Marth,3.57,6.903,0.362,0.528
+Peach's turnip,1748,Mewtwo,1.795,4.752,0.31,0.524
+Peach's turnip,1748,Mr. Game & Watch,1.15,2.752,1.039,1.035
+Peach's turnip,1748,Ness,2.495,5.486,0.348,0.528
+Peach's turnip,1748,Peach,2.265,5.539,0.384,0.592
+Peach's turnip,1748,Pichu,1.873,4.327,0.545,0.732
+Peach's turnip,1748,Pikachu,2.16,4.094,0.657,0.738
+Peach's turnip,1748,Roy,3.37,6.548,0.379,0.504
+Peach's turnip,1748,Samus,3.447,7.219,0.214,0.367
+Peach's turnip,1748,Sheik,3.405,7.578,0.322,0.577
+Peach's turnip,1748,Young Link,1.474,3.44,0.68,0.847
+Peach's turnip,1748,Zelda,2.433,5.856,0.231,0.392
+Young Link's boomerang,118,average of 25,1.709,3.872,0.558,0.711
+Young Link's boomerang,118,Bowser,0.69,2.578,0.381,0.132
+Young Link's boomerang,118,Captain Falcon,1.642,3.952,0.562,0.761
+Young Link's boomerang,118,Donkey Kong,1.332,2.927,0.252,0.133
+Young Link's boomerang,118,Dr. Mario,1.424,3.378,0.685,0.877
+Young Link's boomerang,118,Falco,1.142,3.2,0.593,0.742
+Young Link's boomerang,118,Fox,1.358,3.542,0.561,0.73
+Young Link's boomerang,118,Ganondorf,1.643,4.097,0.473,0.684
+Young Link's boomerang,118,Ice Climbers,1.01,2.984,0.571,0.765
+Young Link's boomerang,118,Jigglypuff,2.613,4.943,0.506,0.63
+Young Link's boomerang,118,Kirby,4.202,7.18,0.424,0.576
+Young Link's boomerang,118,Link,1.212,3.494,0.547,0.807
+Young Link's boomerang,118,Luigi,1.536,4.008,0.608,0.782
+Young Link's boomerang,118,Mario,1.525,3.486,0.687,0.879
+Young Link's boomerang,118,Marth,2.309,4.363,0.586,0.764
+Young Link's boomerang,118,Mewtwo,1.181,3.508,0.388,0.616
+Young Link's boomerang,118,Mr. Game & Watch,0.666,2.409,1.044,1.28
+Young Link's boomerang,118,Ness,2.051,4.417,0.445,0.633
+Young Link's boomerang,118,Peach,1.951,4.217,0.594,0.773
+Young Link's boomerang,118,Pichu,1.647,3.82,0.598,0.775
+Young Link's boomerang,118,Pikachu,1.012,2.609,0.636,0.641
+Young Link's boomerang,118,Roy,2.226,4.064,0.633,0.783
+Young Link's boomerang,118,Samus,2.221,4.52,0.504,0.719
+Young Link's boomerang,118,Sheik,2.675,5.508,0.454,0.703
+Young Link's boomerang,118,Young Link,1.055,2.712,0.763,0.945
+Young Link's boomerang,118,Zelda,2.413,4.889,0.447,0.657
+Falco's laser,66334,average of 25,1.504,2.769,1.239,1.216
+Falco's laser,66334,Bowser,0.58,1.946,0.977,0.742
+Falco's laser,66334,Captain Falcon,1.746,3.339,1.265,1.336
+Falco's laser,66334,Donkey Kong,2.383,4.437,1.104,1.164
+Falco's laser,66334,Dr. Mario,1.093,2.178,1.325,1.252
+Falco's laser,66334,Falco,1.563,3.018,1.275,1.329
+Falco's laser,66334,Fox,1.542,2.729,1.354,1.436
+Falco's laser,66334,Ganondorf,1.837,2.96,1.223,1.315
+Falco's laser,66334,Ice Climbers,1.169,2.027,1.33,1.343
+Falco's laser,66334,Jigglypuff,1.147,3.2,1.253,1.07
+Falco's laser,66334,Kirby,1.281,2.962,1.148,1.064
+Falco's laser,66334,Link,1.335,2.238,1.322,1.4
+Falco's laser,66334,Luigi,1.471,2.509,1.36,1.39
+Falco's laser,66334,Mario,0.986,2.071,1.279,1.224
+Falco's laser,66334,Marth,3.319,4.422,1.269,1.299
+Falco's laser,66334,Mewtwo,1.264,2.343,1.203,1.241
+Falco's laser,66334,Mr. Game & Watch,0.54,1.371,1.186,0.616
+Falco's laser,66334,Ness,1.016,2.486,1.154,1.101
+Falco's laser,66334,Peach,1.634,2.644,1.289,1.363
+Falco's laser,66334,Pichu,0.551,2.222,1.031,0.929
+Falco's laser,66334,Pikachu,1.258,2.469,1.296,1.206
+Falco's laser,66334,Roy,2.644,3.587,1.254,1.258
+Falco's laser,66334,Samus,2.4,3.521,1.289,1.371
+Falco's laser,66334,Sheik,1.881,3.294,1.189,1.269
+Falco's laser,66334,Young Link,1.073,2.262,1.386,1.363
+Falco's laser,66334,Zelda,1.89,2.984,1.217,1.312
+Fox's laser,385,average of 25,1.336,2.226,1.353,1.295
+Fox's laser,385,Bowser,0.628,1.929,1.235,1.08
+Fox's laser,385,Captain Falcon,1.603,2.484,1.465,1.446
+Fox's laser,385,Donkey Kong,0.865,2.119,1.356,1.111
+Fox's laser,385,Dr. Mario,1.109,1.891,1.34,1.3
+Fox's laser,385,Falco,1.327,2.108,1.411,1.369
+Fox's laser,385,Fox,1.365,2.114,1.382,1.377
+Fox's laser,385,Ganondorf,1.635,2.487,1.425,1.499
+Fox's laser,385,Ice Climbers,1.131,1.814,1.324,1.302
+Fox's laser,385,Jigglypuff,1.234,2.61,1.275,1.144
+Fox's laser,385,Kirby,1.357,2.298,1.227,1.148
+Fox's laser,385,Link,1.5,2.303,1.451,1.413
+Fox's laser,385,Luigi,1.347,2.043,1.366,1.37
+Fox's laser,385,Mario,1.129,1.897,1.33,1.286
+Fox's laser,385,Marth,2.126,2.968,1.477,1.426
+Fox's laser,385,Mewtwo,1.453,2.192,1.349,1.34
+Fox's laser,385,Mr. Game & Watch,0.659,1.387,1.282,0.906
+Fox's laser,385,Ness,1.266,2.119,1.271,1.273
+Fox's laser,385,Peach,1.551,2.406,1.435,1.415
+Fox's laser,385,Pichu,0.886,1.921,1.207,1.111
+Fox's laser,385,Pikachu,1.072,1.892,1.24,1.11
+Fox's laser,385,Roy,1.862,2.729,1.397,1.333
+Fox's laser,385,Samus,1.721,2.732,1.446,1.494
+Fox's laser,385,Sheik,1.641,2.656,1.348,1.321
+Fox's laser,385,Young Link,1.282,1.9,1.375,1.339
+Fox's laser,385,Zelda,1.641,2.658,1.412,1.462
