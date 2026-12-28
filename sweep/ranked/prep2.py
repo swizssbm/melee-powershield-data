@@ -1,7 +1,7 @@
 # which games of a group to use: every game once (it can be in both players' character folders), singles between two people, and none we already have.
 # usage: python -I prep2.py <group: dr|df|pr|pf = diamond or platinum, all but Falco's folders or Falco's> -> use_<group>.json (full paths), heads_<group>.json (name -> archive, players, ranks ...)
 import os,sys,json,collections,time,concurrent.futures as cf; DATA=os.environ.get("RK_DATA","../rkdata"); sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))); from heads import head
-G=["rest","falco","dr","df","pf","pr"]; g=sys.argv[1]; T=time.time(); R=dict(d="diamond-diamond",p="platinum-platinum")[g[0]]; A=sorted(f[5:-5] for f in os.listdir(".") if f.startswith("list_") and f.endswith(".json") and R in f and "YLINK" not in f and ("FALCO" in f)==(g[1]=="f")); DIRS=[x for x in os.listdir(DATA) if R in x]
+G=["rest","falco","dr","df","pf","pr","xr","xf","yr","yf","zr","zf"]; g=sys.argv[1]; T=time.time(); R=dict(d="diamond-diamond",p="platinum-platinum",x="master-diamond",y="master-platinum",z="diamond-platinum")[g[0]]; A=sorted(f[5:-5] for f in os.listdir(".") if f.startswith("list_") and f.endswith(".json") and R in f and "YLINK" not in f and ("FALCO" in f)==(g[1]=="f")); DIRS=[x for x in os.listdir(DATA) if R in x]
 have={}; sh={}
 for o in [o for o in G if o!=g and os.path.exists(f"heads_{o}.json")]:
     H=json.load(open(f"heads_{o}.json")); have.update(H); sh.update({h["sha"]:n for n,h in H.items()})

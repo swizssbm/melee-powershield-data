@@ -6,7 +6,7 @@ from scanio import batches
 from sit import C as COLS,SL
 from sitjson import rows
 T=time.time(); S=os.environ.get("RK_LISTS","../rk")+"/"; HD={}
-for g in ("rest","falco","dr","df","pf","pr"):
+for g in ("rest","falco","dr","df","pf","pr","xr","xf","yr","yf","zr","zf"):
     if os.path.exists(S+f"heads_{g}.json"): HD.update(json.load(open(S+f"heads_{g}.json")))
 O=os.environ.get("RKOUT","."); os.makedirs(O+"/rkq",exist_ok=True); [os.remove(f) for f in glob.glob(O+"/rkq/*.json")]
 LO,HI=-1.5,16; pr=[];tx=[];ts=[];zz=[];bt={}; games=0; mod=0; M=[]; Q=[]; nq=0; no=dict(hist=0,when=0,shape=0); allm=0; OKS=(14,15,16,17,18,20,21,39,40,41,42,43); sim=[]; seen=set()

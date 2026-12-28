@@ -11,6 +11,6 @@ for p in P:
     n+=len(m)
 for f,x in J.items(): json.dump([g,x] if f in ("pr_rk_9.json","zz_zip_9.json") else x,open(f,"w"))
 pickle.dump(bt,open("btns_9.pkl","wb")); m=pd.concat(M,ignore_index=True)
-for c in ("rank","arank"): # a side without a name gets its rank from the file's name when both sides have the same one
-    e=m[c]==""; m.loc[e,c]=[p.split("-")[0].capitalize() if len(set(p.split("-")))==1 else "" for p in m.pair[e]]; assert (m[c]!="").all()
+from scanio import sides
+e=((m["rank"]=="")|(m.arank=="")).to_numpy(); print("a side without a name",int(e.sum())); z=[sides(p,[a,b]) for p,a,b in zip(m.pair[e],m["rank"][e],m.arank[e])]; m.loc[e,"rank"]=[x[0] for x in z]; m.loc[e,"arank"]=[x[1] for x in z]; assert (m["rank"]!="").all() and (m.arank!="").all()
 m.to_pickle("moments.pkl"); json.dump(at,open("rkq_from.json","w")); print("games",g,"moments",n,"sets",k,"same moment twice",int(m.duplicated(["file","i","n"]).sum())); print(m.kind.value_counts().to_dict())

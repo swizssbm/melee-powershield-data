@@ -1,14 +1,14 @@
 # how likely every ranked press was an attempt. Three versions side by side: now = the model as it is (fitted on the older replays), all = fitted again on everything, ranked = fitted on ranked games alone.
 # usage: rklikely.py prep, then "fit <falco|slow> <now|all|ranked>" for all six (they can run side by side), then "fit fox <...>" (it starts from Falco's timing), then rklikely.py join -> likely.pkl, rk_scored.pkl, rk_fits.pkl
 import pickle,sys,time,pandas as pd,numpy as np; W=sys.argv[1]; A=sys.argv[2:]; sys.argv=["x"]
-import tags,likely; from likely import *
+import tags,likely; from likely import *; from scanio import sides
 T0=time.time(); NM=("ranked",) # rktest.py: ranked games alone, with the rank as one of the clues, describe ranked games they have not seen best
 def ranks(D):
     """1 = Platinum, 2 = Diamond, 3 = Master, 0 = not a ranked match: the defender's rank"""
     import json,os; H={}; S=os.environ.get("RK_LISTS","../rk"); RK={"Platinum":1,"Diamond":2,"Master":3}
-    for g in ("rest","falco","dr","df","pf","pr"):
-        if os.path.exists(f"{S}/heads_{g}.json"): H.update({n:{p:RK.get(x.split()[0],0) for p,x in zip(h["ports"],h["names"] or []) if x} for n,h in json.load(open(f"{S}/heads_{g}.json")).items() if "ports" in h})
-    return np.array([(H[f].get(i,0) or RK.get(f.split("-")[0].capitalize(),0)) if f in H else 0 for f,i in zip(D.f,D.i)])
+    for g in ("rest","falco","dr","df","pf","pr","xr","xf","yr","yf","zr","zf"):
+        if os.path.exists(f"{S}/heads_{g}.json"): H.update({n:{p:RK.get(x,0) for p,x in zip(h["ports"],sides(n,[y.split()[0] if y else "" for y in h["names"] or ["",""]]))} for n,h in json.load(open(f"{S}/heads_{g}.json")).items() if "ports" in h})
+    return np.array([H[f].get(i,0) if f in H else 0 for f,i in zip(D.f,D.i)])
 if W=="prep":
     d=load(); d=d[d.src=="rk"]; tags.BT=pickle.load(open("btns_9.pkl","rb")); d["t"]=d.tb.where(d.tb.notna(),d.j); d=d[(d.up==1)&(d.t>=LO)&(d.t<HI)&(d.press!="buf")].copy(); x=[tags.tag(r) for r in d.itertuples()]; d["tag"],d["gap"],d["A"]=zip(*x)
     pd.concat([pd.read_pickle("tags_old.pkl"),d],ignore_index=True).to_pickle("tags.pkl"); print("ranked presses near a projectile, close in time",len(d),d.tag.value_counts().to_dict(),"| A held",d[d.A==1].tag.value_counts().to_dict())
