@@ -1,8 +1,8 @@
-# ranked moments at 12 shield healths, like healthrun.py: a sample. All the likely presses against anything but Falco's lasers, a quarter of the unlikely ones, and <n> presses against Falco's lasers. usage: rkhealth.py pick <n>, then rkhealth.py <port> <part> 3 low -> rkhealth/<batch>_<character>.npy. Resumes
+# ranked moments at 12 shield healths, like healthrun.py: a sample. 13,000 of the likely presses against anything but Falco's lasers, 1,950 of the unlikely ones, and <n> presses against Falco's lasers. usage: rkhealth.py pick <n>, then rkhealth.py <port> <part> 3 low -> rkhealth/<batch>_<character>.npy. Resumes
 import sys,json,glob,os,numpy as np
 if sys.argv[1]=="pick":
-    import pandas as pd; R=pd.read_pickle("rk_final.pkl"); keep=np.load("rk_rows.npz")["keep"]; n=int(sys.argv[2]); rng=np.random.default_rng(9); cls=np.full(len(R),-1); p=R.p.to_numpy(); k=R.kind.to_numpy(); ok=np.round(p*200)>=1; share=[1.]; cls[ok&(k!=55)&(p>=.1)]=0
-    for i,m in ((np.flatnonzero(ok&(k!=55)&(p<.1)),.25),(np.flatnonzero(ok&(k==55)),n)): j=rng.choice(i,int(m*len(i)) if m<1 else min(m,len(i)),replace=False); cls[j]=len(share); share.append(len(i)/len(j))
+    import pandas as pd; R=pd.read_pickle("rk_final.pkl"); keep=np.load("rk_rows.npz")["keep"]; n=int(sys.argv[2]); rng=np.random.default_rng(9); cls=np.full(len(R),-1); p=R.p.to_numpy(); k=R.kind.to_numpy(); ok=np.round(p*200)>=1; share=[]
+    for i,m in ((np.flatnonzero(ok&(k!=55)&(p>=.1)),13000),(np.flatnonzero(ok&(k!=55)&(p<.1)),1950),(np.flatnonzero(ok&(k==55)),n)): j=rng.choice(i,min(m,len(i)),replace=False); cls[j]=len(share); share.append(len(i)/len(j))
     ix=np.flatnonzero(cls>=0); Q=[]; at=keep[ix]
     fr=json.load(open("rkq_from.json"))+[10**9]
     for k in range(len(fr)-1):

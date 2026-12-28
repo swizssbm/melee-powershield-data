@@ -1,5 +1,5 @@
 # the fast simulator against what really happened in the ranked games, for every simulated moment, like realcheck.py: "new" = the recorded frames played by the same character, "other" = handed over as if to another character, which is what the page's numbers use.
-# usage: rkcheck.py <port> <part> 3 low for parts 0 to 2, then rkcheck.py sum
+# usage: rkcheck.py <port> <part> 3 low for parts 0 to 2, then rkcheck.py sum. FROM=<k> starts at that set of rkq, for games that were added later
 import sys,json,glob
 if sys.argv[1]!="sum":
     import cdplib; from cdplib import *; part,parts=int(sys.argv[2]),int(sys.argv[3]); cdplib.PAGE="file:///"+os.getcwd().replace("\\","/")+"/page.html"
@@ -12,7 +12,7 @@ if sys.argv[1]!="sum":
     T=time.time(); out=[]; AT=json.load(open("rkq_from.json")); K=len(AT)
     try:
         w=start(); w.s.settimeout(200); w.js("window.KIN="+open("kin.json").read()+";1")
-        for k in range(part,K,parts):
+        for k in [k for k in range(int(os.environ.get('FROM','0')),K)][part::parts]:
             Q=json.load(open(f"rkq/{k}.json")); by={}
             for i,q in enumerate(Q):
                 if q["press"] in ("digital","zps","adt"): by.setdefault(q["who"],[]).append((AT[k]+i,q))
@@ -20,9 +20,9 @@ if sys.argv[1]!="sum":
                 for a in range(0,len(L),200): out+=json.loads(w.js(JS.replace("CC",json.dumps(c)).replace("RR",json.dumps(L[a:a+200]))))
             print(part,k,K,len(out),round(time.time()-T),flush=True)
     finally: end()
-    json.dump(out,open(f"rkc_{part}.json","w"))
+    json.dump(out,open(f"rkc_{os.environ.get('FROM','0')}_{part}.json","w"))
 else:
-    import pandas as pd; m=pd.read_pickle("moments.pkl"); o=[r for p in range(3) for r in json.load(open(f"rkc_{p}.json"))]; d=m.iloc[[r[0] for r in o]].drop(columns="ex").copy(); d["new"]=[r[1][0] if r[1] else -1 for r in o]; d["other"]=[r[2][0] if r[2] else -1 for r in o]; d["edge"]=[r[1][1] if r[1] else 99 for r in o]; d["yes"]=(d.real=="reflected").astype(int); d["ex"]=(d.exact=="reflected").astype(int); d["g"]=d.set_
+    import pandas as pd; m=pd.read_pickle("moments.pkl"); o=[r for p in sorted(glob.glob("rkc_*_[012].json")) for r in json.load(open(p))]; assert len({r[0] for r in o})==len(o); d=m.iloc[[r[0] for r in o]].drop(columns="ex").copy(); d["new"]=[r[1][0] if r[1] else -1 for r in o]; d["other"]=[r[2][0] if r[2] else -1 for r in o]; d["edge"]=[r[1][1] if r[1] else 99 for r in o]; d["yes"]=(d.real=="reflected").astype(int); d["ex"]=(d.exact=="reflected").astype(int); d["g"]=d.set_
     f=lambda g:pd.Series({"presses":len(g),**{n:round(100*(g[c]==g.yes).mean(),2) for n,c in (("exact","ex"),("new","new"),("other","other"))},**{n+" wrong":int((g[c]!=g.yes).sum()) for n,c in (("exact","ex"),("new","new"),("other","other"))},"wrong with something else going on":int(((g.new!=g.yes)&(g.mixed==1)).sum())})
     pd.set_option("display.width",220); print(d.groupby("g").apply(f,include_groups=False).to_string()); print("all",f(d).to_dict()); print(d.groupby("kind").apply(f,include_groups=False).to_string()); d.to_pickle("rkcheck.pkl")
     b=d[d.new!=d.yes]; print(b[["file","n","who","kind","s","fr","press","v","hp","real","j","exact","new","other","edge","mixed"]].head(40).to_string())
