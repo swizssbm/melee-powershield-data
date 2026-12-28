@@ -60,6 +60,8 @@ nav a[aria-current]{background:var(--ink);color:var(--bg);border-color:var(--ink
 .scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:15px;font-variant-numeric:tabular-nums}th{font-size:14px;font-weight:500;color:var(--ink2);text-align:right;vertical-align:bottom}td{text-align:right}th,td{padding:10px 0 10px 16px;border-bottom:1px solid var(--line)}th:first-child,td:first-child{text-align:left;padding-left:0;font-weight:500}
 @media(max-width:600px){.stack thead{display:none}.stack tr{display:block;padding:10px 0;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:16px;border:0;padding:3px 0}.stack td:first-child{font-weight:800}.stack td:not(:first-child)::before{content:attr(data-l);color:var(--ink2);text-align:left}}
 select{text-overflow:ellipsis}
+.segs{display:flex;flex-wrap:wrap;gap:0 28px}.tight th,.tight td{padding:8px 0 8px 8px;white-space:nowrap}.tight .now{font-weight:800;color:var(--ink)}
+svg.line.low{height:300px;margin-bottom:12px}
 .nums{display:flex;flex-wrap:wrap;align-items:flex-end;gap:0 22px;margin:18px 0 10px}.lead .nums b.big{margin:0}.nums p{margin:0 0 10px;flex:1 1 150px;max-width:230px;line-height:1.3;font-weight:500}.nums p b{display:block;font-size:34px;line-height:1.05;font-weight:800;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
 .lead .seg{margin:0 0 14px}.lead .seg:first-of-type{margin-top:14px}.lead .seg legend{color:var(--on)}.lead b.big:has(small){font-size:clamp(56px,8.6vw,108px)}.lead b.big small{font-size:.2em;letter-spacing:0;margin-left:.35em;font-weight:700}
 .seg{border:0;margin:0 0 18px;padding:0;display:flex;flex-wrap:wrap;gap:6px}.seg legend{font-size:14px;font-weight:500;color:var(--ink2);padding:0;margin-bottom:4px}
