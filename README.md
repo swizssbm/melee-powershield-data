@@ -109,7 +109,7 @@ There are no game files or replays here. Player names are left out, apart from t
 | `projectile_height` | height in game units when it reaches the defender |
 | `technique` | normal, zps, adt, or failed_zps when Z and the shoulder button landed on different frames |
 | `failed_zps_first_button`, `failed_zps_frames_apart` | for a failed ZPS: which button came first, and by how many frames |
-| `analog_value` | the light press, for ADT |
+| `analog_value` | the light press, for ADT. Blank for other presses |
 | `attempt_likelihood` | how likely the press was a powershield attempt, 0 to 1 |
 | `it_worked`, `zps_would_have_worked` | what really happened, and whether ZPS on the same frame would have reflected it |
 | `counted_by_the_old_rule` | counted by the first, simpler rule: anything up to 15 frames early |
