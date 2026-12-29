@@ -19,13 +19,15 @@ PN = dict(stand_front="Standing, facing it", stand_back="Standing, facing away",
 # the ranked matches behind the others. Their windows are one byte each: 32 * (code / 254) ** 2 frames
 K = pd.read_csv(S / "ranked_situations.csv.gz", encoding="utf-8-sig", keep_default_na=False); Q = np.concatenate([z["codes"] for z in sorted((np.load(f) for f in S.glob("ranked_windows*.npz")), key=lambda z: int(z["first_row"]))], 1); K["name"] = K.projectile; K["posture"] = K.stance; assert (Q < 255).all() and Q.shape[1] == len(K)
 V = np.concatenate([V[:, :, IX], 32 * (Q[:, :, :4].astype("f4") / 254) ** 2], 1); IX = [0, 1, 2, 3]; R = pd.concat([R.assign(rk=False), K.assign(rk=True)], ignore_index=True)
-LK = R.attempt_likelihood.to_numpy(float)  # every press counts by how likely it was a powershield attempt
-N = lambda ix: int(round(LK[np.asarray(ix)].sum()))
-def mean(ix, per_char=False):
-    """balanced average: a character's own attempts plus the shared mix, which counts as much as 100 attempts"""
-    ix = np.flatnonzero(np.asarray(ix)); who = R.defender_character.to_numpy()[ix]; a = LK[ix]; n = pd.Series(a).groupby(who).sum(); big = next(b for b in ([c for c in n.index if n[c] >= k] for k in (30, 10, 1e-9)) if b); p = a * np.array([1 / n[w] / len(big) if w in big else 0 for w in who]); O = np.zeros((25, 4))
-    for i, c in enumerate(C): own = (who == c) * a; w = (own + 100 * p) / (own.sum() + 100); O[i] = (w[:, None] * V[i][ix][:, IX]).sum(0)
-    return O if per_char else O.mean(0)
+LK = np.round(R.attempt_likelihood.to_numpy(float) * 200) / 200  # in steps of half a percent, like on the page: every press counts by how likely it was a powershield attempt
+WHO = np.array([C.index(c) for c in R.defender_character]); N = lambda ix: int(round(LK[np.asarray(ix)].sum()))
+def own(ix):
+    """each character's own attempts: how many, and its average for the four techniques (empty without attempts)"""
+    ix = np.flatnonzero(np.asarray(ix)); w = WHO[ix]; a = LK[ix]; n = np.bincount(w, a, 25); v = V[w, ix][:, IX] * a[:, None]; return n, np.stack([np.where(n >= .5, np.bincount(w, v[:, t], 25) / np.maximum(n, 1e-9), np.nan) for t in range(4)], 1)
+def used(n): return n >= 19.999 if (n >= 19.999).any() else n >= .5  # characters with fewer than 20 attempts stay out of the average, unless nobody has more
+def mean(ix): n, v = own(ix); return v[used(n)].mean(0)
+def many(ix): n = own(ix)[0]; return int(round(n[used(n)].sum()))
+def label(ix): k = int(used(own(ix)[0]).sum()); return f"{many(ix):,}" + (f" by {k} character{'s' * (k > 1)}" if k < 25 else "")
 pages = []; warnings.filterwarnings("ignore", "Mean of empty slice")
 def save(fig, name, foot):
     fig.text(.012, .008, foot, fontsize=9.5, color="#666", va="bottom"); fig.savefig(OUT / f"{name}.png", facecolor="white"); pages.append(fig)
@@ -46,9 +48,9 @@ def dots(ax, rows, ratio=True, fs=11.5, hit=None):
         y -= 1
     ax.set_yticks(Y, L, fontsize=fs); ax.set_ylim(y + .4, 1.75 if hit else .7); ax.set_xlim(0, mx * (1.3 if hit else 1.16)); ax.grid(axis="x", color="#ececea"); ax.set_axisbelow(True); ax.tick_params(length=0); ax.spines["left"].set_visible(False); ax.spines["bottom"].set_visible(False)
     if hit: [ax.text(x, .52, n, transform=ax.get_yaxis_transform(), ha="right", va="bottom", color=c, fontsize=fs - 2, linespacing=1.1) for x, n, c in ((at, "with near\nmisses", "#333"), (1.0, "would\nhit only", "#777"))]
-REAL = "Working frames = frames you could press on and still reflect it. Real matches, replayed in the simulator. ×: ZPS ÷ normal. Tournament sets and Elo: LuckyStats.gg.\nRanked matches: melee-ranked-replays by erickfm on Hugging Face"
+REAL = "Working frames = frames you could press on and still reflect it. Real matches, replayed in the simulator. ×: ZPS ÷ normal. Tournament sets and Elo: LuckyStats.gg.\nRanked matches: melee-ranked-replays by erickfm on Hugging Face. Averages leave out characters with fewer than 20 attempts, unless nobody has more."
 SIM = "Working frames = frames you could press on and still reflect it. Simulation only, every situation counts the same. ×: ZPS ÷ normal.\nCounts shots that would hit and near misses: shots that would miss, but that ZPS can still reflect. Counting those favors ZPS."
-def fig_rows(rows, name, title, sub, foot=REAL, w=11, hit=None): h = 1.75 + .36 * len(rows) + (.55 if hit else 0); fig = plt.figure(figsize=(w, h)); head(fig, title, sub); key(fig, .985 - .69 / h); ax = fig.add_axes([.33, (.8 if hit else .62) / h, .65, 1 - (2.03 if hit else 1.85) / h]); dots(ax, rows, hit=hit); ax.xaxis.tick_bottom(); save(fig, name, foot); return fig
+def fig_rows(rows, name, title, sub, foot=REAL, w=11, hit=None): x = .37 if foot == REAL else .33; h = 1.75 + .36 * len(rows) + (.55 if hit else 0); fig = plt.figure(figsize=(w, h)); head(fig, title, sub); key(fig, .985 - .69 / h); ax = fig.add_axes([x, (.8 if hit else .62) / h, .98 - x, 1 - (2.03 if hit else 1.85) / h]); dots(ax, rows, hit=hit); ax.xaxis.tick_bottom(); save(fig, name, foot); return fig
 fal = (R.name == "Falco's laser").to_numpy()
 BOTH, HIT = [0, 1], [0]
 def pool(n, f, g):
@@ -109,14 +111,15 @@ if __name__ == "__main__":
         pc = np.nanmean(e, 1); ax = fig.add_axes([.63, .07, .35, .78]); ax.set_title("By character", loc="left"); dots(ax, [(CN(C[i]), "", pc[i]) for i in np.argsort(-pc[:, 1])])
         slug = n.lower().replace("'s", "").replace("'", "").replace("& ", "").replace(".", "").replace(" ", "_"); save(fig, f"simulation/projectile{NUM.index(n) + 1:02d}_{slug}", SIM.replace("Simulation only, every situation counts the same.", "Simulation only, full shield unless shown."))
     # ---------- real matches: only moments from replays ----------
-    cnt = pd.Series({n: N(R.name == n) for n in R.name.unique()}).sort_values(ascending=False); rows = [(n, f"{cnt[n]:,}", mean((R.name == n).to_numpy())) for n in cnt.index if cnt[n] >= 15]; rows.sort(key=lambda r: -r[2][1] / r[2][0]); res = {n: v for n, _, v in rows}
-    fig_rows(rows, "real-matches/match1_every_projectile", "In real matches, ZPS helps most against slower projectiles", "Average working frames in real-match situations, all 25 characters. Number of attempts in brackets.")
-    T5 = [1800, 2000, 2200, 2500, 2700]; sk = lambda n, ix: (n, f"{N(ix):,}", mean(ix) if N(ix) else None); de, ae, st = R.defender_elo_at_least.to_numpy(), R.attacker_elo_at_least.to_numpy(), R.major_top_n.to_numpy()
-    with np.errstate(invalid="ignore"): rows = [sk("Everyone", fal), ("Defender's Elo", None, None)] + [sk(f"{t}+", fal & (de >= t)) for t in T5] + [sk("Known, under 2500", fal & (de < 2500)), ("Attacker's Elo", None, None)] + [sk(f"{t}+", fal & (ae >= t)) for t in T5] + [("Defender's rank, ranked matches", None, None)] + [sk(k, fal & (R.defender_rank == k).to_numpy()) for k in ("Platinum", "Diamond", "Master")] + [("Majors", None, None)] + [sk(f"Top {t}", fal & (st <= t)) for t in (128, 64, 32, 16, 8, 4)]
-    fig_rows(rows, "real-matches/match2_skill_level", "The ZPS advantage is about the same at every level", "Falco's lasers. Average working frames, all 25 characters in the situations those players were in. Under 50 attempts is rough.")
-    own = mean(fal, True); fig_rows([(CN(C[i]), "", own[i]) for i in np.argsort(-own[:, 1])], "real-matches/match3_characters_falco", "Every defending character in real-match situations", "Falco's lasers. Average working frames. Each character uses its own attempts plus the shared mix.")
+    SAME = "Every character counts the same. Number of attempts in brackets."
+    cnt = pd.Series({n: N(R.name == n) for n in R.name.unique()}).sort_values(ascending=False); rows = [(n, label(R.name == n), mean(R.name == n)) for n in cnt.index if cnt[n] >= 15]; rows.sort(key=lambda r: -r[2][1] / r[2][0]); res = {n: v for n, _, v in rows}
+    fig_rows(rows, "real-matches/match1_every_projectile", "In real matches, ZPS helps most against slower projectiles", "Average working frames. " + SAME)
+    T5 = [1800, 2000, 2200, 2500, 2700]; sk = lambda n, ix: (n, label(ix) if N(ix) else "0", mean(ix) if N(ix) else None); de, ae, st = R.defender_elo_at_least.to_numpy(), R.attacker_elo_at_least.to_numpy(), R.major_top_n.to_numpy()
+    with np.errstate(invalid="ignore"): rows = [sk("Everyone", fal), ("Defender's Elo", None, None)] + [sk(f"{t}+", fal & (de >= t)) for t in T5] + [sk("Known, under 2500", fal & (de < 2500)), ("Attacker's Elo", None, None)] + [sk(f"{t}+", fal & (ae >= t)) for t in T5] + [("Defender's rank, ranked matches", None, None)] + [sk(k, fal & (R.defender_rank == k).to_numpy()) for k in ("Platinum", "Diamond", "Master")] + [("Majors", None, None)] + [sk(f"Top {t}", fal & (st <= t)) for t in (128, 64, 32, 16)]
+    fig_rows(rows, "real-matches/match2_skill_level", "ZPS has the bigger window at every level", "Falco's lasers. Average working frames. " + SAME + " Under 50 is rough.")
+    n, o = own(fal); fig_rows([(CN(C[i]), f"{n[i]:,.0f}", o[i]) for i in np.argsort(-o[:, 1])], "real-matches/match3_characters_falco", "Every defending character in real-match situations", "Falco's lasers. Average working frames over each character's own attempts. Number of attempts in brackets.")
     GR = {"Standing": ("stand_front", "stand_back"), "Crouching": ("crouch_front", "crouch_back", "crouch_down", "stand_up"), "Walking": ("walk",), "Turning": ("turn",), "Landing": ("landing",), "Dash toward it": ("dash_to",), "Dash away": ("dash_away",), "Run toward it": ("run_to",), "Run away": ("run_away",)}
-    fig_rows([sk(n, fal & R.stance.str.startswith(p).to_numpy()) for n, p in GR.items()], "real-matches/match4_what_defenders_were_doing", "What defenders were doing when Falco's laser came", "Average working frames, all 25 characters. Number of attempts in brackets.")
+    fig_rows([sk(n, fal & R.stance.str.startswith(p).to_numpy()) for n, p in GR.items()], "real-matches/match4_what_defenders_were_doing", "What defenders were doing when Falco's laser came", "Average working frames. " + SAME)
     src = np.where(R.rk, 3, R.source.map({"Swiz's Slippi folder": 0, "Cody Schwab Slippi Replays": 1, "tournament sets": 2}).to_numpy()); fig = plt.figure(figsize=(11, 5.2)); head(fig, "What happened to real powershield attempts", "Normal powershields against Falco's lasers. Failed ones were played again with ZPS on the very same frame."); ax = fig.add_axes([.31, .17, .66, .55]); WENT = [("Worked", COL[0], "white"), ("Failed, ZPS would have worked", COL[1], "#161616"), ("Failed, ZPS fails too", "#cfcfcb", "#161616")]
     for y, (n, m) in enumerate([("Swiz's Slippi folder", src == 0), ("Cody Schwab Slippi Replays", src == 1), ("Tournament sets", src == 2), ("Ranked matches", src == 3), ("All together", src >= 0)]):
         m = m & fal & (R.technique == "normal").to_numpy(); a = LK * m; ok = (R.it_worked == "yes").to_numpy(); z = (R.zps_would_have_worked == "yes").to_numpy(); v = [(a * ok).sum(), (a * (~ok & z)).sum(), (a * (~ok & ~z)).sum()]; x0 = 0
@@ -137,5 +140,8 @@ if __name__ == "__main__":
     ax.set(xlim=(0, 100), ylim=(-y + .6, .6), yticks=[], xticks=[]); [ax.spines[q].set_visible(False) for q in ("left", "bottom")]; fig.legend(handles=[plt.Rectangle((0, 0), 1, 1, color=c, label=l) for l, c, _ in WENT], loc="upper left", bbox_to_anchor=(.005, .85), ncol=3, frameon=False, handlelength=1, handleheight=1); save(fig, "real-matches/match6_by_what_was_pressed", "Number of attempts in brackets. ZPS tries always count in full, other presses by how likely they were an attempt.\nMost ZPS tries are from Swiz's Slippi folder.")
     with PdfPages(ROOT / "powershield-windows-every-projectile.pdf") as pdf:
         for f in pages: pdf.savefig(f, facecolor="white")
-    pd.DataFrame([dict(projectile=n, attempts=int(cnt[n]), character=ch, normal=o[0], zps=o[1], adt49=o[2], adt94=o[3]) for n in res for ch, o in [("average of 25", res[n])] + list(zip(map(CN, C), mean((R.name == n).to_numpy(), True)))]).round(3).to_csv(S / "match_weighted_summary.csv", index=False, encoding="utf-8-sig")
+    L = []
+    for q in res:
+        n, o = own(R.name == q); L += [dict(projectile=q, character="average", attempts=many(R.name == q), characters=int(used(n).sum()), normal=res[q][0], zps=res[q][1], adt49=res[q][2], adt94=res[q][3])] + [dict(projectile=q, character=CN(c), attempts=int(round(n[i])), characters=1, normal=o[i][0], zps=o[i][1], adt49=o[i][2], adt94=o[i][3]) for i, c in enumerate(C) if n[i] >= .5]
+    pd.DataFrame(L).round(3).to_csv(S / "match_weighted_summary.csv", index=False, encoding="utf-8-sig")
     print(len(pages), "pages", {k: [round(float(x), 2) for x in v] for k, v in sim.items()})
