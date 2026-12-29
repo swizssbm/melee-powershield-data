@@ -6,6 +6,7 @@ try:
     for _ in range(60):
         if w.js("!!(window.EX&&EX.mean)||document.getElementById('ratio').textContent==='!'"): break
         time.sleep(.25)
+    w.js("LAND0=LAND=100;1") # the slider starts at 95: compare the raw results
     print("page says",w.js("document.getElementById('ratio').textContent+' | '+document.getElementById('other').textContent+' | '+document.getElementById('say').textContent+' | '+document.getElementById('based').textContent"))
     seen=w.js("EX.D.seen"); hk=w.js("EX.D.hk"); bad=[]; n=0
     def interp(v,lo,hi): return np.mean([np.interp(h,H12[::-1],v[::-1]) for h in range(lo,hi+1)])
