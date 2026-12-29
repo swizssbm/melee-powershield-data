@@ -18,8 +18,6 @@ section.tint{background:var(--soft)}
 .filters label[for=fit]{grid-column:span 2}
 label{display:block;font-size:14px;font-weight:500;color:var(--ink2)}
 select{display:block;width:100%;height:44px;margin-top:4px;padding:0 10px;font:500 16px Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px}
-label.check{display:flex;gap:10px;align-items:center;min-height:44px;color:var(--ink);font-size:15px}
-label.check input{width:20px;height:20px;accent-color:var(--t0);flex:none}
 button{height:44px;padding:0 16px;font:600 15px Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;cursor:pointer}
 :focus-visible{outline:3px solid var(--t0);outline-offset:2px}
 .bars{display:grid;gap:12px}

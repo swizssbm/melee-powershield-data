@@ -15,20 +15,22 @@ How many frames can you press on and still powershield it? For Super Smash Bros.
 |---|---|---|---|---|
 | Falco's lasers, simulation | 1.60 | **3.24** | 1.19 | 1.19 |
 | Falco's lasers, simulation, only shots that would hit | 1.59 | **2.55** | 1.26 | 1.32 |
-| Falco's lasers, real matches | 1.62 | **2.90** | 1.28 | 1.25 |
+| Falco's lasers, real matches | 1.63 | **2.93** | 1.29 | 1.26 |
 | Dr. Mario's pills, simulation | 1.15 | **5.35** | 0.19 | 0.26 |
 | Dr. Mario's pills, simulation, only shots that would hit | 1.20 | **4.20** | 0.20 | 0.29 |
-| Dr. Mario's pills, real matches | 1.54 | **4.92** | 0.31 | 0.42 |
+| Dr. Mario's pills, real matches (16 characters) | 1.94 | **5.85** | 0.31 | 0.45 |
 
 The main simulation numbers count shots that would hit you **and near misses**: shots that would miss, but that a ZPS with a full shield could still reflect. That definition favors ZPS, so the numbers for shots that would hit are always shown next to them.
 
-In real matches ZPS has 1.8 to 1.9 times the normal window against Falco's lasers at every rank from Platinum to Master and at every rating cutoff from 1800 to 2700, and 1.8 to 2.0 times in majors down to the top 8. Both pages can also show the lead as extra frames instead, compare ZPS with ADT 49 or ADT 94, and lower how often the ZPS input is landed.
+In real matches ZPS has about 1.8 times the normal window against Falco's lasers at every rank from Platinum to Master. It is 1.6 to 1.8 times at the rating cutoffs from 1800 to 2700 and 1.9 times in majors down to the top 32. Those groups only have enough attempts by 5 to 12 characters, so part of the difference is which characters they are. Both pages can also show the lead as extra frames instead, compare ZPS with ADT 49 or ADT 94, and change how often the ZPS input is landed.
+
+The numbers on this page, the charts and the PDF count every ZPS input as landed. The two pages start at 95% instead, so ZPS is slightly lower there. That is an estimate of the best a person could do with two matching buttons, not a measured rate: in a match, 85 to 90% is more likely even for a top player, and 58% of the ZPS tries in these replays landed.
 
 Of about 272,000 powershield attempts against Falco's lasers in the replays, 38% worked. If every one had been a ZPS on the same frame, 59% would have. Against everything except lasers it goes from 41% to 79%. This assumes the ZPS input itself never fails.
 
 In the ranked matches, attempts against Falco's lasers work about equally often at every rank: 38% for Master, Diamond and Platinum defenders alike. Against everything except lasers the rank matters more: 44%, 39% and 36%.
 
-The height of the laser matters a lot. In the same replays ZPS has 1.5 times the normal window against Falco's low and very low lasers, 1.8 times against mid ones and 3.2 times against high ones. Both pages can be filtered by height type.
+The height of the laser matters a lot. In the same replays ZPS has about 1.4 times the normal window against Falco's low and very low lasers, 1.8 times against mid ones and 2.8 times against high ones. Both pages can be filtered by height type.
 
 The same laser can go over a crouching Fox and hit a standing Marth, so both pages can also sort the lasers by what they do to the defending character in that stance: go overhead, hit but too high for a normal powershield, can be reflected by a normal powershield, or hit but too low for one. Crouching, standing, walking, and dashing or running toward or away each have their own list.
 
@@ -51,7 +53,7 @@ The **simulation** set gives all 25 characters, eight stances and every distance
 - Other projectiles were moved to every distance and to every height from 0 to 30 units in steps of 0.1. The averages use the heights where 98% of them reached the defender in the replays. Samus's Charge Shot and homing missile, and Pikachu's Thunder Jolt, had fewer than 70 shots each in the replays used for that, which are the ones from before the ranked matches. So their height ranges are rough.
 - Pills, turnips and missiles don't fly one fixed path, so up to 16 different flights of each were copied from replays.
 
-The **real replays** set only uses moments that came up in matches: Swiz's Slippi folder, Cody Schwab's Slippi replays, tournament sets, and ranked matches. Each moment was played again with every technique and all 25 characters. Unlike the simulation, it keeps moments where the shot is out of reach for some of those characters, so compare the techniques within a set rather than one set with the other.
+The **real replays** set only uses moments that came up in matches: Swiz's Slippi folder, Cody Schwab's Slippi replays, tournament sets, and ranked matches. Each moment was played again with every technique, for the character that was really there. Unlike the simulation, it keeps moments where the shot is out of reach, so compare the techniques within a set rather than one set with the other.
 
 - The ranked matches are from [melee-ranked-replays](https://huggingface.co/datasets/erickfm/melee-ranked-replays), a collection by erickfm on Hugging Face. 239,859 different matches with Falco, Dr. Mario, Samus, Ice Climbers, Peach, Link or Young Link were searched: 45,953 between two Master players, 32,904 between two Diamond players and 38,672 between two Platinum players, 40,466 between Master and Diamond, 43,191 between Master and Platinum and 38,673 between Diamond and Platinum. The Master and Diamond ones are all it has with those characters. The pairings do not have the same mix of projectiles, so compare them against one projectile at a time.
 - The ranked replays have no names. Each side of each match counts as a different player there, which makes the margins somewhat too small.
@@ -68,7 +70,7 @@ The **real replays** set only uses moments that came up in matches: Swiz's Slipp
 - “Would another press have worked?” plays real attempts again with the press up to 5 frames earlier or later, as a normal powershield and as a ZPS. Everything else stays as it happened.
 - “How often would it work for you?” turns the windows into a chance to succeed, for presses that spread more or less around the best frame to aim for. Presses that come too late count as failures there. The spreads given are estimates from the early half of their presses, because late ones aren't in the list.
 - “Every moment at every value” plays each moment again at 12 shield healths, so only the shield changes. The ranked matches use a sample for that.
-- The average is balanced, so a character with many attempts does not decide it. Each character uses its own attempts plus the shared mix, which counts as much as 100 attempts.
+- Every character's number comes from that character's own attempts only. The average then counts all characters the same, so Fox and Marth, who have the most attempts, do not decide it. Characters with fewer than 20 attempts are left out of the average, and numbers from fewer than 50 are marked as rough. The files in `data/` also have the windows of all 25 characters for every moment.
 
 ## How accurate is it?
 
@@ -90,7 +92,7 @@ Not covered: Sheik's needles, Mewtwo's Shadow Ball, Pikachu's Thunder, thrown it
 | `data/simulation_windows.npz` | the simulation by projectile, character, stance, technique and shield health, and by height |
 | `data/falco_height_breakdown.csv` | each of Falco's 47 lasers for each character and stance: whether it hits always, sometimes or never, and whether a normal powershield or ZPS can reflect it |
 | `data/falco_height_totals.csv` | the same, counted per character and stance |
-| `data/match_weighted_summary.csv` | real-match averages by projectile and character |
+| `data/match_weighted_summary.csv` | real-match averages by projectile and character, with the number of attempts by each |
 | `data/real_situations.csv` | the 14,773 presses from Swiz's folder, Cody Schwab's replays and tournament sets, one row each |
 | `data/real_situations_windows.npz` | the window for each of those rows, for 25 characters and 19 techniques |
 | `data/ranked_situations.csv.gz` | the 442,584 presses from ranked matches, one row each. pandas reads it as it is, 7-Zip opens it |

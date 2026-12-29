@@ -6,8 +6,9 @@ const PN={stand_front:'Standing, facing it',stand_back:'Standing, facing away',c
 const GROUPS={Standing:[0,1],Crouching:[2,3,4,5],Walking:[6,7,8,9,10,11],Turning:[12,13],Landing:[14,15],'Dash toward it':[16],'Dash away':[17],'Run toward it':[18],'Run away':[19]};
 const PC=v=>Number.isFinite(v)?Math.round(v*100)+'%':'–',f1=v=>Number.isFinite(v)?v.toFixed(v<1?2:1):'–',fx=v=>Number.isFinite(v)?v.toFixed(1)+'×':'–',big=n=>n.toLocaleString('en-US');
 // how ZPS's lead is shown: 'x' = ZPS frames divided by the other technique's, 'f' = how many more frames. VS = what ZPS is compared with (its place in TN). Both pages remember these
-let LEAD='x',VS=0,LAND=100; const keep=(k,v)=>{ try{ if(v===undefined) return localStorage.getItem(k); localStorage.setItem(k,v) }catch(e){} return null };
-if(keep('lead')==='f') LEAD='f'; if(['2','3'].includes(keep('versus'))) VS=+keep('versus'); { const v=+keep('landed'); if(v>=0&&v<100&&keep('landed')!==null) LAND=v }
+// LAND = how often the ZPS input is landed, in %. LAND0 = where the slider starts: the best a person could do, by estimate (two matching buttons, presses 0.8 ms apart on average, 1 - 0.8 / 16.68 = 95%)
+let LEAD='x',VS=0,LAND0=95,LAND=LAND0; const keep=(k,v)=>{ try{ if(v===undefined) return localStorage.getItem(k); localStorage.setItem(k,v) }catch(e){} return null };
+if(keep('lead')==='f') LEAD='f'; if(['2','3'].includes(keep('versus'))) VS=+keep('versus'); { const v=keep('landing'); if(v!==null&&+v>=0&&+v<=100) LAND=+v }
 // ZERO = the technique ZPS is compared with never (or almost never) works on the chosen shots, so "times bigger" would divide by nothing. The lead is shown in extra frames then
 let ZERO=false; const noRatio=v=>v[VS]<.05&&v[1]>=.05,inF=()=>LEAD==='f'||ZERO,sayLead=()=>{ for(const e of document.querySelectorAll('.leadSay')) e.textContent=LEAD==='f'?`how many more frames ZPS works on than ${VT()}`:inF()?`how many more frames ZPS works on, because ${VT()} almost never works here`:`ZPS frames divided by ${VT()} frames` };
 const zeroSay=()=>LEAD!=='f'&&ZERO?` It is shown in extra frames, because ${VN()} almost never works here and “times bigger” needs something to compare with.`:'';
@@ -16,12 +17,13 @@ const fp=(v,d=1)=>Number.isFinite(v)?(v<0?'−':'+')+Math.abs(v).toFixed(d):'–
 const bigLead=v=>inF()?`${fp(v[1]-v[VS],2)}<small>frames</small>`:lead(v);
 // a ZPS input that misses by a frame still does something: a normal powershield when the shield button lands first, ADT 49 when Z does. Misses count as half of each
 const landed=(z,n,a)=>LAND===100?z:(LAND*z+(100-LAND)*(n+a)/2)/100,withLand=v=>{ if(LAND<100) v[1]=landed(v[1],v[0],v[2]); return v };
+const landTag=t=>t===1&&LAND<100?`<small>landed ${LAND}% of the time</small>`:''; // under the ZPS bar's name
 const seg=(id,name,title,opts,now)=>{ $(id).innerHTML=`<legend>${title}</legend>`+opts.map(([v,n])=>`<label><input type="radio" name="${name}" value="${v}"${String(now)===String(v)?' checked':''}><span>${n}</span></label>`).join('') };
-function leadSwitch(redo){ const say=()=>{ sayLead(); const l=$('landSay'); if(l) l.textContent=LAND===100?'100% (never misses)':LAND+'%' };
+function leadSwitch(redo){ const say=()=>{ sayLead(); const l=$('landSay'); if(l) l.textContent=LAND+'%'+({95:' (estimated human limit)',100:' (never misses)'}[LAND]||'') };
   seg('leadSeg','lead','Show the lead as',[['x','Times bigger'],['f','Extra frames']],LEAD); seg('vsSeg','versus','Compare ZPS with',[[0,'Normal'],[2,'ADT 49'],[3,'ADT 94']],VS); say();
   $('leadSeg').onchange=e=>{ LEAD=e.target.value; keep('lead',LEAD); say(); redo() }; $('vsSeg').onchange=e=>{ VS=+e.target.value; keep('versus',VS); say(); redo() };
-  const r=$('land'); r.value=LAND; let wait=0; r.oninput=()=>{ LAND=+r.value; keep('landed',LAND); say(); cancelAnimationFrame(wait); wait=requestAnimationFrame(redo) } }
-const landBox=hint=>`<div class="slide"><label for="land">How often you land the ZPS input: <b id="landSay"></b><input type="range" id="land" min="0" max="100" step="5"></label><p class="note">${hint}</p></div>`,LANDNOTE='When the two buttons land a frame apart, you still get a normal powershield if the shield button was first, or an ADT 49 if Z was first. A miss counts as half of each.';
+  const r=$('land'); r.value=LAND; let wait=0; r.oninput=()=>{ LAND=+r.value; keep('landing',LAND); say(); cancelAnimationFrame(wait); wait=requestAnimationFrame(redo) } }
+const landBox=hint=>`<div class="slide"><label for="land">How often you land the ZPS input: <b id="landSay"></b><input type="range" id="land" min="0" max="100" step="5"></label><p class="note">${hint}</p></div>`,LANDNOTE='95% is an estimate of the best a person could do with two matching buttons. The presses would have to be about 0.8 ms apart on average. In a match, 85 to 90% is more likely even for a top player. When the two buttons land a frame apart, you still get a normal powershield if the shield button was first, or an ADT 49 if Z was first. A miss counts as half of each. The other techniques count as always landed.';
 // the five height types of Falco's lasers. The short hop heights fall into these groups, with gaps between them
 const HTS=[['Very low','4.5 to 7.0'],['Low','8.0 to 9.5'],['Mid','9.9 to 14.0'],['High','15.0 to 17.5'],['Very high','18.5 to 20.8']],HTO=[[0,'Any height'],...HTS.map((h,i)=>[i+1,`${h[0]} (${h[1]})`])],typed=(i,f=0)=>`Falco's ${i?HTS[i-1][0].toLowerCase()+' ':''}lasers${FITS[f][2]}`;
 // what a laser does to one character in one stance, at full shield. The data has a number for each: 0 hits and normal can reflect it, 1 hits but too high for normal, 2 too low, 3 in a gap, 4 to 6 goes overhead, 7 Link's own shield stops it. +16 = normal can reflect it on some frame
