@@ -7,7 +7,7 @@ How many frames can you press on and still powershield it? For Super Smash Bros.
 **Open the pages:**
 
 - **[Simulation](https://swizssbm.github.io/melee-powershield-data/):** every character, stance and distance counts the same, however rare it is in a real match.
-- **[Real replays](https://swizssbm.github.io/melee-powershield-data/matches.html):** 457,357 shield presses from Slippi replays, weighted by what players really ran into. Most of them come from 239,859 ranked matches, with a similar number for every pairing of Platinum, Diamond and Master. It also shows what another press would have done: earlier, later, or as a ZPS. Filter by player rating, rank, bracket stage, character, shield health and more.
+- **[Real replays](https://swizssbm.github.io/melee-powershield-data/matches.html):** 456,773 shield presses from Slippi replays, weighted by what players really ran into. Most of them come from 239,859 ranked matches, with a similar number for every pairing of Platinum, Diamond and Master. The rest come from Cody Schwab's Slippi replays and tournament sets. It also shows what another press would have done: earlier, later, or as a ZPS. Filter by player rating, rank, bracket stage, character, shield health and more.
 
 <img src="charts/simulation/sim1_every_projectile.png" width="420" alt="Simulated windows against every projectile"> <img src="charts/real-matches/match2_skill_level.png" width="420" alt="Windows in real matches by skill level">
 
@@ -15,18 +15,18 @@ How many frames can you press on and still powershield it? For Super Smash Bros.
 |---|---|---|---|---|
 | Falco's lasers, simulation | 1.60 | **3.24** | 1.19 | 1.19 |
 | Falco's lasers, simulation, only shots that would hit | 1.59 | **2.55** | 1.26 | 1.32 |
-| Falco's lasers, real matches | 1.63 | **2.93** | 1.29 | 1.26 |
+| Falco's lasers, real matches | 1.64 | **2.94** | 1.29 | 1.26 |
 | Dr. Mario's pills, simulation | 1.15 | **5.35** | 0.19 | 0.26 |
 | Dr. Mario's pills, simulation, only shots that would hit | 1.20 | **4.20** | 0.20 | 0.29 |
-| Dr. Mario's pills, real matches (16 characters) | 1.94 | **5.85** | 0.31 | 0.45 |
+| Dr. Mario's pills, real matches (16 characters) | 2.06 | **5.91** | 0.33 | 0.48 |
 
 The main simulation numbers count shots that would hit you **and near misses**: shots that would miss, but that a ZPS with a full shield could still reflect. That definition favors ZPS, so the numbers for shots that would hit are always shown next to them.
 
-In real matches ZPS has about 1.8 times the normal window against Falco's lasers at every rank from Platinum to Master. It is 1.6 to 1.8 times at the rating cutoffs from 1800 to 2700 and 1.9 times in majors down to the top 32. Those groups only have enough attempts by 5 to 12 characters, so part of the difference is which characters they are. Both pages can also show the lead as extra frames instead, compare ZPS with ADT 49 or ADT 94, and change how often the ZPS input is landed.
+In real matches ZPS has about 1.8 times the normal window against Falco's lasers at every rank from Platinum to Master. It is 1.7 times at the rating cutoffs from 1800 to 2700 and 1.9 times in majors down to the top 32. The rating groups only have enough attempts by 10 to 15 characters and the majors by 5 or 6, so part of the difference is which characters they are. Most of the rated attempts are Cody Schwab's own. Both pages can also show the lead as extra frames instead, compare ZPS with ADT 49 or ADT 94, and change how often the ZPS input is landed.
 
-The numbers on this page, the charts and the PDF count every ZPS input as landed. The two pages start at 95% instead, so ZPS is slightly lower there. That is an estimate of the best a person could do with two matching buttons, not a measured rate: in a match, 85 to 90% is more likely even for a top player, and 58% of the ZPS tries in these replays landed.
+The numbers on this page, the charts and the PDF count every ZPS input as landed. The two pages start at 95% instead, so ZPS is slightly lower there. That is an estimate of the best a person could do with two matching buttons, not a measured rate: in a match, 85 to 90% is more likely even for a top player, and 71% of the 370 ZPS tries in these replays landed.
 
-Of about 272,000 powershield attempts against Falco's lasers in the replays, 38% worked. If every one had been a ZPS on the same frame, 59% would have. Against everything except lasers it goes from 41% to 79%. This assumes the ZPS input itself never fails.
+Of about 273,000 powershield attempts against Falco's lasers in the replays, 38% worked. If every one had been a ZPS on the same frame, 58% would have. Against everything except lasers it goes from 40% to 79%. This assumes the ZPS input itself never fails.
 
 In the ranked matches, attempts against Falco's lasers work about equally often at every rank: 38% for Master, Diamond and Platinum defenders alike. Against everything except lasers the rank matters more: 44%, 39% and 36%.
 
@@ -53,20 +53,22 @@ The **simulation** set gives all 25 characters, eight stances and every distance
 - Other projectiles were moved to every distance and to every height from 0 to 30 units in steps of 0.1. The averages use the heights where 98% of them reached the defender in the replays. Samus's Charge Shot and homing missile, and Pikachu's Thunder Jolt, had fewer than 70 shots each in the replays used for that, which are the ones from before the ranked matches. So their height ranges are rough.
 - Pills, turnips and missiles don't fly one fixed path, so up to 16 different flights of each were copied from replays.
 
-The **real replays** set only uses moments that came up in matches: Swiz's Slippi folder, Cody Schwab's Slippi replays, tournament sets, and ranked matches. Each moment was played again with every technique, for the character that was really there. Unlike the simulation, it keeps moments where the shot is out of reach, so compare the techniques within a set rather than one set with the other.
+The **real replays** set only uses moments that came up in matches: Cody Schwab's Slippi replays, tournament sets, and ranked matches. Each moment was played again with every technique, for the character that was really there. Unlike the simulation, it keeps moments where the shot is out of reach, so compare the techniques within a set rather than one set with the other.
 
 - The ranked matches are from [melee-ranked-replays](https://huggingface.co/datasets/erickfm/melee-ranked-replays), a collection by erickfm on Hugging Face. 239,859 different matches with Falco, Dr. Mario, Samus, Ice Climbers, Peach, Link or Young Link were searched: 45,953 between two Master players, 32,904 between two Diamond players and 38,672 between two Platinum players, 40,466 between Master and Diamond, 43,191 between Master and Platinum and 38,673 between Diamond and Platinum. The Master and Diamond ones are all it has with those characters. The pairings do not have the same mix of projectiles, so compare them against one projectile at a time.
+- Cody Schwab's Slippi replays are 17,086 singles from 2025 and 2026. Some are on other accounts that are very likely his too, going by who is in every game and how the controller is used, and those count as him. The “Defending player” filter covers all his characters, and his tournament sets as well.
 - The ranked replays have no names. Each side of each match counts as a different player there, which makes the margins somewhat too small.
-- Nobody can see what a player meant to do, so each press counts by how likely it was a powershield attempt, from 0 to 100%. Together they add up to about 305,000 attempts, 293,000 of them ranked.
+- Nobody can see what a player meant to do, so each press counts by how likely it was a powershield attempt, from 0 to 100%. Together they add up to about 303,000 attempts, 293,000 of them ranked. Cody Schwab made about 7,100 of the others.
 - Two kinds of presses are known. A **ZPS try** always counts in full, even when it failed: A held, with Z and the shoulder button up to 6 frames apart. A light shield with no full press and no Z is an ordinary shield and never counts, and the likelihood compares every other press with those.
-- The likelihood learns nothing from the ZPS tries. Hardly anyone uses ZPS: in the ranked matches 362 of about 293,000 attempts were ZPS tries (0.12%), 52 of them by one player in a single match, and most of the tries here are Swiz's own. So they mostly show how one player times ZPS, not what other attempts look like.
+- The likelihood learns nothing from the ZPS tries. Hardly anyone uses ZPS: 370 of about 303,000 attempts were ZPS tries (0.12%), 52 of them by one player in a single match. So they mostly show how a few players time ZPS, not what other attempts look like.
 - For every other press it goes by how close it was to contact and what came before it, such as when that Falco usually fires after jumping and whether there were 16 frames to react.
-- On replays the model had not seen, with the ZPS tries as a check, they scored 74% on average against slower projectiles and ordinary shields 27%. Against Falco's lasers it was 96% and 52%, because nearly every shield near a laser lands close to contact. Fox's lasers and boomerangs have few presses and are the hardest to judge. Ranked presses have a likelihood of their own, learned from ranked matches only and with the defender's rank as one of its clues, because it described ranked matches it had not seen better.
-- Failed ZPS tries are their own group: 40% of the tries against Falco's lasers and 44% of the ones against slower projectiles missed the shared frame. Most ZPS tries come from Swiz's folder, so this is mainly one player with one set of controllers.
+- On ranked matches the model had not seen, ZPS tries scored 91% on average against Falco's lasers and known ordinary shields 47%, because nearly every shield near a laser lands close to contact. Against slower projectiles, known ordinary shields scored 15% and all other presses 24%, and there are too few ZPS tries against those to check with. Fox's lasers and boomerangs have few presses and are the hardest to judge.
+- The ranked model has the defender's rank as one of its clues. The other replays use it too, except against Falco's lasers. There they have a model of their own, which described matches it had not seen better.
+- Failed ZPS tries are their own group: 28% of the 256 tries against Falco's lasers and 32% of the 114 against other projectiles missed the shared frame.
 - Singles only. With two opponents a shield may be meant for the other one, so doubles and other four-player games are left out.
-- Every group has both players' presses. In Swiz's Slippi folder, over 90% of the attempts are Swiz's own.
+- Every group has both players' presses. In Cody Schwab's Slippi replays, about 77% of the attempts are his own.
 - Presses made after the projectile already hit are left out, because no technique could have saved them.
-- The “give or take” margins are worked out player by player. One player made many of these presses, and a thousand presses by one person say more about that person than about everybody else.
+- The “give or take” margins are worked out player by player. Cody Schwab made many of these presses, and a thousand presses by one person say more about that person than about everybody else.
 - “Would another press have worked?” plays real attempts again with the press up to 5 frames earlier or later, as a normal powershield and as a ZPS. Everything else stays as it happened.
 - “How often would it work for you?” turns the windows into a chance to succeed, for presses that spread more or less around the best frame to aim for. Presses that come too late count as failures there. The spreads given are estimates from the early half of their presses, because late ones aren't in the list.
 - “Every moment at every value” plays each moment again at 12 shield healths, so only the shield changes. The ranked matches use a sample for that.
@@ -74,7 +76,7 @@ The **real replays** set only uses moments that came up in matches: Swiz's Slipp
 
 ## How accurate is it?
 
-The simulator gave the same answer as the real match in 99.9% of 10,381 Falco laser presses and all but one of 4,322 presses against other projectiles. Most of those lasers come from Swiz's Slippi folder. In the other replays from before the ranked matches it is 99.8% of 2,041. In the ranked matches it is 99.8% of 425,168 presses against every kind of projectile. For moments from real matches it starts from what the defender did in the 70 frames before the press, because a landing or a crouch can let a laser's front pass over them while its tail still reaches their shield.
+The simulator gave the same answer as the real match in 99.8% of 425,168 presses from the ranked matches, against every kind of projectile. In Cody Schwab's Slippi replays and the tournament sets it is 99.7% of 14,136. Most of the wrong ones there are Fox dashing away from a laser. For moments from real matches it starts from what the defender did in the 70 frames before the press, because a landing or a crouch can let a laser's front pass over them while its tail still reaches their shield.
 
 Which of Falco's lasers hit, pass by or get stopped by Link's shield was also compared with a test in the real game: 4,622 of 4,670 agree. 47 of the other 48 are dashes that had already turned into runs in that test, and one is unexplained (Donkey Kong dashing away).
 
@@ -93,22 +95,22 @@ Not covered: Sheik's needles, Mewtwo's Shadow Ball, Pikachu's Thunder, thrown it
 | `data/falco_height_breakdown.csv` | each of Falco's 47 lasers for each character and stance: whether it hits always, sometimes or never, and whether a normal powershield or ZPS can reflect it |
 | `data/falco_height_totals.csv` | the same, counted per character and stance |
 | `data/match_weighted_summary.csv` | real-match averages by projectile and character, with the number of attempts by each |
-| `data/real_situations.csv` | the 14,773 presses from Swiz's folder, Cody Schwab's replays and tournament sets, one row each |
+| `data/real_situations.csv` | the 14,189 presses from Cody Schwab's Slippi replays and tournament sets, one row each |
 | `data/real_situations_windows.npz` | the window for each of those rows, for 25 characters and 19 techniques |
 | `data/ranked_situations.csv.gz` | the 442,584 presses from ranked matches, one row each. pandas reads it as it is, 7-Zip opens it |
 | `data/ranked_windows.npz`, `ranked_windows_2.npz` to `ranked_windows_6.npz` | the window for each of those rows, up to 80,000 rows in each file (`first_row` says where it starts, counted from 0), for 25 characters and normal, ZPS, ADT 49, ADT 94 and ADT as pressed. Stored as codes: frames = 32 × (code ÷ 254)² |
 | `data/falco_windows_*.npz` | every ADT value and shield health for each of Falco's lasers, five characters per file |
 | `chart_scripts/` | `python chart_scripts/draw_charts.py` redraws every chart and the PDF (needs `numpy`, `pandas` and `matplotlib`) |
-| `sweep/` | the scripts that did the simulating and counting. `sweep/near/` is the simulation with near misses, `sweep/ranked/` the ranked matches |
+| `sweep/` | the scripts that did the simulating and counting. `sweep/near/` is the simulation with near misses, `sweep/ranked/` the ranked matches, `sweep/named/` Cody Schwab's replays and the tournament sets |
 
-There are no game files or replays here. Player names are left out, apart from the two people the replay groups are named after and three well-known players on their main characters. Ratings are rounded down to the cutoffs the page uses.
+There are no game files or replays here. Player names are left out, apart from Cody Schwab. Ratings are rounded down to the cutoffs the page uses.
 
 ### Columns in `real_situations.csv`
 
 | Column | Meaning |
 |---|---|
 | `source`, `replay` | where the replay came from, and a made-up number for it |
-| `defending_player` | Cody Schwab, Zain or Hungrybox, only on their main character |
+| `defending_player` | Cody Schwab, on any character. Blank = somebody else |
 | `defender_elo_at_least`, `attacker_elo_at_least` | 1800, 2000, 2200, 2500 or 2700. 0 = under 1800, blank = unknown |
 | `major_top_n` | how deep in a major: 16 means both players were sure of at least 16th place. 999 = earlier in a major |
 | `stance`, `action_state`, `action_frame` | what the defender was doing on the frame before the press |
@@ -119,7 +121,6 @@ There are no game files or replays here. Player names are left out, apart from t
 | `analog_value` | the light press, for ADT. Blank for other presses |
 | `attempt_likelihood` | how likely the press was a powershield attempt, 0 to 1 |
 | `it_worked`, `zps_would_have_worked` | what really happened, and whether ZPS on the same frame would have reflected it |
-| `counted_by_the_old_rule` | counted by the first, simpler rule: anything up to 15 frames early |
 
 `ranked_situations.csv.gz` has the same columns where it can. Instead of ratings it has `defender_rank` and `attacker_rank`, `match` is a made-up number for the match, and `port` tells its two players apart. A likelihood of 0 means the press was almost certainly an ordinary shield. The page leaves those out.
 
