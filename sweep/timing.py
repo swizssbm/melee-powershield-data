@@ -5,6 +5,9 @@ from sit import SL
 A0,B0=-10,14 # the press frames when.py tried, counted from the real press
 MINE=() # player codes: one player with several accounts. "Port 1" offline in their own folder is theirs too
 def load():
+    R=pd.read_pickle("all2.pkl").reset_index(drop=True)
+    if "ex" in R: # named/nwdata.py keeps everything in one table
+        d=np.arange(A0,B0+1); R["hit"]=[next((float(d[i]) for i,c in enumerate(x[0]) if c=="h"),np.nan) for x in R.ex]; R["ref"]=R.hit.fillna(R.u.astype(float)+(R.hit-R.u.astype(float)).groupby(R.grp).transform("median")); return R
     R=pd.read_pickle("all2.pkl").reset_index(drop=True); L=pd.read_pickle("likely.pkl"); Z=__import__("zlist").ZL(); nm={os.path.basename(z[0])+"|"+z[1]:f"z{i:05d}.slp" for i,z in enumerate(Z)}
     K={(nm.get(f,f),n):(w,i,u,g,z) for f,n,w,i,u,g,z in zip(L.f,L.n,L.who,L.i,L.u,L.grp,L.zt)}; q=[K.get(k,(None,None,np.nan,None,False)) for k in zip(R.file,R.n)]; R["pl"],R["port"],R["u"],R["grp"],R["zt"]=zip(*q)
     E={(r[0],r[1],SL[r[2]]):r[6:] for p in range(3) for r in json.load(open(f"exact_{p}.json"))}; R["ex"]=[E.get(k) for k in zip(R.file,R.n,R.who)]
@@ -38,6 +41,6 @@ if __name__=="__main__":
     O={}; has=~np.array(no)&np.isfinite(R.ref.to_numpy())&(R.p>0).to_numpy(); me=who=="me"
     for g in ("falco","slow"):
         a=has&(R.grp==g).to_numpy(); O[g]={}
-        for n,m in (("Swiz",a&me),("everyone else",a&~me)):
+        for n,m in (("one player",a&me),("everyone else",a&~me)):
             mu,s=fit(R,m); G_=grids(R,m); O[g][n]=[round(float(mu),2),round(float(s),2)]; w=R.p[m]; T=[np.average(P[m][:,t,-A0],weights=w) for t in range(4)]; print(g,n,round(w.sum()),"middle",round(mu,2),"spread",round(s,2),"| on the real frame, normal/ZPS/ADT49/ADT94",np.round(100*np.array(T),1).tolist(),"| from the curve",np.round(100*np.array(chance(G_,mu,s,True)),1).tolist(),"| with presses after the hit",np.round(100*np.array(chance(G_,mu,s)),1).tolist())
     json.dump(O,open("spread.json","w")); print(O)

@@ -4,7 +4,7 @@
 # Two groups of presses are known (Dec 27):
 #   light shields with no click and no Z are ordinary shields. They are never counted, and they say how ordinary shields are spread in time
 #   every ZPS try, landed or not (A held, Z and a digital shield press up to 6 frames apart, either one first), is an attempt. Its likelihood is 1.
-#   The model learns nothing from those: hardly anyone uses ZPS and 94% of the tries are the user's own, so they say how one player times ZPS, not what other attempts look like.
+#   The model learns nothing from those: hardly anyone uses ZPS and 94% of the tries in the first set of replays were one player's, so they say how that player times ZPS, not what other attempts look like.
 #   They are only used to check it (likelytest.py)
 import sys,json,glob
 from rule import *
@@ -58,7 +58,7 @@ def design(d,react=REACT):
     quick=np.where(d.grp=="slow",d.aage,d.jage.fillna(99)); X["too_soon"]=(quick<react).astype(float)
     for t in ("adt","late"): X["press_"+t]=((d.press==t)&~d.zt).astype(float)
     s=d.s0; X["dash"]=(s==20).astype(float); X["run"]=(s==21).astype(float); X["crouch"]=s.between(39,41).astype(float); X["land"]=(s.isin([42,43])|s.between(70,74)).astype(float); X["walk"]=s.between(15,17).astype(float); X["other_state"]=(~(s.isin([14,18,20,21,42,43])|s.between(15,17)|s.between(39,41)|s.between(70,74))).astype(float)
-    X["others"]=(d.src=="zip").astype(float) # someone else's replays: outside the user's own folder fewer shields are attempts
+    X["others"]=(d.src=="zip").astype(float) # replays that did not come from the ZPS player's folder: fewer shields are attempts there
     X["close"]=(d.adist<25).astype(float); X["far"]=(d.adist>60).astype(float); X["low_shield"]=(d.hp<30).astype(float)
     for k in (49,95,99,58,59,60,61,106,94,86,48): X[f"k{k}"]=(d.kind==k).astype(float)
     X["nojump"]=((d.kind==55)&~d.sh).astype(float); return pd.DataFrame(X,index=d.index)

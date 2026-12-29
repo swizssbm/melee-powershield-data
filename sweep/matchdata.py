@@ -10,7 +10,7 @@ PO="stand_front stand_back crouch_front crouch_back crouch_down stand_up walk_sl
 R["k"]=[95+.1*(1 if i==1 else 0) if a==95 else a for a,i in zip(R.kind,R.ist)]; kinds=json.load(open("rk_kinds.json")) if os.path.exists("rk_kinds.json") else [q for q in KN if (R.k==q).any()]; # rk_kinds.json = the list with the ranked matches' projectiles, from ranked/rkdata.py
 assert not set(R.k)-set(KN)
 a=adtmix(R); V5=np.stack([V[:,:,0],V[:,:,1],V[:,:,T.index("adt49")],V[:,:,T.index("adt94")],V[:,:,2:]@a],2)
-pl={"Cody Schwab":1,"Zain":2,"Hungrybox":3}; main={1:"fox",2:"marth",3:"jigglypuff"}; who=[pl.get(d,0) if main.get(pl.get(d,0))==w else 0 for d,w in zip(R.dname,R.who)]
+pl={"Cody Schwab":1}; main={1:"fox"}; who=[pl.get(d,0) if main.get(pl.get(d,0))==w else 0 for d,w in zip(R.dname,R.who)]
 c=R.file.astype("category").cat.codes.to_numpy(); f=np.random.default_rng(5).permutation(c.max()+1)[c]; typ=np.where(R.src=="own",0,np.where(R.set.isna(),1,2))
 band=lambda e:np.select([e.isna()]+[e>=t for t in (2700,2500,2200,2000,1800)],[0,2700,2500,2200,2000,1800],1) # the page only needs the cutoffs, not anybody's rating
 o,first,gap=outcomes(R) # what was pressed and whether it worked: see outcome.py. +32 = a failed ZPS with Z first

@@ -32,4 +32,4 @@ if __name__=="__main__":
     k={(a,b):c for a,b,c in zip(d.file,d.n,d.i)}; m55=[look(r["src"],r["file"],k.get((r["file"],r["n"])),r["who"],"falco") for r in R]; mA=[look(r["src"],r["file"],r["port"],r["who"],SLUG[r["own"]] if 0<=r["own"]<27 else None) for r in A]
     json.dump([m55,mA],open("meta.json","w"))
     for nm,m,Q in (("falco",m55,R),("other",mA,A)):
-        x=pd.DataFrame(m); print(nm,len(x),"tournament or known",x.de.notna().sum(),{t:(int((x.de>=t).sum()),int((x.ae>=t).sum()),int(((x.de>=t)&(x.ae>=t)).sum())) for t in (1800,2000,2200,2500,2700)}); x["who"]=[q["who"] for q in Q]; print(x[x.dn.isin(["Cody Schwab","Zain","Hungrybox"])].groupby(["dn","who"]).size().to_dict())
+        x=pd.DataFrame(m); print(nm,len(x),"tournament or known",x.de.notna().sum(),{t:(int((x.de>=t).sum()),int((x.ae>=t).sum()),int(((x.de>=t)&(x.ae>=t)).sum())) for t in (1800,2000,2200,2500,2700)}); x["who"]=[q["who"] for q in Q]; print(x[x.dn.isin(["Cody Schwab"])].groupby(["dn","who"]).size().to_dict())
