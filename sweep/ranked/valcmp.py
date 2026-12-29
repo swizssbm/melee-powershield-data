@@ -1,4 +1,4 @@
-# the new way of collecting moments against the old one, on the same games of the user's own folder: the inputs of the simulation, then the frames it gives for a few characters
+# the new way of collecting moments against the old one, on the same games: the inputs of the simulation, then the frames it gives for a few characters
 import sys; part=int(sys.argv[2])
 import cdplib,glob; from cdplib import *; import numpy as np,pandas as pd
 cdplib.PAGE="file:///"+os.getcwd().replace("\\","/")+"/page.html"; a=pd.read_pickle("../idea/all2.pkl"); V=np.load("../idea/all.npy",mmap_mode="r"); C=sorted(json.load(open("attrs.json"))); F={os.path.basename(p) for p in json.load(open("../rk/files_val.json"))}
