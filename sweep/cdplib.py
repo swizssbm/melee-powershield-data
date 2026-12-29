@@ -3,7 +3,8 @@ SP=os.path.dirname(os.getcwd()); HOME=os.environ.get("PS_HOME","."); PAGE=""  # 
 LOW=0x4000 if "low" in sys.argv else 0
 PORT=int(sys.argv[1]); PROF=SP+"\\edge_cdp%d"%PORT
 def start():
-    global E; E=subprocess.Popen([os.environ.get("BROWSER_EXE",r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"),"--headless=new","--disable-gpu","--no-first-run","--remote-debugging-port=%d"%PORT,"--window-size=1250,1500","--user-data-dir="+PROF,"about:blank"],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL,creationflags=LOW)
+    global E; shutil.rmtree(PROF,ignore_errors=True) # a leftover profile of an earlier check would keep that check's saved choices
+    E=subprocess.Popen([os.environ.get("BROWSER_EXE",r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"),"--headless=new","--disable-gpu","--no-first-run","--remote-debugging-port=%d"%PORT,"--window-size=1250,1500","--user-data-dir="+PROF,"about:blank"],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL,creationflags=LOW)
     for _ in range(60):
         try: T=json.load(urllib.request.urlopen("http://127.0.0.1:%d/json"%PORT)); break
         except Exception: time.sleep(.25)
