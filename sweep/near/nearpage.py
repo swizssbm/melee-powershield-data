@@ -1,6 +1,6 @@
 # data/sweep/near_*.npz -> window-explorer/sim-data.js and window-explorer/heights/<number>.js
 import os; HOME=os.environ.get("PS_HOME",".")
-# "types" (needs only data/sweep/near_falco_*.npz) writes window-explorer/falco-types.js: Falco's lasers again, split into the five height types
+# "types" (needs only data/sweep/near_falco_*.npz and near_lasers_by_height.npz) writes window-explorer/falco-types.js: Falco's lasers again, split into the five height types and by what each laser does to the character in that stance (see fit)
 # parts: "falco", "fox", "rest" work out their pieces (run them side by side), then "join" writes the page files and data/sweep/simulation_windows.npz + simulation_summary.csv, which the charts use
 import numpy as np, pandas as pd, json, sys, os, zlib, base64
 D=HOME; S=D+"\\data\\sweep\\"; W=D+"\\window-explorer\\"; F4=["digital","zps","adt49","adt94"]; H12=list(range(60,0,-5))
@@ -13,7 +13,10 @@ def seen(k): # the heights 98% of the real ones came in at, when they reached th
     if k==55: return [4.4927,20.7527]
     c=pd.read_csv(S+"work\\contact_heights.csv"); h=c["at"][c.k==k]; return [max(0.,round(float(h.quantile(.01)),2)),min(30.,round(float(h.quantile(.99)),2))]
 avg=lambda f,n:np.divide(f,n,out=np.zeros(f.shape),where=n>1e-6)
-part=sys.argv[1]
+def fit(P,Y,e=.005): # what every laser does to a character in a stance, at full shield. P: ...,heights,20 shares. 0 hits and normal can, 1 hits too high, 2 hits too low, 3 hits in a gap, 4 overhead normal can, 5 overhead only ZPS can, 6 out of reach, 7 Link's shield. +16 = normal can reflect it somehow
+    hit,hy=P[...,0],P[...,2]; can=P[...,3:7].sum(-1)>=e; zps=P[...,7:11].sum(-1); h=hit>=e; ch=P[...,3]>=e*np.maximum(hit,e); hi=np.where(can.any(-1),np.where(can,Y,-1e9).max(-1),np.inf)[...,None]; lo=np.where(can.any(-1),np.where(can,Y,1e9).min(-1),np.inf)[...,None]
+    return (np.where(~h&(hy>=e),7,np.where(~h&can,4,np.where(~h&(zps>=e),5,np.where(~h,6,np.where(ch,0,np.where(np.isinf(hi)|(Y>hi),1,np.where(Y<lo,2,3)))))))+16*can).astype("u1")
+part=sys.argv[1] if __name__=="__main__" else ""
 if part=="falco":
     z=np.load(S+"near_falco_real_heights.npz"); P=z["shares"].astype(float); R=z["frames"][...,:2]; wy=[str(w) for w in z["ways"]]; n=P[...,:2].sum(2) # 25,8,2
     full=np.array([[wy.index(f"{t}|{h}") for h in range(1,61)] for t in F4]); f=R[:,:,:,full.ravel()].astype("f8").sum(2).reshape(25,8,4,60,2)
@@ -64,9 +67,15 @@ if part=="join":
     pd.DataFrame(T,columns="projectile shots_counted character stance normal zps adt49 adt94".split()).to_csv(S+"simulation_summary.csv",index=False,encoding="utf-8-sig"); print("simulation_windows.npz",round(os.path.getsize(S+"simulation_windows.npz")/1e6,1),"MB, summary rows",len(T))
 if part=="types":
     z=np.load(S+"near_falco_real_heights.npz"); wy=[str(w) for w in z["ways"]]; m=np.load(S+"near_falco_more_stances.npz"); H=pd.read_csv(S+"falco_height_breakdown.csv"); Y=H.drop_duplicates("laser_id").sort_values("laser_id").height.to_numpy(); ty=(Y[:,None]>np.array([7.5,9.7,14.5,18])).sum(1) # the same cuts as simulator/js/heights.js: very low, low, mid, high, very high
-    P=z["shares"].astype(float); R=z["frames"][...,:2]; full=np.array([[wy.index(f"{t}|{h}") for h in range(1,61)] for t in F4]).ravel(); ad=np.array([[wy.index(f"adt{v}|{h}") for h in (60,45,30,15)] for v in range(43,141)]).ravel(); MN,MF=m["shares"][...,:2].astype(float),m["frames"][...,:2]; o={k:[] for k in "n las adt mn mf out hy".split()}
-    for b in range(5):
-        j=np.flatnonzero(ty==b); X=P[:,:,j]; r=R[:,:,j]; n=X[...,:2].sum(2); mn=MN[:,:,j].sum(2); e=n[:,:,None,None]
-        o["n"].append(n/len(j)); o["las"].append(avg(r[:,:,:,full].astype("f8").sum(2).reshape(25,8,4,60,2),e).transpose(4,0,1,2,3)); o["adt"].append(avg(r[:,:,:,ad].astype("f8").sum(2).reshape(25,8,98,4,2),e).transpose(4,3,0,1,2)); o["mn"].append(mn/len(j)); o["mf"].append(avg(MF[:,:,j].astype("f8").sum(2),mn[:,:,None,None]).transpose(4,0,1,2,3)); o["out"].append(1-X[...,:3].sum(-1).mean(-1)); o["hy"].append(X[...,2].mean(-1))
-    u=lambda x,q:np.clip(np.round(np.stack(x)*q),0,65535).astype("u2"); O={k:pk2(u(v,60000 if k in("n","mn","out","hy") else 1000)) for k,v in o.items()}; O["Y"]=[[round(float(Y[ty==b].min()),2),round(float(Y[ty==b].max()),2),int((ty==b).sum())] for b in range(5)]; print(O["Y"],{k:round(len(v)/1000) for k,v in O.items()},"kB"); open(W+"falco-types.js","w",encoding="utf-8",newline="\n").write("window.TYPES="+json.dumps(O)+";\n")
-    for b in range(5): print(b,[round(float(x),3) for x in np.nanmean(np.where(o["n"][b].sum(-1)[...,None]>25/60000,(o["n"][b][:,:,None]*o["las"][b][...,59].transpose(1,2,3,0)).sum(-1)/np.maximum(o["n"][b].sum(-1),1e-9)[...,None],np.nan).reshape(-1,4),0)])
+    # every character and stance has its 47 lasers in a few bunches: same height type and same group. The page adds up the bunches that fit the choices
+    P=z["shares"].astype(float); R=z["frames"][...,:2]; full=np.array([[wy.index(f"{t}|{h}") for h in range(1,61)] for t in F4]).ravel(); ad=np.array([[wy.index(f"adt{v}|{h}") for h in (60,45,30,15)] for v in range(43,141)]).ravel(); MP,MF=m["shares"].astype(float),m["frames"][...,:2]
+    def bunches(P): # -> how many per character and stance, and [character, stance, type, group, which lasers]
+        G=fit(P,Y); L=[(c,p,b,g,np.flatnonzero((ty==b)&(G[c,p]==g))) for c in range(P.shape[0]) for p in range(P.shape[1]) for b in range(5) for g in np.unique(G[c,p][ty==b])]; k=np.zeros(P.shape[:2],"u1"); [k.__setitem__((c,p),k[c,p]+1) for c,p,*_ in L]; return k,L
+    u=lambda x,q:np.clip(np.round(np.stack(x)*q),0,65535).astype("u2"); O={}
+    per=lambda f,x,j:f/np.where(np.round(x/len(j)*60000)>0,x,len(j)) # frames per laser that hits or nearly misses. At the edges of a dash a few near misses have frames but no amount: those are stored per laser of the bunch, and the page adds them to the near misses of the others
+    k,L=bunches(P); one=[P[c,p][j,:2].sum(0) for c,p,b,g,j in L]; O.update(k=pk(k),ty=pk(np.array([b for _,_,b,_,_ in L],"u1")),gr=pk(np.array([g for *_,g,_ in L],"u1")),m=pk(np.array([len(j) for *_,j in L],"u1")),n=pk2(u([x/len(l[4]) for x,l in zip(one,L)],60000)),hy=pk2(u([P[c,p][j,2].mean() for c,p,b,g,j in L],60000)[None]),
+      las=pk2(u([per(R[c,p][j][:,full].astype("f8").sum(0).reshape(4,60,2),x,j).transpose(2,0,1) for x,(c,p,b,g,j) in zip(one,L)],1000)),adt=pk2(u([per(R[c,p][j][:,ad].astype("f8").sum(0).reshape(98,4,2),x,j).transpose(2,1,0) for x,(c,p,b,g,j) in zip(one,L)],1000)))
+    k2,L2=bunches(MP); two=[MP[c,p][j,:2].sum(0) for c,p,b,g,j in L2]; O.update(k2=pk(k2),ty2=pk(np.array([b for _,_,b,_,_ in L2],"u1")),gr2=pk(np.array([g for *_,g,_ in L2],"u1")),m2=pk(np.array([len(j) for *_,j in L2],"u1")),n2=pk2(u([x/len(l[4]) for x,l in zip(two,L2)],60000)),f2=pk2(u([per(MF[c,p][j].astype("f8").sum(0),x,j).transpose(2,0,1) for x,(c,p,b,g,j) in zip(two,L2)],1000)))
+    A=fit(np.load(S+"near_lasers_by_height.npz")["falco_shares"].astype(float),np.arange(300)/10); O["at"]=pk(A) # the same groups for the height chart, every 0.1 units
+    O["Y"]=[[round(float(Y[ty==b].min()),2),round(float(Y[ty==b].max()),2),int((ty==b).sum())] for b in range(5)]; print(O["Y"],len(L),"bunches,",len(L2),"in the finer stances",{k:round(len(v)/1000) for k,v in O.items()},"kB"); open(W+"falco-types.js","w",encoding="utf-8",newline="\n").write("window.TYPES="+json.dumps(O)+";\n")
+    B=np.load(S+"simulation_windows.npz"); G=fit(P,Y); assert ((G&15)==B["falco_group"]).all() and ((G>>4)==B["falco_normal_can"]).all(); print("groups match the saved ones; how many of the 47 at 0.1 steps say the same:",round(float((A[:,:,np.round(Y*10).astype(int)]==G).mean()),3))
