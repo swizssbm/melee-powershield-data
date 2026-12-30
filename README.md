@@ -32,6 +32,8 @@ In the ranked matches, attempts against Falco's lasers work about equally often 
 
 The height of the laser matters a lot. In the same replays ZPS has about 1.4 times the normal window against Falco's low and very low lasers, 1.8 times against mid ones and 2.8 times against high ones. Both pages can be filtered by height type.
 
+The real replays page also breaks down Falco's short hop lasers by height, by the frame B was pressed and by what they do to the defending character, with the average window for every stance in each group. There is no agreed meaning of low, mid, high, early or late, so you can move those groups yourself. It counts the lasers people shielded against, not every laser that was fired.
+
 The same laser can go over a crouching Fox and hit a standing Marth, so both pages can also sort the lasers by what they do to the defending character in that stance: go overhead, hit but too high for a normal powershield, can be reflected by a normal powershield, or hit but too low for one. Crouching, standing, walking, and dashing or running toward or away each have their own list.
 
 See also the [powershield simulator](https://swizssbm.github.io/melee-powershield-simulator/) ([code](https://github.com/swizssbm/melee-powershield-simulator)), where you can try a press or check your own replays, and the [Dolphin test results](https://github.com/swizssbm/melee-powershield-windows) for Falco's lasers.
