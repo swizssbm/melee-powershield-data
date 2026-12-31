@@ -15,3 +15,7 @@ ok_=~np.isnan(X); print("valid timings per drift",[C.Counter(ok_[:,w].sum(1)).mo
 import csv
 D=pd.read_csv(os.path.join(HOME,r"data\sweep\real_situations.csv")); B=D.loc[ix[bad],["file","n","port","defender_character","action_state","action_frame","posture","press","height","it_worked"]].copy(); B["j"]=j[bad]; B["typ"]=typ[bad]; print(B.to_string())
 json.dump([[r.file,int(r.n),int(r.port)-1] for r in B.itertuples()],open("bad.json","w"))
+# lasers of nearly the same height must have nearly the same windows, whatever the drift. This failed until Dec 30: stored answers of one laser were read as another's
+Y=[18.85,20.75,17.25,20.44,13.75,16.94,19.96,10.25,13.44,16.46,19.31,6.75,9.94,12.96,15.81,18.49,6.44,9.46,12.31,14.99,17.5,5.96,8.81,11.49,14,16.34,5.31,7.99,10.5,12.84,15.01,4.49,7,9.34,11.51,13.51,5.84,8.01,10.01,11.84,4.51,6.51,8.34,10,4.84,6.5,7.99,4.49,5.81]; bits=np.unpackbits(m.astype("<u2").view(np.uint8).reshape(n,4,4,49,2),axis=4).sum(4); worst=0
+for w in range(4): full=ok_[:,w].sum(1)>=48; s=bits[full,w].mean(0); worst=max([worst]+[abs(s[t,a]-s[t,b]) for t in range(4) for a in range(1,49) for b in range(1,a) if abs(Y[a]-Y[b])<=.06])
+print("biggest difference between lasers of nearly the same height:",round(float(worst),3)); assert worst<.12

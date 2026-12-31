@@ -14,15 +14,23 @@ Run in a working folder that has `page.html` (an empty page with these scripts i
 
 1. `cov.py <port> <part> <parts> low`, three at a time, about 6 minutes. Writes `cov_<part>.json`.
 2. `covs.py` joins them as `cov.npz` and compares every press at its real timing with the match.
-3. `coverpack.py <melee-ps folder>` writes `window-explorer/coverage-data.js` (3.2 MB).
+3. `moves.py <melee-ps folder>` prints the best frames per movement (`AT` in `coverview.js`) and says so when the page has others.
+4. `coverpack.py <melee-ps folder>` writes `window-explorer/coverage-data.js` (3.2 MB).
 
 ## Checks
 
 - `drift.js` against 4,994 real jumps: Falco in the right place on every frame of 4,916. Fast fall frame and laser direction right in all 4,254 short hop lasers, first laser position exact in 4,230 of 4,248.
-- `covs.py`: at the real timing and press frame, 7,531 of 7,545 presses (99.8%) come out as in the match.
+- `covs.py`: at the real timing and press frame, 7,539 of 7,545 presses (99.9%) come out as in the match. It also stops when lasers of nearly the same height have different windows (biggest difference allowed 0.12 frames).
+- The stored answers in `coverage.js` (one per laser and laser age) give the same result as working every one out again: 109,760 of 109,760 windows on 58 games. Until December 30, 2026 (evening) two of them could share a number, so 19 of the 49 timings could get the answers of the next laser. That made normal and ZPS too small and ADT 49 too big, most of all on back jumps (22% of the windows wrong there, 13.5% in all).
 - `dolphin.py <port> <part> <parts> low`, then `dolphincmp.py`: 25 characters standing 120 units from a Falco who jumps straight up, against the windows measured in Dolphin. 4,340 of 4,900 are identical and nearly all others are one frame longer or shorter. Best press frame and lasers caught, here / Dolphin: normal 5.7 on frame 48 / 5.5 on 48, ZPS 11.5 on 46 / 11.1 on 47, ADT 49 6.1 on 45 / 6.3 on 45, ADT 94 7.4 on 45 / 7.2 on 46.
-- `covcheck.py`: the page's averages worked out again in Python. They match to two decimals for every drift, the distance filter, one character, and "only those that would hit".
+- `covcheck.py` and `moves.py`: the page's averages worked out again in Python. They match to two decimals for every drift, one character, and "only those that would hit".
 - `pagecheck.py <port> low`: the replay page against `cov.npz` on 60 games. All 127 presses that are in both give the same answer for all 784 combinations.
+
+## Which frame to press on
+
+It depends on the spacing, because the laser flies 5 units a frame. The page measures it from where Falco jumps to where the defender shields, since that is what somebody can still react to. That alone is no better than one fixed frame: Falcos who are far away mostly jump forward and Falcos who are close mostly jump back. Together with whether he is moving away (48%), in place (22%) or toward the defender (30%) it is as good as knowing where he fires. Normal / ZPS, ZPS always landed: one fixed frame 6.6 / 11.5, spacing alone 6.1 / 10.4, his movement as well 9.4 / 16.0, each exact situation 11.8 / 18.9.
+
+One frame per 5 units was checked against the situations within 7.5 units of each spacing: from 30 to 90 units the best frame there is almost always the same or one off, and the page's frame catches at most half a laser less. Not under 30 units, and not for a Falco who jumps toward the defender from under 40 units, which is rare.
 
 ## How the jumps are changed
 

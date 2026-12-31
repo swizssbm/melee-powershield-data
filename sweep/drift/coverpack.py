@@ -10,7 +10,7 @@ v,inv,c=np.unique(m,return_inverse=True,return_counts=True); o=np.argsort(-c,kin
 ph=np.where(bad[:,0,5],0,np.mod(np.nan_to_num(X[:,0,5]),5)); s=np.lexsort((ph,D.action_state.to_numpy()[ix],D.defender_character.to_numpy()[ix].astype(str))); a,q,mi,h,ix=a[s],q[s],mi[s],h[s],ix[s]; g=[R[i] for i in s]
 t=lambda x: np.transpose(x,(1,0,3,2)); far=t(mi).ravel(); e=np.flatnonzero(far>=255); da=np.transpose(a,(1,0,2)).copy(); da[...,1:]-=np.transpose(a,(1,0,2))[...,:-1]
 Z={}; pk=lambda k,x: Z.__setitem__(k,base64.b64encode(zlib.compress(np.ascontiguousarray(x).tobytes(),9)).decode())
-pk("ix",ix.astype("<u2")); pk("a",(da&255).astype("u1")); pk("q",t(q).astype("u1")); pk("m",np.minimum(far,255).astype("u1")); pk("h",np.packbits(h.astype("u1"),bitorder="little")); pk("p",np.array([min(255,max(0,r[6])) for r in g],"u1")); pk("g",np.clip([round(r[7]) for r in g],-127,127).astype("i1"))
+pk("ix",ix.astype("<u2")); pk("a",(da&255).astype("u1")); pk("q",t(q).astype("u1")); pk("m",np.minimum(far,255).astype("u1")); pk("h",np.packbits(h.astype("u1"),bitorder="little")); pk("p",np.array([min(255,max(0,r[6])) for r in g],"u1")); pk("g",np.array([round(r[7]) for r in g],"<i2")); pk("v",np.array([2 if r[15]>.5 else 0 if r[15]<-.5 else 1 for r in g],"u1")) # Falco at the jump: moving away, in place, toward the defender
 out=dict(n=n,lo=int(lo),masks=[int(v[i]) for i in o],far=[[int(i),int(far[i])] for i in e],of=len(O),why={},**Z)
 for r in O: out["why"][r[1] or "used"]=out["why"].get(r[1] or "used",0)+1
 f=M+"/window-explorer/coverage-data.js"; open(f,"w",encoding="utf-8").write("window.COVER="+json.dumps(out,separators=(",",":"))+";\n"); print(n,"presses",{k:round(len(x)/1e6,2) for k,x in Z.items()},"MB, rare masks",len(e),out["why"])
