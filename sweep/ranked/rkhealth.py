@@ -8,7 +8,7 @@ if sys.argv[1]=="pick":
     fr=json.load(open("rkq_from.json"))+[10**9]
     for k in range(len(fr)-1):
         q=json.load(open(f"rkq/{k}.json")); Q+=[{x:v for x,v in q[a-fr[k]].items() if x not in("pt","press","v")} for a in at[(at>=fr[k])&(at<fr[k+1])]]
-    os.makedirs("rkhq",exist_ok=True); [os.remove(f) for f in glob.glob("rkhq/*.json")]
+    os.makedirs("rkhq",exist_ok=True); [os.remove(f) for f in glob.glob("rkhq/*.json")+glob.glob("rkhealth/*.npy")] # answers for an older sample have the same file names and must not be kept
     for b in range(0,len(Q),5000): json.dump(Q[b:b+5000],open(f"rkhq/{b//5000}.json","w"))
     np.savez("rk_health_rows.npz",ix=ix,cls=cls[ix],share=share,w=np.array(share)[cls[ix]]); print(len(ix),"of",len(R),"share",share,np.bincount(cls[ix]).tolist()); sys.exit()
 part,parts=int(sys.argv[2]),int(sys.argv[3])
