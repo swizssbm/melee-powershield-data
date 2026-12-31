@@ -1,9 +1,9 @@
 // Bulk version of the simulator. Instead of playing out one laser position at a time, it works out the whole stretch of
 // positions where a press reflects. Same poses, sizes and order of checks as trial.js, so every distance is covered exactly.
 // The projectile flies in the +x direction. Facing -1 = facing it. X0 = its position on the press frame.
-(function(G){'use strict'; const {f}=G.PSE,{invLen}=G.PST; const PCD=new DataView(G.PSE.b64(G.PSD.pcd).buffer);
+(function(G){'use strict'; const {f}=G.PSE,{invLen}=G.PST; let PCD=null; // the game's settings, read when the first character is loaded: the public page has them only once the disc is read
 const LASER={r:1.1718,off:[.7812,3.6443,6.5074,9.3744],v:5,dmg:3}, LOOP=new Set([2,3,4,5,6,7,8,9,13,31,32,33,211]);
-const load=c=>new Promise((ok,no)=>{ const D=G.PSD; const add=u=>new Promise((y,n)=>{ const s=document.createElement('script'); s.src=G.BASE+u; s.onload=y; s.onerror=n; document.body.appendChild(s) });
+const load=c=>new Promise((ok,no)=>{ const D=G.PSD; if(!PCD) PCD=new DataView(G.PSE.b64(D.pcd).buffer); const add=u=>new Promise((y,n)=>{ const s=document.createElement('script'); s.src=G.BASE+u; s.onload=y; s.onerror=n; document.body.appendChild(s) });
   (async()=>{ if(!D.chars[c]) await add('data/'+c+'.js'); if(!(D.more&&D.more[c])) await add('data/more/'+c+'.js'); const S=new G.PST.Sim(new G.PSS.Char(D.chars[c],PCD),D.meta[c]); S.R=new G.PSR.Replay(S,D.more[c]); ok(S) })().catch(no) });
 // ---------- timelines: what the defender does, frame by frame ----------
 class Play{ constructor(S,face=-1){ this.S=S; this.Ch=S.Ch; this.st={}; this.dy=S.Ch.C.dyn?S.swing('stand',0):null; this.T=[]; this.x=0; this.gv=0; this.face=face; this.act=14 }
