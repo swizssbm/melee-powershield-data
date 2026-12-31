@@ -34,6 +34,8 @@ The height of the laser matters a lot. In the same replays ZPS has about 1.4 tim
 
 The real replays page also breaks down Falco's short hop lasers by height, by the frame B was pressed and by what they do to the defending character, with the average window for every stance in each group. There is no agreed meaning of low, mid, high, early or late, so you can move those groups yourself. It counts the lasers people shielded against, not every laser that was fired.
 
+It also shows how many of his lasers one press would catch. Falco can fire a short hop laser in 49 ways, and you usually have to choose when to press before you know which one is coming. So about 7,300 real attempts from Cody Schwab's replays and the tournament sets were played again with all 49 timings, with Falco drifting as he really did, straight up, forward or back. Pressing on the best single frame after his jump catches 6.5 of the 49 with a normal powershield and 11.4 with ZPS. With the best frame for each exact situation it is 11.1 and 17.9. Ranked matches are not part of this, because the full stick movement in them wasn't kept. How it works and how it was checked is in [`sweep/drift`](sweep/drift/README.md).
+
 The same laser can go over a crouching Fox and hit a standing Marth, so both pages can also sort the lasers by what they do to the defending character in that stance: go overhead, hit but too high for a normal powershield, can be reflected by a normal powershield, or hit but too low for one. Crouching, standing, walking, and dashing or running toward or away each have their own list.
 
 See also the [powershield simulator](https://swizssbm.github.io/melee-powershield-simulator/) ([code](https://github.com/swizssbm/melee-powershield-simulator)), where you can try a press or check your own replays, and the [Dolphin test results](https://github.com/swizssbm/melee-powershield-windows) for Falco's lasers.
@@ -78,7 +80,7 @@ The **real replays** set only uses moments that came up in matches: Cody Schwab'
 
 ## How accurate is it?
 
-The simulator gave the same answer as the real match in 99.8% of 425,168 presses from the ranked matches, against every kind of projectile. In Cody Schwab's Slippi replays and the tournament sets it is 99.7% of 14,136. Most of the wrong ones there are Fox dashing away from a laser. For moments from real matches it starts from what the defender did in the 70 frames before the press, because a landing or a crouch can let a laser's front pass over them while its tail still reaches their shield.
+The simulator gave the same answer as the real match in 99.8% of 425,168 presses from the ranked matches, against every kind of projectile. In Cody Schwab's Slippi replays and the tournament sets it is 99.9% of 14,136. For moments from real matches it starts from what the defender did in the 70 frames before the press, because a landing or a crouch can let a laser's front pass over them while its tail still reaches their shield.
 
 Which of Falco's lasers hit, pass by or get stopped by Link's shield was also compared with a test in the real game: 4,622 of 4,670 agree. 47 of the other 48 are dashes that had already turned into runs in that test, and one is unexplained (Donkey Kong dashing away).
 
@@ -103,7 +105,7 @@ Not covered: Sheik's needles, Mewtwo's Shadow Ball, Pikachu's Thunder, thrown it
 | `data/ranked_windows.npz`, `ranked_windows_2.npz` to `ranked_windows_6.npz` | the window for each of those rows, up to 80,000 rows in each file (`first_row` says where it starts, counted from 0), for 25 characters and normal, ZPS, ADT 49, ADT 94 and ADT as pressed. Stored as codes: frames = 32 × (code ÷ 254)² |
 | `data/falco_windows_*.npz` | every ADT value and shield health for each of Falco's lasers, five characters per file |
 | `chart_scripts/` | `python chart_scripts/draw_charts.py` redraws every chart and the PDF (needs `numpy`, `pandas` and `matplotlib`) |
-| `sweep/` | the scripts that did the simulating and counting. `sweep/near/` is the simulation with near misses, `sweep/ranked/` the ranked matches, `sweep/named/` Cody Schwab's replays and the tournament sets |
+| `sweep/` | the scripts that did the simulating and counting. `sweep/near/` is the simulation with near misses, `sweep/ranked/` the ranked matches, `sweep/drift/` how many of Falco's timings one press catches, `sweep/named/` Cody Schwab's replays and the tournament sets |
 
 There are no game files or replays here. Player names are left out, apart from Cody Schwab. Ratings are rounded down to the cutoffs the page uses.
 
