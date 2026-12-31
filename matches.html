@@ -158,7 +158,7 @@
   <ul id="how"></ul>
 </div></section>
 <div id="tip"></div>
-<script src="shared.js?v=6a018aff"></script><script src="coverview.js?v=5997b857"></script>
+<script src="shared.js?v=6a018aff"></script><script src="coverview.js?v=a9c75be6"></script>
 <script src="match-data.js?v=5e126e2b"></script>
 <script>
 const ELO=[[0,'Any'],[1800,'1800+'],[2000,'2000+'],[2200,'2200+'],[2500,'2500+'],[2700,'2700+'],[-2500,'Known, under 2500']];
@@ -297,7 +297,7 @@ const ELO=[[0,'Any'],[1800,'1800+'],[2000,'2000+'],[2200,'2200+'],[2500,'2500+']
   $('lzKey').innerHTML=TN.map((t,i)=>`<span><i style="background:${COL[i]}"></i>${t}</span>`).join(''); seg('lzTech','lzt','Technique',[...TN.map((n,t)=>[t,n]),[5,'All of them']],LT); seg('lzRows','lzr','Rows',[['groups','Grouped'],['all','Every stance']],LR); $('lzTech').onchange=e=>{ LT=+e.target.value; winTables() }; $('lzRows').onchange=e=>{ LR=e.target.value; shorts(S()) };
   // ---------- how many of the 49 timings one press catches (coverview.js) ----------
   // Only the replays that were still here when this was made: Cody Schwab's and the tournament sets. CD = the answers, CR = the row of a press in them, or -1
-  let CV=null,CD=null,CR=null,cvNear=false,cvLoad=null; const covers=()=>cvLoad||(cvLoad=(async()=>{ await file('coverage-data.js?v=2419636c'); const C=window.COVER,n=C.n,U=unpack,[ix,a,b,m,h,p,g]=await Promise.all([U(C.ix,Uint16Array),U(C.a),U(C.q),U(C.m),U(C.h),U(C.p),U(C.g,Int8Array)]),far=new Map(C.far),D2={n,ix,P:new Uint8Array(n*784),M:new Uint16Array(n*784),V:new Uint8Array(n*196),H:new Uint8Array(n*49),R:p,g,post:Uint8Array.from(ix,i=>q.post[i]),who:Uint8Array.from(ix,i=>q.who[i]),of:C.of}; window.COVER=null;
+  let CV=null,CD=null,CR=null,cvNear=false,cvLoad=null; const covers=()=>cvLoad||(cvLoad=(async()=>{ await file('coverage-data.js?v=5b613343'); const C=window.COVER,n=C.n,U=unpack,[ix,a,b,m,h,p,g,mv]=await Promise.all([U(C.ix,Uint16Array),U(C.a),U(C.q),U(C.m),U(C.h),U(C.p),U(C.g,Int16Array),U(C.v)]),far=new Map(C.far),D2={n,ix,P:new Uint8Array(n*784),M:new Uint16Array(n*784),V:new Uint8Array(n*196),H:new Uint8Array(n*49),R:p,g,mv,post:Uint8Array.from(ix,i=>q.post[i]),who:Uint8Array.from(ix,i=>q.who[i]),of:C.of}; window.COVER=null;
     for(let w=0,i=0,j=0;w<4;w++) for(let r=0;r<n;r++) for(let t=0,s=0;t<49;t++){ s=s+a[i++]&255; const v=(r*4+w)*49+t; if(s) D2.V[v]=1; for(let k=0;k<4;k++,j++) if(b[j]){ const at=((r*4+w)*4+k)*49+t; D2.P[at]=s+b[j]-1+C.lo; D2.M[at]=C.masks[m[j]===255?far.get(j):m[j]] } } for(let i=0;i<n*49;i++) D2.H[i]=h[i>>3]>>(i&7)&1;
     CR=new Int32Array(D.n).fill(-1); ix.forEach((i,r)=>CR[i]=r); $('catchBox').innerHTML=''; CV=PSCOVIEW.make($('catchBox'),{h:'h3',p:'note',col:COL,what:'attempt',tip:(e,t,L)=>show(e,t+L.map(([k,v,n])=>`<span><i style="background:${COL[k]}"></i>${n}: ${v}</span>`).join('')),hide}); CD=D2 })().catch(e=>{ cvLoad=null; throw e }));
   // every character from its own attempts, all counting the same, as everywhere on this page. A chosen character is already picked out by reals()
