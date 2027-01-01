@@ -6,7 +6,7 @@
 <meta name="description" content="An interactive page of Super Smash Bros. Melee powershield windows from a simulator: how many frames work for a normal powershield, a Z-Powershield (ZPS) and analog (ADT) presses against every common projectile, with every situation counted the same. Counts shots that would hit and near misses. Choose projectile, character, stance and shield health, and see which of Falco's 47 short hop laser heights each character can reflect. Its second page has the same numbers for real replays. White with a gold panel.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap">
-<link rel="stylesheet" href="page.css?v=820d86fa">
+<link rel="stylesheet" href="page.css?v=4aa28685">
 </head>
 <body>
 <nav class="wrap" aria-label="Pages"><a href="index.html" aria-current="page">Simulation</a><a href="matches.html">Real replays</a></nav>
@@ -87,12 +87,19 @@
 </div></section>
 
 <section class="tint"><div class="wrap">
+  <h2>Should you stand, crouch or dash?</h2>
+  <div id="plans"><p>This part loads when you scroll to it.</p></div>
+</div></section>
+
+<section><div class="wrap">
   <h2>How this was counted</h2>
   <ul id="how"></ul>
 </div></section>
 <div id="tip"></div>
 <script src="shared.js?v=1546de96"></script>
 <script src="sim-data.js?v=55c1c945"></script>
-<script src="sim.js?v=a59d25f0"></script>
+<script src="timings.js?v=45bc814a"></script>
+<script src="planview.js?v=657bcb30"></script>
+<script src="sim.js?v=e9f6daee"></script>
 </body>
 </html>
