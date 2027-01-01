@@ -1,4 +1,4 @@
-// What both pages use: names, colors, tooltips and the two kinds of chart
+// What the data pages and the replay page use: names, colors, tooltips and the kinds of chart. This is the original, tools/build_fast.py copies it to window-explorer
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const TN=['Normal','ZPS','ADT 49','ADT 94','ADT, as pressed'],COL=['var(--t0)','var(--t1)','var(--t2)','var(--t3)','var(--t4)'];
 const CN=c=>({dr_mario:'Dr. Mario',mr_game_and_watch:'Mr. Game & Watch'})[c]||c.replace(/_/g,' ').replace(/\b\w/g,x=>x.toUpperCase());
@@ -54,7 +54,7 @@ const lines=(v,names=TN,cols=COL,val=f1)=>v.map((x,i)=>`<span><i style="backgrou
 // o.share = the numbers are shares from 0 to 1, o.right = what to write at the end of a row, o.head = its heading
 function dotRows(el,items,o={}){ const val=o.share?PC:f1,all=items.filter(r=>r.v),mx=o.share?1:Math.max(1,...all.flatMap(r=>r.v.slice(0,4).filter(Number.isFinite))),st=o.share?.25:mx>8?2:mx>3?1:.5,M=o.share?1:Math.ceil(mx*1.04/st)*st,t=[]; for(let x=0;x<=M+1e-9;x+=st) t.push(x);
   el.innerHTML=`<div class="axis"><div></div><div>${t.map(x=>`<span style="left:${x/M*100}%">${o.share?PC(x):x}</span>`).join('')}</div><div>${o.head||''}</div></div>`+items.map((r,i)=>{ if(r.group) return `<div class="group">${esc(r.group)}</div>`; if(!r.v) return `<div class="row"><div>${esc(r.name)}<small>${esc(r.sub)}</small></div><div class="note">No attempts in the replays yet</div><b></b></div>`; const q=r.v.slice(0,4),lo=Math.min(...q.filter(Number.isFinite)),hi=Math.max(...q.filter(Number.isFinite)); return `<div class="row" data-i="${i}"><div>${esc(r.name)}${r.sub?`<small>${esc(r.sub)}</small>`:''}</div><div class="dots"><u style="left:${lo/M*100}%;width:${(hi-lo)/M*100}%"></u>${[3,2,0,1].filter(k=>Number.isFinite(q[k])).map(k=>`<span class="dot" style="left:${q[k]/M*100}%;background:${COL[k]}"></span>`).join('')}</div><b>${o.right?o.right(q):lead(q)}</b></div>` }).join('');
-  el.onpointermove=e=>{ const r=e.target.closest('.row[data-i]'); if(!r) return hide(); const q=items[+r.dataset.i]; show(e,`<b>${esc(q.name)}</b>${o.share?TN.slice(0,4).map((n,k)=>Number.isFinite(q.v[k])?`<span><i style="background:${COL[k]}"></i>${n}: ${val(q.v[k])}</span>`:'').join(''):lines(q.v)}${q.se?`<br>ZPS lead: ${f1(q.v[1]-q.v[VS])} frames, give or take ${f1(q.se)}`:''}`) }; el.onpointerleave=hide }
+  el.onpointermove=e=>{ const r=e.target.closest('.row[data-i]'); if(!r) return hide(); const q=items[+r.dataset.i]; show(e,`<b>${esc(q.name)}</b>${o.share?TN.slice(0,4).map((n,k)=>Number.isFinite(q.v[k])?`<span><i style="background:${COL[k]}"></i>${n}: ${val(q.v[k])}</span>`:'').join(''):lines(q.v)}${q.se?`<br>ZPS lead: ${f1(q.v[1]-q.v[VS])} frames, give or take ${f1(q.se)}`:''}${q.more?`<br>${q.more}`:''}`) }; el.onpointerleave=hide }
 
 // ---------- lines ----------
 const kept={};
