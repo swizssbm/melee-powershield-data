@@ -1,5 +1,5 @@
 // "Should you stand, crouch or dash?": what happens to each of Falco's 49 short hop timings when somebody stands, crouches or dashes and presses on one chosen frame.
-// Falco jumps straight up in place, GAP units away. Frames count from the first frame of his jumpsquat (= 1). A dash starts on a chosen frame of that count too.
+// Falco takes off GAP units away: straight up, or drifting forward or back (JUMPS). Frames count from the first frame of his jumpsquat (= 1). A dash starts on a chosen frame of that count too.
 // Same poses, shields and order of checks as sweep.js, but one laser position at a time, and followed until the laser is gone
 (function(G){'use strict'; const W=G.SW,D=G.PSDRIFT,TI=D.TIM,N=TI.length,TECH=['digital','zps','adt49','adt94'],GUN=D.GUN[0],HR=W.LASER.r,FAR=45;
 const BEAM=[]; const beam=k=>k>=9?BEAM[99]||(BEAM[99]=W.beam()):BEAM[k+60]||(BEAM[k+60]=W.beam(k));
@@ -28,7 +28,15 @@ const thin=(k,m)=>k.length<=m?k:Array.from({length:m},(_,i)=>k[Math.floor((i+.5)
 function still(S,crouch,m){ const o=[]; if(crouch){ const c=W.crouch(S,-1),K=c.keys; for(const key of thin(K,m)) o.push({T:c.T,key,o:{sx:0,sy:-1},loop:[K[0],K.length],w:1}) } else G.GRID.idleShare(S).forEach((w,i)=>{ const c=W.idle(S,2+i,-1),K=c.keys,L=thin(K,Math.max(4,Math.round(m*w))); for(const key of L) o.push({T:c.T,key,o:{sx:0,sy:0},loop:[K[0],K.length],w:w/L.length}) }); const s=o.reduce((a,e)=>a+e.w,0); for(const e of o) e.w/=s; return o }
 // dir -1 = towards Falco, 1 = away. Entry d = the press comes on dash frame d. Towards him a shield can come up from frame 5 on, away from him from frame 2 on: earlier presses roll or come out a frame late without reflecting
 function dashes(S,dir){ const c=W.dash(S,dir,1,70),o=[]; for(let d=dir<0?5:2;d<=40&&c.d0+d-1<c.T.length;d++) o[d]={T:c.T,key:c.d0+d-1,o:{sx:dir,sy:0,face:dir},w:1}; return {L:o,T:c.T,d0:c.d0,run:c.run} }
-// where the laser of timing a is on frame F, seen from where the defender started
-const pos=(a,F,gap)=>{ const k=F-TI[a].b-16; return [-gap+GUN+5*(k-1),k] };
-G.PLANS={TI,TECH,N,REFL,PAST,OWN,BLOCK,HIT,bare,press,still,dashes,pos,at};
+// Falco's five jumps: [how the stick goes (PSDRIFT.WAYS: 0 neutral, 1 back, 2 forward), his speed on the ground when he takes off]. + is toward the defender.
+// 1.02 is what is left of a run or a dash at the end of his jumpsquat: in real matches three in four Falcos who jump while moving have exactly that
+const JUMPS=[[0,0],[2,0],[2,1.02],[1,0],[1,-1.02]];
+// how far he has come on every frame in the air, per timing. null = that timing can't be done (B on frame 1 of a back jump: no room to turn him round). He stays where he lands
+const PATH=JUMPS.map(([way,gv])=>TI.map(t=>{ const s=D.stick(way,t,null); if(!s) return null; const L=[0]; let v=D.jump(Math.fround(gv),s(0)),x=0; for(let k=1;k<90;k++){ if(k>1) v=D.step(v,s(k)); if(k<=t.b+11||k<60&&t.h[k]>0) x+=v; L.push(x) } return L })),
+  SHIFT=PATH.map(J=>J.map((L,a)=>L?L[TI[a].b+11]:NaN)); // from the take-off to where he fires
+// where the laser of timing a is on frame F, seen from where the defender started. j = Falco's jump
+const pos=(a,F,gap,j=0)=>{ const k=F-TI[a].b-16; return [-gap+SHIFT[j][a]+GUN+5*(k-1),k] };
+// how much closer Falco himself has come on frame F (B on 5, earliest fast fall)
+const moved=(F,j)=>PATH[j][7][Math.max(0,Math.min(89,F-5))];
+G.PLANS={TI,TECH,N,REFL,PAST,OWN,BLOCK,HIT,bare,press,still,dashes,pos,at,JUMPS,PATH,SHIFT,moved};
 })(self);
